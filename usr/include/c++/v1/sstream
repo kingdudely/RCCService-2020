@@ -1,0 +1,676 @@
+// Address: 0xd9d830 | Name: _ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE7seekoffExNS_8ios_base7seekdirEj
+std::stringbuf::pos_type_0 __fastcall std::stringbuf::seekoff(
+        std::stringbuf *this,
+        std::stringbuf::off_type a2,
+        std::ios_base::seekdir __way,
+        std::ios_base::openmode __wch)
+{
+  unsigned __int64 v5; // r9
+  unsigned __int64 v6; // r8
+  char *v8; // r11
+  std::stringbuf::off_type v9; // r10
+  std::stringbuf::off_type v10; // rax
+  std::stringbuf::pos_type_0 result; // 0:rax.16
+
+  v5 = *((_QWORD *)this + 6);
+  v6 = *((_QWORD *)this + 11);
+  if ( v6 < v5 )
+  {
+    *((_QWORD *)this + 11) = v5;
+    v6 = v5;
+  }
+  result.__off_ = -1;
+  if ( (__wch & 0x18) != 0 && (__way != std::__1::ios_base::seekdir::cur || (__wch & 0x18) != 0x18) )
+  {
+    if ( v6 )
+    {
+      if ( (*((_BYTE *)this + 64) & 1) != 0 )
+        v8 = (char *)*((_QWORD *)this + 10);
+      else
+        v8 = (char *)this + 65;
+      v9 = v6 - (_QWORD)v8;
+      if ( __way )
+      {
+LABEL_14:
+        if ( __way == std::__1::ios_base::seekdir::end )
+        {
+          v10 = a2 + v9;
+          if ( a2 + v9 < 0 )
+            goto LABEL_31;
+        }
+        else
+        {
+          if ( __way != std::__1::ios_base::seekdir::cur )
+            goto LABEL_31;
+          if ( (__wch & 8) != 0 )
+          {
+            v10 = a2 + *((_QWORD *)this + 3) - *((_QWORD *)this + 2);
+            if ( v10 < 0 )
+              goto LABEL_31;
+          }
+          else
+          {
+            v10 = a2 + v5 - *((_QWORD *)this + 5);
+            if ( v10 < 0 )
+              goto LABEL_31;
+          }
+        }
+        goto LABEL_20;
+      }
+    }
+    else
+    {
+      v9 = 0;
+      if ( __way )
+        goto LABEL_14;
+    }
+    v10 = a2;
+    if ( a2 < 0 )
+      goto LABEL_31;
+LABEL_20:
+    if ( v9 >= v10 && (!v10 || ((__wch & 8) == 0 || *((_QWORD *)this + 3)) && ((__wch & 0x10) == 0 || v5)) )
+    {
+      if ( (__wch & 8) != 0 )
+      {
+        *((_QWORD *)this + 3) = v10 + *((_QWORD *)this + 2);
+        *((_QWORD *)this + 4) = v6;
+      }
+      if ( (__wch & 0x10) != 0 )
+        *((_QWORD *)this + 6) = *((_QWORD *)this + 5) + (int)v10;
+      result.__off_ = v10;
+    }
+  }
+LABEL_31:
+  result.__st_ = 0;
+  return result;
+}
+
+
+// Address: 0xd9d920 | Name: _ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE7seekposENS_4fposI11__mbstate_tEEj
+__int64 __fastcall std::stringbuf::seekpos(std::stringbuf *this, std::stringbuf::pos_type_0 __sp, __int64 __wch)
+{
+  return *(_OWORD *)&((std::stringbuf::pos_type_0 (__fastcall *)(std::stringbuf *, std::streamoff, _QWORD, __int64))*(_QWORD *)(*(_QWORD *)this + 32LL))(
+                       this,
+                       __sp.__off_,
+                       0,
+                       __wch).__st_;
+}
+
+
+// Address: 0xd9d9d0 | Name: _ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE8overflowEi
+std::stringbuf::int_type __fastcall std::stringbuf::overflow(std::stringbuf *this, std::stringbuf::int_type __c)
+{
+  unsigned __int8 v2; // r15
+  char *v4; // r12
+  __int64 v5; // r13
+  char *v6; // rax
+  __int64 *v7; // rcx
+  unsigned __int64 v8; // rdi
+  _BYTE *v9; // rdx
+  std::stringbuf::int_type v10; // ebp
+  _QWORD *v11; // r14
+  unsigned __int64 v12; // rsi
+  char *v13; // r12
+  unsigned __int64 v14; // rax
+  char *v15; // r14
+  unsigned __int64 v16; // rax
+  bool v17; // cf
+  __int64 *v18; // rdi
+  __int64 v19; // rdi
+  char *v20; // rcx
+  __int64 v22; // [rsp+0h] [rbp-48h]
+  __int64 v23; // [rsp+8h] [rbp-40h]
+  _BYTE *v24; // [rsp+10h] [rbp-38h] BYREF
+
+  if ( __c == -1 )
+    return 0;
+  v2 = __c;
+  v4 = (char *)*((_QWORD *)this + 6);
+  v5 = *((_QWORD *)this + 3) - *((_QWORD *)this + 2);
+  v6 = (char *)*((_QWORD *)this + 7);
+  if ( v4 != v6 )
+  {
+    v7 = (__int64 *)((char *)this + 88);
+    v8 = *((_QWORD *)this + 11);
+    v9 = (char *)this + 96;
+    goto LABEL_13;
+  }
+  v10 = -1;
+  if ( (*((_BYTE *)this + 96) & 0x10) == 0 )
+    return v10;
+  v22 = *((_QWORD *)this + 5);
+  v23 = *((_QWORD *)this + 11);
+  v11 = (_QWORD *)((char *)this + 64);
+  std::string::push_back((char *)this + 64, 0);
+  if ( (*((_BYTE *)this + 64) & 1) != 0 )
+    v12 = (*v11 & 0xFFFFFFFFFFFFFFFELL) - 1;
+  else
+    v12 = 22;
+  std::string::resize((char *)this + 64, v12, 0);
+  v13 = &v4[-v22];
+  v7 = (__int64 *)((char *)this + 88);
+  v14 = *(unsigned __int8 *)v11;
+  if ( (v14 & 1) != 0 )
+  {
+    v16 = *((_QWORD *)this + 9);
+    v15 = (char *)*((_QWORD *)this + 10);
+  }
+  else
+  {
+    v15 = (char *)this + 65;
+    v16 = v14 >> 1;
+  }
+  v9 = (char *)this + 96;
+  v6 = &v15[v16];
+  *((_QWORD *)this + 5) = v15;
+  *((_QWORD *)this + 7) = v6;
+  v4 = &v13[(_QWORD)v15];
+  *((_QWORD *)this + 6) = v4;
+  v8 = (unsigned __int64)&v15[v23 - v22];
+  *((_QWORD *)this + 11) = v8;
+LABEL_13:
+  v24 = v4 + 1;
+  v17 = (unsigned __int64)(v4 + 1) < v8;
+  v18 = (__int64 *)&v24;
+  if ( v17 )
+    v18 = v7;
+  v19 = *v18;
+  *v7 = v19;
+  if ( (*v9 & 8) != 0 )
+  {
+    if ( (*((_BYTE *)this + 64) & 1) != 0 )
+      v20 = (char *)*((_QWORD *)this + 10);
+    else
+      v20 = (char *)this + 65;
+    *((_QWORD *)this + 2) = v20;
+    *((_QWORD *)this + 3) = &v20[v5];
+    *((_QWORD *)this + 4) = v19;
+  }
+  if ( v4 != v6 )
+  {
+    *((_QWORD *)this + 6) = v4 + 1;
+    *v4 = v2;
+    return v2;
+  }
+  return (*(std::stringbuf::int_type (__fastcall **)(std::stringbuf *, _QWORD))(*(_QWORD *)this + 104LL))(this, v2);
+}
+
+
+// Address: 0xd9f990 | Name: _ZNKSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE3strEv
+__int64 __fastcall std::stringbuf::str(__int64 a1, __int64 a2)
+{
+  int v3; // eax
+  unsigned __int64 v4; // rax
+  unsigned __int64 v5; // r12
+  unsigned __int64 v6; // rbx
+  unsigned __int64 v7; // r13
+  _BYTE *v8; // rax
+  _BYTE *v9; // r8
+  __int64 v10; // r12
+  __int64 v11; // rdx
+  unsigned __int64 v12; // rbx
+  unsigned __int64 v13; // r12
+  _BYTE *v14; // r8
+  __int64 v15; // r12
+  __int64 v16; // rdx
+  unsigned __int64 v17; // r8
+  __int64 v18; // rdx
+  __int64 v19; // rsi
+  unsigned __int64 v20; // r8
+  __int64 v21; // rdx
+  __int64 v22; // rsi
+  __int64 v23; // rdi
+  __int128 v24; // xmm1
+  __int128 v25; // xmm1
+  __int128 v26; // xmm1
+  __int128 v27; // xmm1
+  __int64 v28; // rsi
+  __int64 v29; // rdx
+  __int128 v30; // xmm1
+  __int64 v31; // rdi
+  __int128 v32; // xmm1
+  __int128 v33; // xmm1
+  __int128 v34; // xmm1
+  __int128 v35; // xmm1
+  __int64 v36; // rsi
+  __int64 v37; // rdx
+  __int128 v38; // xmm1
+
+  v3 = *(_DWORD *)(a2 + 96);
+  if ( (v3 & 0x10) != 0 )
+  {
+    v4 = *(_QWORD *)(a2 + 48);
+    v5 = *(_QWORD *)(a2 + 88);
+    if ( v5 < v4 )
+    {
+      *(_QWORD *)(a2 + 88) = v4;
+      v5 = v4;
+    }
+    v6 = *(_QWORD *)(a2 + 40);
+    *(_OWORD *)a1 = 0;
+    *(_QWORD *)(a1 + 16) = 0;
+    v7 = v5 - v6;
+    if ( v5 - v6 >= 0xFFFFFFFFFFFFFFF0LL )
+      goto LABEL_53;
+    if ( v7 > 0x16 )
+    {
+      v8 = operator new((v7 + 16) & 0xFFFFFFFFFFFFFFF0LL);
+      *(_QWORD *)(a1 + 16) = v8;
+      *(_QWORD *)a1 = (v7 + 16) & 0xFFFFFFFFFFFFFFF0LL | 1;
+      *(_QWORD *)(a1 + 8) = v7;
+      if ( v6 == v5 )
+        goto LABEL_50;
+    }
+    else
+    {
+      *(_BYTE *)a1 = 2 * v7;
+      v8 = (_BYTE *)(a1 + 1);
+      if ( v6 == v5 )
+        goto LABEL_50;
+    }
+    if ( v7 < 0x20 || (unsigned __int64)v8 < v5 && v6 < (unsigned __int64)&v8[v7] )
+    {
+      v9 = v8;
+      goto LABEL_13;
+    }
+    v17 = v7 & 0xFFFFFFFFFFFFFFE0LL;
+    v18 = ((unsigned __int8)(((v7 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3;
+    if ( (v7 & 0xFFFFFFFFFFFFFFE0LL) - 32 >= 0x60 )
+    {
+      v23 = v18 - ((((v7 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1);
+      v19 = 0;
+      do
+      {
+        v24 = *(_OWORD *)(v6 + v19 + 16);
+        *(_OWORD *)&v8[v19] = *(_OWORD *)(v6 + v19);
+        *(_OWORD *)&v8[v19 + 16] = v24;
+        v25 = *(_OWORD *)(v6 + v19 + 48);
+        *(_OWORD *)&v8[v19 + 32] = *(_OWORD *)(v6 + v19 + 32);
+        *(_OWORD *)&v8[v19 + 48] = v25;
+        v26 = *(_OWORD *)(v6 + v19 + 80);
+        *(_OWORD *)&v8[v19 + 64] = *(_OWORD *)(v6 + v19 + 64);
+        *(_OWORD *)&v8[v19 + 80] = v26;
+        v27 = *(_OWORD *)(v6 + v19 + 112);
+        *(_OWORD *)&v8[v19 + 96] = *(_OWORD *)(v6 + v19 + 96);
+        *(_OWORD *)&v8[v19 + 112] = v27;
+        v19 += 128;
+        v23 += 4;
+      }
+      while ( v23 );
+      if ( (((unsigned __int8)(((v7 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+        goto LABEL_41;
+    }
+    else
+    {
+      v19 = 0;
+      if ( (((unsigned __int8)(((v7 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+      {
+LABEL_41:
+        if ( v17 == v7 )
+          goto LABEL_49;
+        v6 += v17;
+        v9 = &v8[v17];
+LABEL_13:
+        v10 = v5 - v6;
+        v11 = 0;
+        do
+        {
+          v9[v11] = *(_BYTE *)(v6 + v11);
+          ++v11;
+        }
+        while ( v10 != v11 );
+        goto LABEL_49;
+      }
+    }
+    v28 = v19 + 16;
+    v29 = -v18;
+    do
+    {
+      v30 = *(_OWORD *)(v6 + v28);
+      *(_OWORD *)&v8[v28 - 16] = *(_OWORD *)(v6 + v28 - 16);
+      *(_OWORD *)&v8[v28] = v30;
+      v28 += 32;
+      ++v29;
+    }
+    while ( v29 );
+    goto LABEL_41;
+  }
+  if ( (v3 & 8) != 0 )
+  {
+    v12 = *(_QWORD *)(a2 + 16);
+    v13 = *(_QWORD *)(a2 + 32);
+    *(_OWORD *)a1 = 0;
+    *(_QWORD *)(a1 + 16) = 0;
+    v7 = v13 - v12;
+    if ( v13 - v12 < 0xFFFFFFFFFFFFFFF0LL )
+    {
+      if ( v7 > 0x16 )
+      {
+        v8 = operator new((v7 + 16) & 0xFFFFFFFFFFFFFFF0LL);
+        *(_QWORD *)(a1 + 16) = v8;
+        *(_QWORD *)a1 = (v7 + 16) & 0xFFFFFFFFFFFFFFF0LL | 1;
+        *(_QWORD *)(a1 + 8) = v7;
+        if ( v12 == v13 )
+          goto LABEL_50;
+LABEL_19:
+        if ( v7 < 0x20 || (unsigned __int64)v8 < v13 && v12 < (unsigned __int64)&v8[v7] )
+        {
+          v14 = v8;
+          goto LABEL_23;
+        }
+        v20 = v7 & 0xFFFFFFFFFFFFFFE0LL;
+        v21 = ((unsigned __int8)(((v7 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3;
+        if ( (v7 & 0xFFFFFFFFFFFFFFE0LL) - 32 >= 0x60 )
+        {
+          v31 = v21 - ((((v7 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1);
+          v22 = 0;
+          do
+          {
+            v32 = *(_OWORD *)(v12 + v22 + 16);
+            *(_OWORD *)&v8[v22] = *(_OWORD *)(v12 + v22);
+            *(_OWORD *)&v8[v22 + 16] = v32;
+            v33 = *(_OWORD *)(v12 + v22 + 48);
+            *(_OWORD *)&v8[v22 + 32] = *(_OWORD *)(v12 + v22 + 32);
+            *(_OWORD *)&v8[v22 + 48] = v33;
+            v34 = *(_OWORD *)(v12 + v22 + 80);
+            *(_OWORD *)&v8[v22 + 64] = *(_OWORD *)(v12 + v22 + 64);
+            *(_OWORD *)&v8[v22 + 80] = v34;
+            v35 = *(_OWORD *)(v12 + v22 + 112);
+            *(_OWORD *)&v8[v22 + 96] = *(_OWORD *)(v12 + v22 + 96);
+            *(_OWORD *)&v8[v22 + 112] = v35;
+            v22 += 128;
+            v31 += 4;
+          }
+          while ( v31 );
+          if ( (((unsigned __int8)(((v7 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+          {
+LABEL_48:
+            if ( v7 != v20 )
+            {
+              v12 += v20;
+              v14 = &v8[v20];
+LABEL_23:
+              v15 = v13 - v12;
+              v16 = 0;
+              do
+              {
+                v14[v16] = *(_BYTE *)(v12 + v16);
+                ++v16;
+              }
+              while ( v15 != v16 );
+            }
+LABEL_49:
+            v8 += v7;
+            goto LABEL_50;
+          }
+        }
+        else
+        {
+          v22 = 0;
+          if ( (((unsigned __int8)(((v7 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+            goto LABEL_48;
+        }
+        v36 = v22 + 16;
+        v37 = -v21;
+        do
+        {
+          v38 = *(_OWORD *)(v12 + v36);
+          *(_OWORD *)&v8[v36 - 16] = *(_OWORD *)(v12 + v36 - 16);
+          *(_OWORD *)&v8[v36] = v38;
+          v36 += 32;
+          ++v37;
+        }
+        while ( v37 );
+        goto LABEL_48;
+      }
+      *(_BYTE *)a1 = 2 * v7;
+      v8 = (_BYTE *)(a1 + 1);
+      if ( v12 != v13 )
+        goto LABEL_19;
+LABEL_50:
+      *v8 = 0;
+      return a1;
+    }
+LABEL_53:
+    std::__basic_string_common<true>::__throw_length_error(a1);
+    JUMPOUT(0xD9FD37);
+  }
+  *(_OWORD *)a1 = 0;
+  *(_QWORD *)(a1 + 16) = 0;
+  return a1;
+}
+
+
+// Address: 0xdcefc0 | Name: _ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE3strERKNS_12basic_stringIcS2_S4_EE
+void __fastcall std::stringbuf::str(std::stringbuf *this, const std::stringbuf::string_type *__s)
+{
+  unsigned __int8 *v2; // r14
+  int v3; // eax
+  unsigned __int64 v4; // rcx
+  __int64 v5; // rcx
+  char *v6; // rdx
+  unsigned __int64 v7; // r15
+  unsigned __int64 v8; // r15
+  unsigned __int64 v9; // rsi
+  __int64 v10; // rsi
+  unsigned __int64 v11; // rax
+  char *v12; // r14
+  unsigned __int64 v13; // rax
+  __int64 v14; // rdx
+  unsigned __int64 v15; // rax
+
+  v2 = (unsigned __int8 *)this + 64;
+  std::string::operator=((char *)this + 64, __s);
+  *((_QWORD *)this + 11) = 0;
+  v3 = *((_DWORD *)this + 24);
+  if ( (v3 & 8) != 0 )
+  {
+    v4 = *v2;
+    if ( (v4 & 1) != 0 )
+    {
+      v6 = (char *)*((_QWORD *)this + 10);
+      v5 = (__int64)&v6[*((_QWORD *)this + 9)];
+    }
+    else
+    {
+      v5 = (__int64)&v2[(v4 >> 1) + 1];
+      v6 = (char *)this + 65;
+    }
+    *((_QWORD *)this + 11) = v5;
+    *((_QWORD *)this + 2) = v6;
+    *((_QWORD *)this + 3) = v6;
+    *((_QWORD *)this + 4) = v5;
+  }
+  if ( (v3 & 0x10) != 0 )
+  {
+    v7 = *v2;
+    if ( (v7 & 1) != 0 )
+    {
+      v10 = *((_QWORD *)this + 8);
+      v8 = *((_QWORD *)this + 9);
+      *((_QWORD *)this + 11) = v8 + *((_QWORD *)this + 10);
+      v9 = (v10 & 0xFFFFFFFFFFFFFFFELL) - 1;
+    }
+    else
+    {
+      v8 = v7 >> 1;
+      *((_QWORD *)this + 11) = &v2[v8 + 1];
+      v9 = 22;
+    }
+    std::string::resize(v2, v9, 0);
+    v11 = *v2;
+    if ( (v11 & 1) != 0 )
+    {
+      v13 = *((_QWORD *)this + 9);
+      v12 = (char *)*((_QWORD *)this + 10);
+    }
+    else
+    {
+      v12 = (char *)this + 65;
+      v13 = v11 >> 1;
+    }
+    *((_QWORD *)this + 6) = v12;
+    *((_QWORD *)this + 5) = v12;
+    *((_QWORD *)this + 7) = &v12[v13];
+    if ( (*((_BYTE *)this + 96) & 3) != 0 )
+    {
+      if ( (v8 & 0xFFFFFFFF80000000LL) != 0 )
+      {
+        v14 = (0x200000005LL * (unsigned __int128)(v8 - 0x80000000)) >> 64;
+        v15 = 0x7FFFFFFF * ((v14 + ((v8 - 0x80000000 - v14) >> 1)) >> 30);
+        v12 += v15 + 0x7FFFFFFF;
+        v8 = v8 - 0x7FFFFFFF - v15;
+        *((_QWORD *)this + 6) = v12;
+      }
+      if ( v8 )
+        *((_QWORD *)this + 6) = &v12[(int)v8];
+    }
+  }
+}
+
+
+// Address: 0x18d85d0 | Name: _ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEaSEOS5_
+std::stringbuf *__fastcall std::stringbuf::operator=(std::stringbuf *this, std::stringbuf *__rhs)
+{
+  char *v3; // r12
+  char *v4; // rsi
+  __int64 v5; // rdx
+  __int64 v6; // rdx
+  __int64 v7; // r13
+  __int64 v8; // r13
+  __int64 v9; // rax
+  __int64 v10; // rbp
+  _WORD *v11; // rbx
+  bool v12; // zf
+  __int64 v13; // rbp
+  char *v14; // rbx
+  __int64 v15; // r8
+  char *v16; // rax
+  char *v17; // rsi
+  char *v18; // rdx
+  char *v19; // r13
+  char *v20; // rax
+  char *v21; // rbx
+  char *v22; // rax
+  char *v23; // r12
+  __int64 v25; // [rsp+0h] [rbp-78h]
+  __int64 v26; // [rsp+8h] [rbp-70h]
+  __int64 v27; // [rsp+10h] [rbp-68h]
+  std::locale v28; // [rsp+18h] [rbp-60h] BYREF
+  __int64 v29; // [rsp+20h] [rbp-58h]
+  char *v30; // [rsp+28h] [rbp-50h]
+  __int64 v31; // [rsp+30h] [rbp-48h]
+  __int64 v32; // [rsp+38h] [rbp-40h]
+  std::locale v33; // [rsp+40h] [rbp-38h] BYREF
+
+  v3 = (char *)__rhs + 64;
+  if ( (*((_BYTE *)__rhs + 64) & 1) != 0 )
+    v4 = (char *)*((_QWORD *)__rhs + 10);
+  else
+    v4 = (char *)__rhs + 65;
+  v5 = *((_QWORD *)__rhs + 2);
+  if ( v5 )
+  {
+    v6 = v5 - (_QWORD)v4;
+    v26 = *((_QWORD *)__rhs + 3) - (_QWORD)v4;
+    v27 = *((_QWORD *)__rhs + 4) - (_QWORD)v4;
+  }
+  else
+  {
+    v27 = -1;
+    v26 = -1;
+    v6 = -1;
+  }
+  v7 = *((_QWORD *)__rhs + 5);
+  if ( v7 )
+  {
+    v8 = v7 - (_QWORD)v4;
+    v25 = *((_QWORD *)__rhs + 6) - (_QWORD)v4;
+    v9 = *((_QWORD *)__rhs + 7) - (_QWORD)v4;
+  }
+  else
+  {
+    v8 = -1;
+    v25 = -1;
+    v9 = -1;
+  }
+  v10 = *((_QWORD *)__rhs + 11);
+  v11 = (_WORD *)((char *)this + 64);
+  v12 = (*((_BYTE *)this + 64) & 1) == 0;
+  v32 = v6;
+  v29 = v9;
+  v31 = -(__int64)(v10 == 0);
+  v30 = v4;
+  if ( v12 )
+  {
+    *v11 = 0;
+  }
+  else
+  {
+    **((_BYTE **)this + 10) = 0;
+    *((_QWORD *)this + 9) = 0;
+  }
+  std::string::reserve((char *)this + 64, 0);
+  v13 = v10 - (_QWORD)v30;
+  *((_QWORD *)this + 10) = *((_QWORD *)v3 + 2);
+  *(_OWORD *)v11 = *(_OWORD *)v3;
+  *(_OWORD *)v3 = 0;
+  *((_QWORD *)v3 + 2) = 0;
+  if ( (*(_BYTE *)v11 & 1) != 0 )
+    v14 = (char *)*((_QWORD *)this + 10);
+  else
+    v14 = (char *)this + 65;
+  v15 = v13 | v31;
+  v16 = &v14[v32];
+  v17 = &v14[v26];
+  v18 = &v14[v27];
+  if ( v32 == -1 )
+  {
+    v16 = 0;
+    v17 = 0;
+    v18 = 0;
+  }
+  *((_QWORD *)this + 2) = v16;
+  *((_QWORD *)this + 3) = v17;
+  *((_QWORD *)this + 4) = v18;
+  if ( v8 == -1 )
+  {
+    *((_QWORD *)this + 6) = 0;
+    v19 = 0;
+    v20 = 0;
+  }
+  else
+  {
+    v19 = &v14[v8];
+    v20 = &v14[v29];
+    *((_QWORD *)this + 6) = &v19[v25];
+  }
+  *((_QWORD *)this + 5) = v19;
+  *((_QWORD *)this + 7) = v20;
+  v21 = &v14[v15];
+  v22 = 0;
+  if ( v15 != -1 )
+    v22 = v21;
+  *((_QWORD *)this + 11) = v22;
+  *((_DWORD *)this + 24) = *((_DWORD *)__rhs + 24);
+  if ( (*((_BYTE *)__rhs + 64) & 1) != 0 )
+    v23 = (char *)*((_QWORD *)__rhs + 10);
+  else
+    v23 = v3 + 1;
+  *((_QWORD *)__rhs + 2) = v23;
+  *((_QWORD *)__rhs + 3) = v23;
+  *((_QWORD *)__rhs + 4) = v23;
+  *((_QWORD *)__rhs + 6) = v23;
+  *((_QWORD *)__rhs + 5) = v23;
+  *((_QWORD *)__rhs + 7) = v23;
+  *((_QWORD *)__rhs + 11) = v23;
+  std::locale::locale(&v28, (const std::locale *)__rhs + 1);
+  (*(void (__fastcall **)(std::stringbuf *, std::locale *))(*(_QWORD *)this + 16LL))(this, &v28);
+  std::locale::locale(&v33, (const std::locale *)this + 1);
+  std::locale::operator=((char *)this + 8, &v28);
+  std::locale::~locale(&v33);
+  std::locale::~locale(&v28);
+  return this;
+}
+
+

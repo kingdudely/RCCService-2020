@@ -1,0 +1,3175 @@
+// Address: 0xea6cc0 | Name: _ZN6RakNet22CCRakNetSlidingWindow210setLastAckENSt3__115__list_iteratorINS_7PktInfoEPvEE
+void __fastcall RakNet::CCRakNetSlidingWindow2::setLastAck(
+        RakNet::CCRakNetSlidingWindow2 *this,
+        std::list<RakNet::PktInfo>::iterator newAck)
+{
+  __int64 v2; // r8
+  int v3; // eax
+  int v4; // edx
+  int v5; // ecx
+  int v6; // eax
+
+  v2 = *((_QWORD *)this + 31);
+  if ( (RakNet::CCRakNetSlidingWindow2 *)v2 == (RakNet::CCRakNetSlidingWindow2 *)((char *)this + 176) )
+  {
+    v2 = *((_QWORD *)this + 23);
+    *((_QWORD *)this + 31) = v2;
+    ++*((_DWORD *)this + 74);
+    v3 = *(_DWORD *)(v2 + 20);
+    *((_DWORD *)this + 75) += v3;
+    if ( *(_DWORD *)(v2 + 16) != -1 )
+    {
+      ++*((_DWORD *)this + 76);
+      *((_DWORD *)this + 77) += v3;
+    }
+  }
+  else if ( SLODWORD(newAck.__ptr_[3].__prev_) <= *(_DWORD *)(v2 + 48) )
+  {
+    return;
+  }
+  if ( (std::__list_iterator<RakNet::PktInfo,void *>::__link_pointer)v2 != newAck.__ptr_ )
+  {
+    v4 = *((_DWORD *)this + 74);
+    v5 = *((_DWORD *)this + 75);
+    do
+    {
+      v2 = *(_QWORD *)(v2 + 8);
+      v6 = *(_DWORD *)(v2 + 20);
+      if ( *(_DWORD *)(v2 + 16) != -1 )
+      {
+        ++*((_DWORD *)this + 76);
+        *((_DWORD *)this + 77) += v6;
+      }
+      ++v4;
+      v5 += v6;
+    }
+    while ( (std::__list_iterator<RakNet::PktInfo,void *>::__link_pointer)v2 != newAck.__ptr_ );
+    *((_QWORD *)this + 31) = v2;
+    *((_DWORD *)this + 74) = v4;
+    *((_DWORD *)this + 75) = v5;
+  }
+}
+
+
+// Address: 0xf3fee0 | Name: _ZN3RBX7Network15PhysicsSenderS217pendingTouchCountEv
+size_t __fastcall RBX::Network::PhysicsSenderS2::pendingTouchCount(RBX::Network::PhysicsSenderS2 *this)
+{
+  return *(_QWORD *)(*((_QWORD *)this + 22) + 184LL) + *((_QWORD *)this + 4);
+}
+
+
+// Address: 0xf43f30 | Name: _ZNSt3__110__list_impIN3RBX9TouchPairENS_9allocatorIS2_EEED2Ev
+// attributes: thunk
+void __fastcall std::__list_imp<RBX::TouchPair>::~__list_imp(std::__list_imp<RBX::TouchPair> *this)
+{
+  std::__list_imp<RBX::TouchPair>::clear(this);
+}
+
+
+// Address: 0xf44240 | Name: _ZNSt3__110__list_impIN3RBX9TouchPairENS_9allocatorIS2_EEE5clearEv
+void __fastcall std::__list_imp<RBX::TouchPair>::clear(std::__list_imp<RBX::TouchPair> *this)
+{
+  std::__list_node_base<RBX::TouchPair,void *>::__link_pointer prev; // rax
+  std::__list_imp<RBX::TouchPair> *next; // r12
+  std::__list_node_base<RBX::TouchPair,void *>::__link_pointer v3; // rdx
+  std::__list_imp<RBX::TouchPair> *v4; // r15
+  volatile signed __int32 *value; // rbx
+  volatile signed __int32 *v6; // rbx
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<RBX::TouchPair> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    while ( next != this )
+    {
+      v4 = next;
+      next = (std::__list_imp<RBX::TouchPair> *)next->__end_.__next_;
+      value = (volatile signed __int32 *)v4[1].__size_alloc_.__value_;
+      if ( value )
+      {
+        if ( !_InterlockedSub(value + 2, 1u) )
+        {
+          (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)value + 16LL))(value);
+          if ( !_InterlockedSub(value + 3, 1u) )
+            (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)value + 24LL))(value);
+        }
+      }
+      v6 = (volatile signed __int32 *)v4[1].__end_.__prev_;
+      if ( v6 && !_InterlockedSub(v6 + 2, 1u) )
+      {
+        (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v6 + 16LL))(v6);
+        if ( !_InterlockedSub(v6 + 3, 1u) )
+          (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v6 + 24LL))(v6);
+      }
+      operator delete(v4);
+    }
+  }
+}
+
+
+// Address: 0xf448e0 | Name: _ZNSt3__14listIN3RBX9TouchPairENS_9allocatorIS2_EEE5eraseENS_21__list_const_iteratorIS2_PvEES8_
+std::list<RBX::TouchPair>::iterator __fastcall std::list<RBX::TouchPair>::erase(
+        std::list<RBX::TouchPair> *this,
+        std::list<RBX::TouchPair>::const_iterator __f,
+        std::list<RBX::TouchPair>::const_iterator __l)
+{
+  std::__list_const_iterator<RBX::TouchPair,void *>::__link_pointer ptr; // r12
+  std::__list_node_base<RBX::TouchPair,void *>::__link_pointer prev; // rax
+  std::__list_node_base<RBX::TouchPair,void *>::__link_pointer next; // rcx
+  std::__list_node_base<RBX::TouchPair,void *>::__link_pointer v7; // rdx
+  _QWORD *p_prev; // r13
+  volatile signed __int32 *v9; // rbx
+  volatile signed __int32 *v10; // rbx
+
+  if ( __f.__ptr_ != __l.__ptr_ )
+  {
+    ptr = __f.__ptr_;
+    prev = __l.__ptr_->__prev_;
+    next = __l.__ptr_->__prev_->__next_;
+    v7 = __f.__ptr_->__prev_;
+    v7->__next_ = next;
+    prev->__next_->__prev_ = v7;
+    do
+    {
+      p_prev = &ptr->__prev_;
+      ptr = ptr->__next_;
+      --this->__size_alloc_.__value_;
+      v9 = (volatile signed __int32 *)p_prev[5];
+      if ( v9 )
+      {
+        if ( !_InterlockedSub(v9 + 2, 1u) )
+        {
+          (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v9 + 16LL))(v9);
+          if ( !_InterlockedSub(v9 + 3, 1u) )
+            (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v9 + 24LL))(v9);
+        }
+      }
+      v10 = (volatile signed __int32 *)p_prev[3];
+      if ( v10 )
+      {
+        if ( !_InterlockedSub(v10 + 2, 1u) )
+        {
+          (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v10 + 16LL))(v10);
+          if ( !_InterlockedSub(v10 + 3, 1u) )
+            (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v10 + 24LL))(v10);
+        }
+      }
+      operator delete(p_prev);
+    }
+    while ( ptr != __l.__ptr_ );
+  }
+  return (std::list<RBX::TouchPair>::iterator)__l.__ptr_;
+}
+
+
+// Address: 0xf79f80 | Name: _ZNSt3__110__list_impIN3RBX7Network10Replicator12JoinDataItem12InstanceItemENS_9allocatorIS5_EEE5clearEv
+void __fastcall std::__list_imp<RBX::Network::Replicator::JoinDataItem::InstanceItem>::clear(
+        std::__list_imp<RBX::Network::Replicator::JoinDataItem::InstanceItem> *this)
+{
+  std::__list_node_base<RBX::Network::Replicator::JoinDataItem::InstanceItem,void *>::__link_pointer prev; // rax
+  std::__list_imp<RBX::Network::Replicator::JoinDataItem::InstanceItem> *next; // r12
+  std::__list_node_base<RBX::Network::Replicator::JoinDataItem::InstanceItem,void *>::__link_pointer v3; // rdx
+  std::__list_imp<RBX::Network::Replicator::JoinDataItem::InstanceItem> *v4; // r15
+  volatile signed __int32 *v5; // rbx
+  volatile signed __int32 *v6; // rbx
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<RBX::Network::Replicator::JoinDataItem::InstanceItem> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    while ( next != this )
+    {
+      v4 = next;
+      next = (std::__list_imp<RBX::Network::Replicator::JoinDataItem::InstanceItem> *)next->__end_.__next_;
+      v5 = (volatile signed __int32 *)v4[2].__end_.__next_;
+      if ( v5 )
+      {
+        if ( !_InterlockedSub(v5 + 2, 1u) )
+        {
+          (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v5 + 16LL))(v5);
+          if ( !_InterlockedSub(v5 + 3, 1u) )
+            (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v5 + 24LL))(v5);
+        }
+      }
+      v6 = (volatile signed __int32 *)v4[1].__end_.__prev_;
+      if ( v6 && !_InterlockedSub(v6 + 2, 1u) )
+      {
+        (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v6 + 16LL))(v6);
+        if ( !_InterlockedSub(v6 + 3, 1u) )
+          (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v6 + 24LL))(v6);
+      }
+      operator delete(v4);
+    }
+  }
+}
+
+
+// Address: 0xfa28a0 | Name: j__ZNSt3__110__list_impIN3RBX7Network10Replicator12JoinDataItem12InstanceItemENS_9allocatorIS5_EEE5clearEv
+// attributes: thunk
+void __fastcall std::__list_imp<RBX::Network::Replicator::JoinDataItem::InstanceItem>::clear(
+        std::__list_imp<RBX::Network::Replicator::JoinDataItem::InstanceItem> *this)
+{
+  _ZNSt3__110__list_impIN3RBX7Network10Replicator12JoinDataItem12InstanceItemENS_9allocatorIS5_EEE5clearEv(this);
+}
+
+
+// Address: 0xfa28b0 | Name: _ZNSt3__14listIN3RBX7Network10Replicator12JoinDataItem12InstanceItemENS_9allocatorIS5_EEE9pop_frontEv
+void __fastcall std::list<RBX::Network::Replicator::JoinDataItem::InstanceItem>::pop_front(
+        std::list<RBX::Network::Replicator::JoinDataItem::InstanceItem> *this)
+{
+  std::__list_node_base<RBX::Network::Replicator::JoinDataItem::InstanceItem,void *>::__link_pointer next; // r14
+  std::__list_node_base<RBX::Network::Replicator::JoinDataItem::InstanceItem,void *>::__link_pointer prev; // rax
+  volatile signed __int32 *v3; // rbx
+  volatile signed __int32 *v4; // rbx
+
+  next = this->__end_.__next_;
+  prev = next->__prev_;
+  prev->__next_ = next->__next_;
+  next->__next_->__prev_ = prev;
+  --this->__size_alloc_.__value_;
+  v3 = (volatile signed __int32 *)next[3].__next_;
+  if ( v3 )
+  {
+    if ( !_InterlockedSub(v3 + 2, 1u) )
+    {
+      (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v3 + 16LL))(v3);
+      if ( !_InterlockedSub(v3 + 3, 1u) )
+        (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v3 + 24LL))(v3);
+    }
+  }
+  v4 = (volatile signed __int32 *)next[1].__next_;
+  if ( v4 )
+  {
+    if ( !_InterlockedSub(v4 + 2, 1u) )
+    {
+      (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v4 + 16LL))(v4);
+      if ( !_InterlockedSub(v4 + 3, 1u) )
+        (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v4 + 24LL))(v4);
+    }
+  }
+  operator delete(next);
+}
+
+
+// Address: 0xfa2940 | Name: _ZNSt3__14listIN3RBX7Network10Replicator12JoinDataItem12InstanceItemENS_9allocatorIS5_EEE12emplace_backIJRKN5boost10shared_ptrINS1_8InstanceEEERNS1_4GuidERKNS2_13NetworkSchema9ClassInfoERNSB_INS2_15CachedBitstreamEEEEEEvDpOT_
+void __fastcall std::list<RBX::Network::Replicator::JoinDataItem::InstanceItem>::emplace_back<boost::shared_ptr<RBX::Instance> const&,RBX::Guid &,RBX::Network::NetworkSchema::ClassInfo const&,boost::shared_ptr<RBX::Network::CachedBitstream> &>(
+        std::list<RBX::Network::Replicator::JoinDataItem::InstanceItem> *this,
+        const boost::shared_ptr<RBX::Instance> *__args,
+        RBX::Guid *a3,
+        const RBX::Network::NetworkSchema::ClassInfo *a4,
+        boost::shared_ptr<RBX::Network::CachedBitstream> *a5)
+{
+  std::__list_node_base<RBX::Network::Replicator::JoinDataItem::InstanceItem,void *> *v7; // r12
+  boost::shared_ptr<RBX::Instance>::element_type *px; // rax
+  boost::detail::sp_counted_base *pi; // r15
+  RBX::Guid v10; // rdx
+  std::__list_node_base<RBX::Network::Replicator::JoinDataItem::InstanceItem,void *> *v11; // rcx
+  boost::detail::sp_counted_base *v12; // rbx
+  std::__list_node_base<RBX::Network::Replicator::JoinDataItem::InstanceItem,void *>::__link_pointer prev; // rax
+
+  v7 = (std::__list_node_base<RBX::Network::Replicator::JoinDataItem::InstanceItem,void *> *)operator new(0x40u);
+  v7->__prev_ = 0;
+  px = __args->px;
+  pi = __args->pn.pi_;
+  if ( pi )
+    _InterlockedAdd(&pi->use_count_, 1u);
+  v10 = *a3;
+  v11 = (std::__list_node_base<RBX::Network::Replicator::JoinDataItem::InstanceItem,void *> *)a5->px;
+  v12 = a5->pn.pi_;
+  if ( v12 )
+    _InterlockedAdd(&v12->use_count_, 1u);
+  v7[1].__prev_ = (std::__list_node_base<RBX::Network::Replicator::JoinDataItem::InstanceItem,void *>::__link_pointer)px;
+  v7[1].__next_ = (std::__list_node_base<RBX::Network::Replicator::JoinDataItem::InstanceItem,void *>::__link_pointer)pi;
+  if ( pi )
+    _InterlockedAdd(&pi->use_count_, 1u);
+  v7[2].__prev_ = (std::__list_node_base<RBX::Network::Replicator::JoinDataItem::InstanceItem,void *>::__link_pointer)v10;
+  v7[2].__next_ = (std::__list_node_base<RBX::Network::Replicator::JoinDataItem::InstanceItem,void *>::__link_pointer)a4;
+  v7[3].__prev_ = v11;
+  v7[3].__next_ = (std::__list_node_base<RBX::Network::Replicator::JoinDataItem::InstanceItem,void *>::__link_pointer)v12;
+  if ( v12 )
+  {
+    _InterlockedAdd(&v12->use_count_, 1u);
+    if ( !_InterlockedSub(&v12->use_count_, 1u) )
+    {
+      (*((void (__fastcall **)(boost::detail::sp_counted_base *))v12->_vptr$sp_counted_base + 2))(v12);
+      if ( !_InterlockedSub(&v12->weak_count_, 1u) )
+        (*((void (__fastcall **)(boost::detail::sp_counted_base *))v12->_vptr$sp_counted_base + 3))(v12);
+    }
+  }
+  if ( pi )
+  {
+    if ( !_InterlockedSub(&pi->use_count_, 1u) )
+    {
+      (*((void (__fastcall **)(boost::detail::sp_counted_base *))pi->_vptr$sp_counted_base + 2))(pi);
+      if ( !_InterlockedSub(&pi->weak_count_, 1u) )
+        (*((void (__fastcall **)(boost::detail::sp_counted_base *))pi->_vptr$sp_counted_base + 3))(pi);
+    }
+  }
+  v7->__next_ = &this->__end_;
+  prev = this->__end_.__prev_;
+  v7->__prev_ = this->__end_.__prev_;
+  prev->__next_ = v7;
+  this->__end_.__prev_ = v7;
+  ++this->__size_alloc_.__value_;
+}
+
+
+// Address: 0xfa4cf0 | Name: _ZNSt3__110__list_impINS_10unique_ptrIN3RBX7Network13NetworkStreamENS_14default_deleteIS4_EEEENS_9allocatorIS7_EEED2Ev
+void __fastcall std::__list_imp<std::unique_ptr<RBX::Network::NetworkStream>>::~__list_imp(
+        std::__list_imp<std::unique_ptr<RBX::Network::NetworkStream>> *this)
+{
+  std::__list_node_base<std::unique_ptr<RBX::Network::NetworkStream>,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::unique_ptr<RBX::Network::NetworkStream>> *next; // rbx
+  std::__list_node_base<std::unique_ptr<RBX::Network::NetworkStream>,void *>::__link_pointer v4; // rdx
+  std::__list_imp<std::unique_ptr<RBX::Network::NetworkStream>> *v5; // r15
+  unsigned __int64 value; // rdi
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::unique_ptr<RBX::Network::NetworkStream>> *)this->__end_.__next_;
+    v4 = next->__end_.__prev_;
+    v4->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v4;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v5 = (std::__list_imp<std::unique_ptr<RBX::Network::NetworkStream>> *)next->__end_.__next_;
+        value = next->__size_alloc_.__value_;
+        next->__size_alloc_.__value_ = 0;
+        if ( value )
+          (*(void (__fastcall **)(unsigned __int64))(*(_QWORD *)value + 8LL))(value);
+        operator delete(next);
+        next = v5;
+      }
+      while ( v5 != this );
+    }
+  }
+}
+
+
+// Address: 0x102b7a0 | Name: _ZN3RBX8Security13AslrPmcServer7popKickERNS0_7AslrPmc8KickInfoE
+bool __fastcall RBX::Security::AslrPmcServer::popKick(
+        RBX::Security::AslrPmcServer *this,
+        RBX::Security::AslrPmc::KickInfo *info)
+{
+  __int64 *v2; // rax
+  __int64 v3; // rcx
+
+  if ( !*((_QWORD *)this + 26) )
+    return 0;
+  *info = *(RBX::Security::AslrPmc::KickInfo *)(*((_QWORD *)this + 25) + 16LL);
+  v2 = (__int64 *)*((_QWORD *)this + 25);
+  v3 = *v2;
+  *(_QWORD *)(v3 + 8) = v2[1];
+  *(_QWORD *)v2[1] = v3;
+  --*((_QWORD *)this + 26);
+  operator delete(v2);
+  return 1;
+}
+
+
+// Address: 0x103ca80 | Name: _ZNSt3__110__list_impIN5boost10shared_ptrIN3RBX14AnimationTrackEEENS_9allocatorIS5_EEED2Ev
+void __fastcall std::__list_imp<boost::shared_ptr<RBX::AnimationTrack>>::~__list_imp(
+        std::__list_imp<boost::shared_ptr<RBX::AnimationTrack>> *this)
+{
+  std::__list_node_base<boost::shared_ptr<RBX::AnimationTrack>,void *>::__link_pointer prev; // rax
+  std::__list_imp<boost::shared_ptr<RBX::AnimationTrack>> *next; // r12
+  std::__list_node_base<boost::shared_ptr<RBX::AnimationTrack>,void *>::__link_pointer v3; // rdx
+  std::__list_imp<boost::shared_ptr<RBX::AnimationTrack>> *v4; // r15
+  volatile signed __int32 *v5; // rbx
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<boost::shared_ptr<RBX::AnimationTrack>> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    while ( next != this )
+    {
+      v4 = next;
+      next = (std::__list_imp<boost::shared_ptr<RBX::AnimationTrack>> *)next->__end_.__next_;
+      v5 = (volatile signed __int32 *)v4[1].__end_.__prev_;
+      if ( v5 && !_InterlockedSub(v5 + 2, 1u) )
+      {
+        (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v5 + 16LL))(v5);
+        if ( !_InterlockedSub(v5 + 3, 1u) )
+          (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v5 + 24LL))(v5);
+      }
+      operator delete(v4);
+    }
+  }
+}
+
+
+// Address: 0x1064de0 | Name: _ZNSt3__110__list_impINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS1_ImN5boost10shared_ptrIN3RBX16KeyframeSequenceEEEEEEENS5_ISE_EEE5clearEv
+void __fastcall std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::KeyframeSequence>>>>::clear(
+        std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::KeyframeSequence> > >> *this)
+{
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::KeyframeSequence> > >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::KeyframeSequence> > >> *next; // rbx
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::KeyframeSequence> > >,void *>::__link_pointer v3; // rdx
+  std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::KeyframeSequence> > >> *v4; // r12
+  volatile signed __int32 *v5; // r15
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::KeyframeSequence> > >> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v4 = (std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::KeyframeSequence> > >> *)next->__end_.__next_;
+        v5 = (volatile signed __int32 *)next[2].__end_.__next_;
+        if ( v5 )
+        {
+          if ( !_InterlockedSub(v5 + 2, 1u) )
+          {
+            (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v5 + 16LL))(v5);
+            if ( !_InterlockedSub(v5 + 3, 1u) )
+              (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v5 + 24LL))(v5);
+          }
+        }
+        if ( (next->__size_alloc_.__value_ & 1) != 0 )
+          operator delete(next[1].__end_.__next_);
+        operator delete(next);
+        next = v4;
+      }
+      while ( v4 != this );
+    }
+  }
+}
+
+
+// Address: 0x1064fd0 | Name: _ZNSt3__14listINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS1_ImN5boost10shared_ptrIN3RBX16KeyframeSequenceEEEEEEENS5_ISE_EEE5eraseENS_21__list_const_iteratorISE_PvEE
+std::list<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::KeyframeSequence> > >>::iterator __fastcall std::list<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::KeyframeSequence>>>>::erase(
+        std::list<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::KeyframeSequence> > >> *this,
+        std::list<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::KeyframeSequence> > >>::const_iterator __p)
+{
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::KeyframeSequence> > >,void *>::__link_pointer prev; // rax
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::KeyframeSequence> > >,void *>::__link_pointer next; // r14
+  volatile signed __int32 *v4; // r15
+
+  prev = __p.__ptr_->__prev_;
+  next = __p.__ptr_->__next_;
+  prev->__next_ = next;
+  __p.__ptr_->__next_->__prev_ = prev;
+  --this->__size_alloc_.__value_;
+  v4 = (volatile signed __int32 *)__p.__ptr_[3].__next_;
+  if ( v4 )
+  {
+    if ( !_InterlockedSub(v4 + 2, 1u) )
+    {
+      (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v4 + 16LL))(v4);
+      if ( !_InterlockedSub(v4 + 3, 1u) )
+        (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v4 + 24LL))(v4);
+    }
+  }
+  if ( ((__int64)__p.__ptr_[1].__prev_ & 1) != 0 )
+    operator delete(__p.__ptr_[2].__prev_);
+  operator delete(__p.__ptr_);
+  return (std::list<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::KeyframeSequence> > >>::iterator)next;
+}
+
+
+// Address: 0x11341f0 | Name: _ZNSt3__14listIN3RBX3Lua13WeakThreadRefENS_9allocatorIS3_EEE6insertINS_15__list_iteratorIS3_PvEEEESA_NS_21__list_const_iteratorIS3_S9_EET_SD_PNS_9enable_ifIXsr19__is_input_iteratorISD_EE5valueEvE4typeE
+std::list<RBX::Lua::WeakThreadRef>::iterator __fastcall std::list<RBX::Lua::WeakThreadRef>::insert<std::__list_iterator<RBX::Lua::WeakThreadRef,void *>>(
+        std::list<RBX::Lua::WeakThreadRef> *this,
+        std::list<RBX::Lua::WeakThreadRef>::const_iterator __p,
+        std::__list_iterator<RBX::Lua::WeakThreadRef,void *> __f,
+        std::__list_iterator<RBX::Lua::WeakThreadRef,void *> __l,
+        std::enable_if<true,void>::type *a5)
+{
+  std::__list_const_iterator<RBX::Lua::WeakThreadRef,void *>::__link_pointer ptr; // r15
+  char *v8; // rbx
+  std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer next; // r12
+  __int64 v10; // r14
+  std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer v11; // r15
+  std::__list_node_base<RBX::Lua::WeakThreadRef,void *> *v12; // rbp
+  std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer prev; // rax
+  char *v15; // [rsp+8h] [rbp-40h]
+
+  ptr = __p.__ptr_;
+  if ( __f.__ptr_ == __l.__ptr_ )
+    return (std::list<RBX::Lua::WeakThreadRef>::iterator)__p.__ptr_;
+  v8 = (char *)operator new(0x40u);
+  *(_QWORD *)v8 = 0;
+  RBX::Lua::WeakThreadRef::WeakThreadRef(
+    (RBX::Lua::WeakThreadRef *)(v8 + 16),
+    (const RBX::Lua::WeakThreadRef *)&__f.__ptr_[1]);
+  next = __f.__ptr_->__next_;
+  if ( next == __l.__ptr_ )
+  {
+    v10 = 1;
+    v12 = (std::__list_node_base<RBX::Lua::WeakThreadRef,void *> *)v8;
+  }
+  else
+  {
+    v10 = 1;
+    v11 = __f.__ptr_->__next_;
+    v15 = v8;
+    do
+    {
+      v12 = (std::__list_node_base<RBX::Lua::WeakThreadRef,void *> *)operator new(0x40u);
+      RBX::Lua::WeakThreadRef::WeakThreadRef(
+        (RBX::Lua::WeakThreadRef *)&v12[1],
+        (const RBX::Lua::WeakThreadRef *)&next[1]);
+      *((_QWORD *)v8 + 1) = v12;
+      v12->__prev_ = (std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer)v8;
+      ++v10;
+      v11 = v11->__next_;
+      next = v11;
+      v8 = (char *)v12;
+    }
+    while ( v11 != __l.__ptr_ );
+    v8 = v15;
+    ptr = __p.__ptr_;
+  }
+  prev = ptr->__prev_;
+  prev->__next_ = (std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer)v8;
+  *(_QWORD *)v8 = prev;
+  ptr->__prev_ = v12;
+  v12->__next_ = ptr;
+  this->__size_alloc_.__value_ += v10;
+  return (std::list<RBX::Lua::WeakThreadRef>::iterator)v8;
+}
+
+
+// Address: 0x1134370 | Name: _ZNSt3__14listIN3RBX3Lua13WeakThreadRefENS_9allocatorIS3_EEE6removeERKS3_
+void __fastcall std::list<RBX::Lua::WeakThreadRef>::remove(
+        std::list<RBX::Lua::WeakThreadRef> *this,
+        const std::list<RBX::Lua::WeakThreadRef>::value_type *__x)
+{
+  std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer next; // r13
+  bool v5; // al
+  std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer v6; // rbx
+  char v7; // cl
+  std::list<RBX::Lua::WeakThreadRef> *v8; // rsi
+  __int64 v9; // rax
+  std::list<RBX::Lua::WeakThreadRef> *v10; // rdx
+  std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer prev; // rax
+  std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer v12; // rdi
+  std::__list_node_base<RBX::Lua::WeakThreadRef,void *> *v13; // rdx
+  std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer v14; // rax
+  std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer *v15; // rbx
+  std::__list_node_base<RBX::Lua::WeakThreadRef,void *> *v16; // rdx
+  std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer *v17; // r14
+  std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer v18; // [rsp+8h] [rbp-40h] BYREF
+  void *ptr; // [rsp+10h] [rbp-38h]
+  __int64 v20; // [rsp+18h] [rbp-30h]
+
+  v18 = (std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer)&v18;
+  ptr = &v18;
+  v20 = 0;
+  next = this->__end_.__next_;
+  if ( this != (std::list<RBX::Lua::WeakThreadRef> *)next )
+  {
+    do
+    {
+      v5 = RBX::Lua::WeakThreadRef::operator==((const RBX::Lua::WeakThreadRef *)&next[1], __x);
+      v6 = next->__next_;
+      if ( v5 )
+      {
+        while ( this != (std::list<RBX::Lua::WeakThreadRef> *)v6 )
+        {
+          if ( !RBX::Lua::WeakThreadRef::operator==((const RBX::Lua::WeakThreadRef *)&v6[1], __x) )
+          {
+            v7 = 1;
+            v8 = (std::list<RBX::Lua::WeakThreadRef> *)v6;
+            if ( next != v6 )
+              goto LABEL_8;
+LABEL_15:
+            if ( !v7 )
+              goto LABEL_17;
+            goto LABEL_16;
+          }
+          v6 = v6->__next_;
+        }
+        v7 = 0;
+        v8 = this;
+        if ( next == (std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer)this )
+          goto LABEL_15;
+LABEL_8:
+        if ( &v18 != (std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer *)this )
+        {
+          v9 = 0;
+          v10 = (std::list<RBX::Lua::WeakThreadRef> *)next;
+          do
+          {
+            ++v9;
+            v10 = (std::list<RBX::Lua::WeakThreadRef> *)v10->__end_.__next_;
+          }
+          while ( v10 != v8 );
+          this->__size_alloc_.__value_ -= v9;
+          v20 += v9;
+        }
+        prev = v8->__end_.__prev_;
+        v12 = next->__prev_;
+        v12->__next_ = v8->__end_.__prev_->__next_;
+        prev->__next_->__prev_ = v12;
+        v13 = v18;
+        v18->__next_ = next;
+        next->__prev_ = v13;
+        v18 = prev;
+        prev->__next_ = (std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer)&v18;
+        if ( v7 )
+LABEL_16:
+          v6 = v8->__end_.__next_;
+      }
+LABEL_17:
+      next = v6;
+    }
+    while ( this != (std::list<RBX::Lua::WeakThreadRef> *)v6 );
+    if ( v20 )
+    {
+      v14 = v18;
+      v15 = (std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer *)ptr;
+      v16 = *(std::__list_node_base<RBX::Lua::WeakThreadRef,void *> **)ptr;
+      v16->__next_ = v18->__next_;
+      v14->__next_->__prev_ = v16;
+      v20 = 0;
+      if ( v15 != &v18 )
+      {
+        do
+        {
+          v17 = (std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer *)v15[1];
+          ((void (__fastcall *)(std::__list_node_base<RBX::Lua::WeakThreadRef,void *>::__link_pointer *))v15[2]->__next_)(v15 + 2);
+          operator delete(v15);
+          v15 = v17;
+        }
+        while ( v17 != &v18 );
+      }
+    }
+  }
+}
+
+
+// Address: 0x12138d0 | Name: _ZNSt3__110__list_impIN3RBX14AsyncHttpQueue9FailedUrlENS_9allocatorIS3_EEED2Ev
+// attributes: thunk
+void __fastcall std::__list_imp<RBX::AsyncHttpQueue::FailedUrl>::~__list_imp(
+        std::__list_imp<RBX::AsyncHttpQueue::FailedUrl> *this)
+{
+  std::__list_imp<RBX::AsyncHttpQueue::FailedUrl>::clear(this);
+}
+
+
+// Address: 0x1213a60 | Name: _ZNSt3__14listIN3RBX14AsyncHttpQueue9FailedUrlENS_9allocatorIS3_EEE5eraseENS_21__list_const_iteratorIS3_PvEES9_
+std::list<RBX::AsyncHttpQueue::FailedUrl>::iterator __fastcall std::list<RBX::AsyncHttpQueue::FailedUrl>::erase(
+        std::list<RBX::AsyncHttpQueue::FailedUrl> *this,
+        std::list<RBX::AsyncHttpQueue::FailedUrl>::const_iterator __f,
+        std::list<RBX::AsyncHttpQueue::FailedUrl>::const_iterator __l)
+{
+  std::__list_const_iterator<RBX::AsyncHttpQueue::FailedUrl,void *>::__link_pointer ptr; // rbx
+  std::__list_node_base<RBX::AsyncHttpQueue::FailedUrl,void *>::__link_pointer prev; // rax
+  std::__list_node_base<RBX::AsyncHttpQueue::FailedUrl,void *>::__link_pointer next; // rcx
+  std::__list_node_base<RBX::AsyncHttpQueue::FailedUrl,void *>::__link_pointer v7; // rdx
+  std::__list_node_base<RBX::AsyncHttpQueue::FailedUrl,void *> *v8; // r12
+
+  if ( __f.__ptr_ != __l.__ptr_ )
+  {
+    ptr = __f.__ptr_;
+    prev = __l.__ptr_->__prev_;
+    next = __l.__ptr_->__prev_->__next_;
+    v7 = __f.__ptr_->__prev_;
+    v7->__next_ = next;
+    prev->__next_->__prev_ = v7;
+    do
+    {
+      v8 = ptr->__next_;
+      --this->__size_alloc_.__value_;
+      if ( ((__int64)ptr[4].__prev_ & 1) != 0 )
+      {
+        operator delete(ptr[5].__prev_);
+        if ( ((__int64)ptr[2].__next_ & 1) != 0 )
+          goto LABEL_4;
+      }
+      else if ( ((__int64)ptr[2].__next_ & 1) != 0 )
+      {
+LABEL_4:
+        operator delete(ptr[3].__next_);
+        if ( ((__int64)ptr[1].__prev_ & 1) == 0 )
+          goto LABEL_10;
+LABEL_9:
+        operator delete(ptr[2].__prev_);
+        goto LABEL_10;
+      }
+      if ( ((__int64)ptr[1].__prev_ & 1) != 0 )
+        goto LABEL_9;
+LABEL_10:
+      operator delete(ptr);
+      ptr = v8;
+    }
+    while ( v8 != __l.__ptr_ );
+  }
+  return (std::list<RBX::AsyncHttpQueue::FailedUrl>::iterator)__l.__ptr_;
+}
+
+
+// Address: 0x12140c0 | Name: _ZNSt3__110__list_impIN3RBX14AsyncHttpQueue9FailedUrlENS_9allocatorIS3_EEE5clearEv
+void __fastcall std::__list_imp<RBX::AsyncHttpQueue::FailedUrl>::clear(
+        std::__list_imp<RBX::AsyncHttpQueue::FailedUrl> *this)
+{
+  std::__list_node_base<RBX::AsyncHttpQueue::FailedUrl,void *>::__link_pointer prev; // rax
+  std::__list_imp<RBX::AsyncHttpQueue::FailedUrl> *next; // rbx
+  std::__list_node_base<RBX::AsyncHttpQueue::FailedUrl,void *>::__link_pointer v3; // rdx
+  std::__list_imp<RBX::AsyncHttpQueue::FailedUrl> *v4; // r15
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<RBX::AsyncHttpQueue::FailedUrl> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v4 = (std::__list_imp<RBX::AsyncHttpQueue::FailedUrl> *)next->__end_.__next_;
+        if ( (next[2].__size_alloc_.__value_ & 1) != 0 )
+        {
+          operator delete(next[3].__end_.__next_);
+          if ( (next[1].__size_alloc_.__value_ & 1) != 0 )
+            goto LABEL_5;
+        }
+        else if ( (next[1].__size_alloc_.__value_ & 1) != 0 )
+        {
+LABEL_5:
+          operator delete(next[2].__end_.__next_);
+          if ( (next->__size_alloc_.__value_ & 1) == 0 )
+            goto LABEL_11;
+LABEL_10:
+          operator delete(next[1].__end_.__next_);
+          goto LABEL_11;
+        }
+        if ( (next->__size_alloc_.__value_ & 1) != 0 )
+          goto LABEL_10;
+LABEL_11:
+        operator delete(next);
+        next = v4;
+      }
+      while ( v4 != this );
+    }
+  }
+}
+
+
+// Address: 0x1229050 | Name: _ZNSt3__110__list_impINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS1_ImN5boost10shared_ptrIN3RBX24CacheableContentProvider10CachedItemEEEEEEENS5_ISF_EEE5clearEv
+void __fastcall std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::CacheableContentProvider::CachedItem>>>>::clear(
+        std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::CacheableContentProvider::CachedItem> > >> *this)
+{
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::CacheableContentProvider::CachedItem> > >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::CacheableContentProvider::CachedItem> > >> *next; // rbx
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::CacheableContentProvider::CachedItem> > >,void *>::__link_pointer v3; // rdx
+  std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::CacheableContentProvider::CachedItem> > >> *v4; // r12
+  volatile signed __int32 *v5; // r15
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::CacheableContentProvider::CachedItem> > >> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v4 = (std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::CacheableContentProvider::CachedItem> > >> *)next->__end_.__next_;
+        v5 = (volatile signed __int32 *)next[2].__end_.__next_;
+        if ( v5 )
+        {
+          if ( !_InterlockedSub(v5 + 2, 1u) )
+          {
+            (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v5 + 16LL))(v5);
+            if ( !_InterlockedSub(v5 + 3, 1u) )
+              (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v5 + 24LL))(v5);
+          }
+        }
+        if ( (next->__size_alloc_.__value_ & 1) != 0 )
+          operator delete(next[1].__end_.__next_);
+        operator delete(next);
+        next = v4;
+      }
+      while ( v4 != this );
+    }
+  }
+}
+
+
+// Address: 0x12293a0 | Name: _ZNSt3__14listINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS1_ImN5boost10shared_ptrIN3RBX24CacheableContentProvider10CachedItemEEEEEEENS5_ISF_EEE5eraseENS_21__list_const_iteratorISF_PvEE
+std::list<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::CacheableContentProvider::CachedItem> > >>::iterator __fastcall std::list<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::CacheableContentProvider::CachedItem>>>>::erase(
+        std::list<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::CacheableContentProvider::CachedItem> > >> *this,
+        std::list<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::CacheableContentProvider::CachedItem> > >>::const_iterator __p)
+{
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::CacheableContentProvider::CachedItem> > >,void *>::__link_pointer prev; // rax
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::CacheableContentProvider::CachedItem> > >,void *>::__link_pointer next; // r14
+  volatile signed __int32 *v4; // r15
+
+  prev = __p.__ptr_->__prev_;
+  next = __p.__ptr_->__next_;
+  prev->__next_ = next;
+  __p.__ptr_->__next_->__prev_ = prev;
+  --this->__size_alloc_.__value_;
+  v4 = (volatile signed __int32 *)__p.__ptr_[3].__next_;
+  if ( v4 )
+  {
+    if ( !_InterlockedSub(v4 + 2, 1u) )
+    {
+      (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v4 + 16LL))(v4);
+      if ( !_InterlockedSub(v4 + 3, 1u) )
+        (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v4 + 24LL))(v4);
+    }
+  }
+  if ( ((__int64)__p.__ptr_[1].__prev_ & 1) != 0 )
+    operator delete(__p.__ptr_[2].__prev_);
+  operator delete(__p.__ptr_);
+  return (std::list<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::CacheableContentProvider::CachedItem> > >>::iterator)next;
+}
+
+
+// Address: 0x125a920 | Name: _ZNSt3__110__list_impINS_4pairINS1_INS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_EENS1_ImN3RBX13CachedContentEEEEENS5_ISC_EEED2Ev
+void __fastcall std::__list_imp<std::pair<std::pair<std::string,std::string>,std::pair<unsigned long,RBX::CachedContent>>>::~__list_imp(
+        std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::CachedContent> >> *this)
+{
+  std::__list_node_base<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::CachedContent> >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::CachedContent> >> *next; // rbx
+  std::__list_node_base<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::CachedContent> >,void *>::__link_pointer v3; // rdx
+  std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::CachedContent> >> *v4; // r15
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::CachedContent> >> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v4 = (std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::CachedContent> >> *)next->__end_.__next_;
+        std::pair<std::pair<std::string,std::string>,std::pair<unsigned long,RBX::CachedContent>>::~pair((std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::CachedContent> > *)&next->__size_alloc_);
+        operator delete(next);
+        next = v4;
+      }
+      while ( v4 != this );
+    }
+  }
+}
+
+
+// Address: 0x125b690 | Name: _ZNSt3__110__list_impINS_4pairIN3RBX10HttpTargetENS1_ImNS2_13CachedContentEEEEENS_9allocatorIS6_EEED2Ev
+void __fastcall std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::CachedContent>>>::~__list_imp(
+        std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::CachedContent> >> *this)
+{
+  std::__list_node_base<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::CachedContent> >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::CachedContent> >> *next; // rbx
+  std::__list_node_base<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::CachedContent> >,void *>::__link_pointer v3; // rdx
+  std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::CachedContent> >> *v4; // r15
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::CachedContent> >> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v4 = (std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::CachedContent> >> *)next->__end_.__next_;
+        std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::CachedContent>>::~pair((std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::CachedContent> > *)&next->__size_alloc_);
+        operator delete(next);
+        next = v4;
+      }
+      while ( v4 != this );
+    }
+  }
+}
+
+
+// Address: 0x1263dc0 | Name: _ZNSt3__14listIN3RBX21BatchThumbnailFetcher21BatchThumbnailResultsENS_9allocatorIS3_EEE9pop_frontEv
+void __fastcall std::list<RBX::BatchThumbnailFetcher::BatchThumbnailResults>::pop_front(
+        std::list<RBX::BatchThumbnailFetcher::BatchThumbnailResults> *this)
+{
+  std::__list_node_base<RBX::BatchThumbnailFetcher::BatchThumbnailResults,void *>::__link_pointer next; // r15
+  std::__list_node_base<RBX::BatchThumbnailFetcher::BatchThumbnailResults,void *>::__link_pointer prev; // rax
+  volatile signed __int32 *v3; // r14
+  std::__list_node_base<RBX::BatchThumbnailFetcher::BatchThumbnailResults,void *> *v4; // r14
+  std::__list_node_base<RBX::BatchThumbnailFetcher::BatchThumbnailResults,void *>::__link_pointer v5; // rax
+  std::__list_node_base<RBX::BatchThumbnailFetcher::BatchThumbnailResults,void *> *v6; // rbx
+  std::__list_node_base<RBX::BatchThumbnailFetcher::BatchThumbnailResults,void *>::__link_pointer v7; // rdi
+
+  next = this->__end_.__next_;
+  prev = next->__prev_;
+  prev->__next_ = next->__next_;
+  next->__next_->__prev_ = prev;
+  --this->__size_alloc_.__value_;
+  v3 = (volatile signed __int32 *)next[3].__prev_;
+  if ( v3 )
+  {
+    if ( !_InterlockedSub(v3 + 2, 1u) )
+    {
+      (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v3 + 16LL))(v3);
+      if ( !_InterlockedSub(v3 + 3, 1u) )
+        (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v3 + 24LL))(v3);
+    }
+  }
+  v4 = next[1].__prev_;
+  if ( v4 )
+  {
+    v5 = next[1].__next_;
+    if ( v5 == v4 )
+    {
+      v7 = next[1].__prev_;
+    }
+    else
+    {
+      do
+      {
+        v6 = (std::__list_node_base<RBX::BatchThumbnailFetcher::BatchThumbnailResults,void *>::__link_pointer)((char *)v5 - 24);
+        if ( ((__int64)v5[-2].__next_ & 1) != 0 )
+          operator delete(v5[-1].__next_);
+        v5 = v6;
+      }
+      while ( v4 != v6 );
+      v7 = next[1].__prev_;
+    }
+    next[1].__next_ = v4;
+    operator delete(v7);
+  }
+  operator delete(next);
+}
+
+
+// Address: 0x12640f0 | Name: _ZNSt3__110__list_impIN3RBX21BatchThumbnailFetcher21BatchThumbnailResultsENS_9allocatorIS3_EEE5clearEv
+void __fastcall std::__list_imp<RBX::BatchThumbnailFetcher::BatchThumbnailResults>::clear(
+        std::__list_imp<RBX::BatchThumbnailFetcher::BatchThumbnailResults> *this)
+{
+  std::__list_node_base<RBX::BatchThumbnailFetcher::BatchThumbnailResults,void *>::__link_pointer prev; // rax
+  std::__list_imp<RBX::BatchThumbnailFetcher::BatchThumbnailResults> *next; // r15
+  std::__list_node_base<RBX::BatchThumbnailFetcher::BatchThumbnailResults,void *>::__link_pointer v4; // rdx
+  std::__list_imp<RBX::BatchThumbnailFetcher::BatchThumbnailResults> *v5; // r12
+  volatile signed __int32 *v6; // rbx
+  std::__list_node_base<RBX::BatchThumbnailFetcher::BatchThumbnailResults,void *> *value; // r13
+  std::__list_node_base<RBX::BatchThumbnailFetcher::BatchThumbnailResults,void *>::__link_pointer v8; // rax
+  std::__list_node_base<RBX::BatchThumbnailFetcher::BatchThumbnailResults,void *> *v9; // rbx
+  void *v10; // rdi
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<RBX::BatchThumbnailFetcher::BatchThumbnailResults> *)this->__end_.__next_;
+    v4 = next->__end_.__prev_;
+    v4->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v4;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v5 = (std::__list_imp<RBX::BatchThumbnailFetcher::BatchThumbnailResults> *)next->__end_.__next_;
+        v6 = (volatile signed __int32 *)next[2].__end_.__prev_;
+        if ( v6 )
+        {
+          if ( !_InterlockedSub(v6 + 2, 1u) )
+          {
+            (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v6 + 16LL))(v6);
+            if ( !_InterlockedSub(v6 + 3, 1u) )
+              (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v6 + 24LL))(v6);
+          }
+        }
+        value = (std::__list_node_base<RBX::BatchThumbnailFetcher::BatchThumbnailResults,void *> *)next->__size_alloc_.__value_;
+        if ( value )
+        {
+          v8 = next[1].__end_.__prev_;
+          if ( v8 == value )
+          {
+            v10 = (void *)next->__size_alloc_.__value_;
+          }
+          else
+          {
+            do
+            {
+              v9 = (std::__list_node_base<RBX::BatchThumbnailFetcher::BatchThumbnailResults,void *>::__link_pointer)((char *)v8 - 24);
+              if ( ((__int64)v8[-2].__next_ & 1) != 0 )
+                operator delete(v8[-1].__next_);
+              v8 = v9;
+            }
+            while ( value != v9 );
+            v10 = (void *)next->__size_alloc_.__value_;
+          }
+          next[1].__end_.__prev_ = value;
+          operator delete(v10);
+        }
+        operator delete(next);
+        next = v5;
+      }
+      while ( v5 != this );
+    }
+  }
+}
+
+
+// Address: 0x12651c0 | Name: _ZNSt3__110__list_impINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS1_ImN3RBX21BatchThumbnailFetcher20BatchThumbnailResultEEEEENS5_ISC_EEE5clearEv
+void __fastcall std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::BatchThumbnailFetcher::BatchThumbnailResult>>>::clear(
+        std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::BatchThumbnailFetcher::BatchThumbnailResult> >> *this)
+{
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,RBX::BatchThumbnailFetcher::BatchThumbnailResult> >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::BatchThumbnailFetcher::BatchThumbnailResult> >> *next; // rbx
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,RBX::BatchThumbnailFetcher::BatchThumbnailResult> >,void *>::__link_pointer v3; // rdx
+  std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::BatchThumbnailFetcher::BatchThumbnailResult> >> *v4; // r15
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::BatchThumbnailFetcher::BatchThumbnailResult> >> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v4 = (std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::BatchThumbnailFetcher::BatchThumbnailResult> >> *)next->__end_.__next_;
+        if ( (next[3].__size_alloc_.__value_ & 1) != 0 )
+        {
+          operator delete(next[4].__end_.__next_);
+          if ( (next[2].__size_alloc_.__value_ & 1) != 0 )
+            goto LABEL_5;
+        }
+        else if ( (next[2].__size_alloc_.__value_ & 1) != 0 )
+        {
+LABEL_5:
+          operator delete(next[3].__end_.__next_);
+          if ( (next->__size_alloc_.__value_ & 1) == 0 )
+            goto LABEL_11;
+LABEL_10:
+          operator delete(next[1].__end_.__next_);
+          goto LABEL_11;
+        }
+        if ( (next->__size_alloc_.__value_ & 1) != 0 )
+          goto LABEL_10;
+LABEL_11:
+        operator delete(next);
+        next = v4;
+      }
+      while ( v4 != this );
+    }
+  }
+}
+
+
+// Address: 0x1290620 | Name: _ZNSt3__14listIN3RBX9Analytics8InfluxDb6PointsENS_9allocatorIS4_EEE9push_backEOS4_
+void __fastcall std::list<RBX::Analytics::InfluxDb::Points>::push_back(
+        std::list<RBX::Analytics::InfluxDb::Points> *this,
+        std::list<RBX::Analytics::InfluxDb::Points>::value_type *__x)
+{
+  char *v2; // rbx
+  __m128i v3; // xmm1
+  double v4; // xmm0_8
+  unsigned __int64 v5; // rdx
+  unsigned __int64 v6; // rax
+  __int64 v7; // rax
+  unsigned __int64 v8; // rax
+  unsigned __int64 v9; // rax
+  std::__list_node_base<RBX::Analytics::InfluxDb::Points,void *>::__link_pointer prev; // rax
+  float v11; // [rsp+0h] [rbp-24h]
+
+  v2 = (char *)operator new(0x60u);
+  *(_QWORD *)v2 = 0;
+  v2[16] = 0;
+  v3 = (__m128i)_mm_sub_pd(
+                  (__m128d)_mm_unpacklo_ps((__m128)*((unsigned __int64 *)__x + 2), (__m128)xmmword_3E4930),
+                  *(__m128d *)(&errorFunction.functor.data + 8));
+  v11 = *((float *)__x + 6);
+  v4 = floor((*(double *)_mm_shuffle_epi32(v3, 78).m128i_i64 + *(double *)v3.m128i_i64) / v11) + 1.0;
+  v5 = (unsigned int)(int)v4;
+  if ( v4 >= 9.223372036854776e18 )
+    v5 = (unsigned int)(int)(v4 - 9.223372036854776e18) ^ 0x8000000000000000LL;
+  v6 = -1;
+  if ( v4 < 1.844674407370955e19 )
+    v6 = v5;
+  if ( v6 >= 5 )
+  {
+    v8 = (v6 - 1) | ((v6 - 1) >> 1) | (((v6 - 1) | ((v6 - 1) >> 1)) >> 2);
+    v9 = v8 | (v8 >> 4) | ((v8 | (v8 >> 4)) >> 8);
+    v7 = (v9 | (v9 >> 16) | ((v9 | (v9 >> 16)) >> 32)) + 1;
+  }
+  else
+  {
+    v7 = 4;
+  }
+  *((_QWORD *)v2 + 3) = v7;
+  *((_QWORD *)v2 + 4) = 0;
+  *((float *)v2 + 10) = v11;
+  *((_OWORD *)v2 + 3) = 0;
+  boost::unordered::detail::table<boost::unordered::detail::map<std::allocator<std::pair<std::string const,std::string>>,std::string,std::string,boost::hash<std::string>,std::equal_to<std::string>>>::init(
+    (boost::unordered::detail::table<boost::unordered::detail::map<std::allocator<std::pair<const std::string,std::string > >,std::string,std::string,boost::hash<std::string>,std::equal_to<std::string > > > *)(v2 + 16),
+    (const boost::unordered::detail::table<boost::unordered::detail::map<std::allocator<std::pair<const std::string,std::string > >,std::string,std::string,boost::hash<std::string>,std::equal_to<std::string > > > *)__x);
+  std::string::basic_string(v2 + 64, (char *)__x + 48);
+  v2[88] = *((_BYTE *)__x + 72);
+  *((_QWORD *)v2 + 1) = this;
+  prev = this->__end_.__prev_;
+  *(_QWORD *)v2 = this->__end_.__prev_;
+  prev->__next_ = (std::__list_node_base<RBX::Analytics::InfluxDb::Points,void *>::__link_pointer)v2;
+  this->__end_.__prev_ = (std::__list_node_base<RBX::Analytics::InfluxDb::Points,void *>::__link_pointer)v2;
+  ++this->__size_alloc_.__value_;
+}
+
+
+// Address: 0x12f0560 | Name: _ZNSt3__14listINS_4pairIN3RBX10HttpTargetENS1_ImNS2_13LuaWebService23CachedLuaWebServiceInfoEEEEENS_9allocatorIS7_EEE5eraseENS_21__list_const_iteratorIS7_PvEE
+std::list<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >>::iterator __fastcall std::list<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo>>>::erase(
+        std::list<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >> *this,
+        std::list<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >>::const_iterator __p)
+{
+  std::__list_node_base<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer prev; // rax
+  std::__list_node_base<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer next; // r14
+  std::__list_node_base<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer v4; // rax
+
+  prev = __p.__ptr_->__prev_;
+  next = __p.__ptr_->__next_;
+  prev->__next_ = next;
+  __p.__ptr_->__next_->__prev_ = prev;
+  --this->__size_alloc_.__value_;
+  v4 = __p.__ptr_[6].__next_;
+  if ( v4 )
+    ((void (__fastcall *)(std::__list_const_iterator<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer))v4[1].__prev_)(__p.__ptr_ + 7);
+  if ( ((__int64)__p.__ptr_[4].__prev_ & 1) == 0 )
+  {
+    if ( ((__int64)__p.__ptr_[2].__next_ & 1) == 0 )
+      goto LABEL_5;
+LABEL_9:
+    operator delete(__p.__ptr_[3].__next_);
+    if ( ((__int64)__p.__ptr_[1].__prev_ & 1) == 0 )
+      goto LABEL_7;
+    goto LABEL_6;
+  }
+  operator delete(__p.__ptr_[5].__prev_);
+  if ( ((__int64)__p.__ptr_[2].__next_ & 1) != 0 )
+    goto LABEL_9;
+LABEL_5:
+  if ( ((__int64)__p.__ptr_[1].__prev_ & 1) != 0 )
+LABEL_6:
+    operator delete(__p.__ptr_[2].__prev_);
+LABEL_7:
+  operator delete(__p.__ptr_);
+  return (std::list<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >>::iterator)next;
+}
+
+
+// Address: 0x12f11e0 | Name: _ZNSt3__14listINS_4pairINS1_INS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_EENS1_ImN3RBX13LuaWebService23CachedLuaWebServiceInfoEEEEENS5_ISD_EEE5eraseENS_21__list_const_iteratorISD_PvEE
+std::list<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >>::iterator __fastcall std::list<std::pair<std::pair<std::string,std::string>,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo>>>::erase(
+        std::list<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >> *this,
+        std::list<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >>::const_iterator __p)
+{
+  std::__list_node_base<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer prev; // rax
+  std::__list_node_base<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer next; // r14
+  std::__list_node_base<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer v4; // rax
+
+  prev = __p.__ptr_->__prev_;
+  next = __p.__ptr_->__next_;
+  prev->__next_ = next;
+  __p.__ptr_->__next_->__prev_ = prev;
+  --this->__size_alloc_.__value_;
+  v4 = __p.__ptr_[5].__prev_;
+  if ( v4 )
+    ((void (__fastcall *)(std::__list_node_base<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer *))v4[1].__prev_)(&__p.__ptr_[5].__next_);
+  if ( ((__int64)__p.__ptr_[2].__next_ & 1) != 0 )
+    operator delete(__p.__ptr_[3].__next_);
+  if ( ((__int64)__p.__ptr_[1].__prev_ & 1) != 0 )
+    operator delete(__p.__ptr_[2].__prev_);
+  operator delete(__p.__ptr_);
+  return (std::list<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >>::iterator)next;
+}
+
+
+// Address: 0x12f1330 | Name: _ZNSt3__14listINS_4pairINS1_INS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_EENS1_ImN3RBX13LuaWebService23CachedLuaWebServiceInfoEEEEENS5_ISD_EEE10push_frontEOSD_
+void __fastcall std::list<std::pair<std::pair<std::string,std::string>,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo>>>::push_front(
+        std::list<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >> *this,
+        std::list<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >>::value_type *__x)
+{
+  char *v2; // r15
+  __int64 v3; // rax
+  __int64 v4; // rax
+  __int64 v5; // rax
+  std::__list_node_base<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer next; // rax
+
+  v2 = (char *)operator new(0xB8u);
+  *(_QWORD *)v2 = 0;
+  *((_QWORD *)v2 + 4) = *((_QWORD *)__x + 2);
+  *((_OWORD *)v2 + 1) = *(_OWORD *)__x;
+  *(_OWORD *)__x = 0;
+  *((_QWORD *)__x + 2) = 0;
+  *((_QWORD *)v2 + 7) = *((_QWORD *)__x + 5);
+  *(_OWORD *)(v2 + 40) = *(_OWORD *)((char *)__x + 24);
+  *(_OWORD *)((char *)__x + 24) = 0;
+  *((_QWORD *)__x + 5) = 0;
+  *((_OWORD *)v2 + 4) = *((_OWORD *)__x + 3);
+  *((_QWORD *)v2 + 10) = 0;
+  v3 = *((_QWORD *)__x + 8);
+  if ( v3 )
+  {
+    (*(void (__fastcall **)(char *, char *))(v3 + 8))((char *)__x + 72, v2 + 88);
+    v4 = *((_QWORD *)__x + 8);
+    *((_QWORD *)v2 + 10) = v4;
+    if ( v4 )
+    {
+      (*(void (__fastcall **)(char *))(v4 + 16))((char *)__x + 72);
+      *((_QWORD *)__x + 8) = 0;
+    }
+  }
+  else
+  {
+    *((_QWORD *)v2 + 10) = 0;
+  }
+  *((_QWORD *)__x + 7) = RBX::Reflection::Type::getSingleton<void>();
+  v5 = *((_QWORD *)__x + 8);
+  if ( v5 )
+  {
+    (*(void (__fastcall **)(char *))(v5 + 16))((char *)__x + 72);
+    *((_QWORD *)__x + 8) = 0;
+  }
+  *(_QWORD *)v2 = this;
+  next = this->__end_.__next_;
+  *((_QWORD *)v2 + 1) = next;
+  next->__prev_ = (std::__list_node_base<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer)v2;
+  this->__end_.__next_ = (std::__list_node_base<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer)v2;
+  ++this->__size_alloc_.__value_;
+}
+
+
+// Address: 0x12f2680 | Name: _ZNSt3__110__list_impINS_4pairINS1_INS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_EENS1_ImN3RBX13LuaWebService23CachedLuaWebServiceInfoEEEEENS5_ISD_EEED2Ev
+// attributes: thunk
+void __fastcall std::__list_imp<std::pair<std::pair<std::string,std::string>,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo>>>::~__list_imp(
+        std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >> *this)
+{
+  std::__list_imp<std::pair<std::pair<std::string,std::string>,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo>>>::clear(this);
+}
+
+
+// Address: 0x12f2750 | Name: _ZNSt3__110__list_impINS_4pairINS1_INS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_EENS1_ImN3RBX13LuaWebService23CachedLuaWebServiceInfoEEEEENS5_ISD_EEE5clearEv
+void __fastcall std::__list_imp<std::pair<std::pair<std::string,std::string>,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo>>>::clear(
+        std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >> *this)
+{
+  std::__list_node_base<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >> *next; // rbx
+  std::__list_node_base<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer v3; // rdx
+  std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >> *v4; // r15
+  std::__list_node_base<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer v5; // rax
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v4 = (std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >> *)next->__end_.__next_;
+        v5 = next[3].__end_.__next_;
+        if ( v5 )
+          ((void (__fastcall *)(std::__compressed_pair<unsigned long> *))v5[1].__prev_)(&next[3].__size_alloc_);
+        if ( (next[1].__size_alloc_.__value_ & 1) != 0 )
+          operator delete(next[2].__end_.__next_);
+        if ( (next->__size_alloc_.__value_ & 1) != 0 )
+          operator delete(next[1].__end_.__next_);
+        operator delete(next);
+        next = v4;
+      }
+      while ( v4 != this );
+    }
+  }
+}
+
+
+// Address: 0x12f2b40 | Name: _ZNSt3__110__list_impINS_4pairIN3RBX10HttpTargetENS1_ImNS2_13LuaWebService23CachedLuaWebServiceInfoEEEEENS_9allocatorIS7_EEE5clearEv
+void __fastcall std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo>>>::clear(
+        std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >> *this)
+{
+  std::__list_node_base<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >> *next; // rbx
+  std::__list_node_base<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer v3; // rdx
+  std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >> *v4; // r15
+  std::__list_node_base<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >,void *>::__link_pointer v5; // rax
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v4 = (std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedLuaWebServiceInfo> >> *)next->__end_.__next_;
+        v5 = next[4].__end_.__next_;
+        if ( v5 )
+          ((void (__fastcall *)(std::__compressed_pair<unsigned long> *))v5[1].__prev_)(&next[4].__size_alloc_);
+        if ( (next[2].__size_alloc_.__value_ & 1) != 0 )
+        {
+          operator delete(next[3].__end_.__next_);
+          if ( (next[1].__size_alloc_.__value_ & 1) != 0 )
+            goto LABEL_5;
+        }
+        else if ( (next[1].__size_alloc_.__value_ & 1) != 0 )
+        {
+LABEL_5:
+          operator delete(next[2].__end_.__next_);
+          if ( (next->__size_alloc_.__value_ & 1) == 0 )
+            goto LABEL_13;
+LABEL_12:
+          operator delete(next[1].__end_.__next_);
+          goto LABEL_13;
+        }
+        if ( (next->__size_alloc_.__value_ & 1) != 0 )
+          goto LABEL_12;
+LABEL_13:
+        operator delete(next);
+        next = v4;
+      }
+      while ( v4 != this );
+    }
+  }
+}
+
+
+// Address: 0x12f3b50 | Name: _ZNSt3__110__list_impINS_4pairINS1_INS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_EENS1_ImN3RBX13LuaWebService26CachedRawLuaWebServiceInfoEEEEENS5_ISD_EEED2Ev
+// attributes: thunk
+void __fastcall std::__list_imp<std::pair<std::pair<std::string,std::string>,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo>>>::~__list_imp(
+        std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >> *this)
+{
+  std::__list_imp<std::pair<std::pair<std::string,std::string>,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo>>>::clear(this);
+}
+
+
+// Address: 0x12f40a0 | Name: _ZNSt3__110__list_impINS_4pairINS1_INS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_EENS1_ImN3RBX13LuaWebService26CachedRawLuaWebServiceInfoEEEEENS5_ISD_EEE5clearEv
+void __fastcall std::__list_imp<std::pair<std::pair<std::string,std::string>,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo>>>::clear(
+        std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >> *this)
+{
+  std::__list_node_base<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >> *next; // rbx
+  std::__list_node_base<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >,void *>::__link_pointer v3; // rdx
+  std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >> *v4; // r15
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v4 = (std::__list_imp<std::pair<std::pair<std::string,std::string >,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >> *)next->__end_.__next_;
+        if ( ((__int64)next[3].__end_.__prev_ & 1) != 0 )
+        {
+          operator delete((void *)next[3].__size_alloc_.__value_);
+          if ( (next[1].__size_alloc_.__value_ & 1) != 0 )
+            goto LABEL_5;
+        }
+        else if ( (next[1].__size_alloc_.__value_ & 1) != 0 )
+        {
+LABEL_5:
+          operator delete(next[2].__end_.__next_);
+          if ( (next->__size_alloc_.__value_ & 1) == 0 )
+            goto LABEL_11;
+LABEL_10:
+          operator delete(next[1].__end_.__next_);
+          goto LABEL_11;
+        }
+        if ( (next->__size_alloc_.__value_ & 1) != 0 )
+          goto LABEL_10;
+LABEL_11:
+        operator delete(next);
+        next = v4;
+      }
+      while ( v4 != this );
+    }
+  }
+}
+
+
+// Address: 0x12f55c0 | Name: _ZNSt3__110__list_impINS_4pairIN3RBX10HttpTargetENS1_ImNS2_13LuaWebService26CachedRawLuaWebServiceInfoEEEEENS_9allocatorIS7_EEE5clearEv
+void __fastcall std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo>>>::clear(
+        std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >> *this)
+{
+  std::__list_node_base<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >> *next; // rbx
+  std::__list_node_base<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >,void *>::__link_pointer v3; // rdx
+  std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >> *v4; // r15
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v4 = (std::__list_imp<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >> *)next->__end_.__next_;
+        if ( ((__int64)next[4].__end_.__prev_ & 1) != 0 )
+        {
+          operator delete((void *)next[4].__size_alloc_.__value_);
+          if ( (next[2].__size_alloc_.__value_ & 1) != 0 )
+            goto LABEL_5;
+        }
+        else if ( (next[2].__size_alloc_.__value_ & 1) != 0 )
+        {
+LABEL_5:
+          operator delete(next[3].__end_.__next_);
+          if ( (next[1].__size_alloc_.__value_ & 1) != 0 )
+            goto LABEL_6;
+          goto LABEL_11;
+        }
+        if ( (next[1].__size_alloc_.__value_ & 1) != 0 )
+        {
+LABEL_6:
+          operator delete(next[2].__end_.__next_);
+          if ( (next->__size_alloc_.__value_ & 1) == 0 )
+            goto LABEL_13;
+LABEL_12:
+          operator delete(next[1].__end_.__next_);
+          goto LABEL_13;
+        }
+LABEL_11:
+        if ( (next->__size_alloc_.__value_ & 1) != 0 )
+          goto LABEL_12;
+LABEL_13:
+        operator delete(next);
+        next = v4;
+      }
+      while ( v4 != this );
+    }
+  }
+}
+
+
+// Address: 0x12f5870 | Name: _ZNSt3__14listINS_4pairIN3RBX10HttpTargetENS1_ImNS2_13LuaWebService26CachedRawLuaWebServiceInfoEEEEENS_9allocatorIS7_EEE5eraseENS_21__list_const_iteratorIS7_PvEE
+std::list<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >>::iterator __fastcall std::list<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo>>>::erase(
+        std::list<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >> *this,
+        std::list<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >>::const_iterator __p)
+{
+  std::__list_node_base<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >,void *>::__link_pointer prev; // rax
+  std::__list_node_base<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >,void *>::__link_pointer next; // r14
+
+  prev = __p.__ptr_->__prev_;
+  next = __p.__ptr_->__next_;
+  prev->__next_ = next;
+  __p.__ptr_->__next_->__prev_ = prev;
+  --this->__size_alloc_.__value_;
+  if ( ((__int64)__p.__ptr_[6].__prev_ & 1) != 0 )
+  {
+    operator delete(__p.__ptr_[7].__prev_);
+    if ( ((__int64)__p.__ptr_[4].__prev_ & 1) == 0 )
+    {
+LABEL_3:
+      if ( ((__int64)__p.__ptr_[2].__next_ & 1) == 0 )
+        goto LABEL_4;
+LABEL_9:
+      operator delete(__p.__ptr_[3].__next_);
+      if ( ((__int64)__p.__ptr_[1].__prev_ & 1) == 0 )
+        goto LABEL_6;
+      goto LABEL_5;
+    }
+  }
+  else if ( ((__int64)__p.__ptr_[4].__prev_ & 1) == 0 )
+  {
+    goto LABEL_3;
+  }
+  operator delete(__p.__ptr_[5].__prev_);
+  if ( ((__int64)__p.__ptr_[2].__next_ & 1) != 0 )
+    goto LABEL_9;
+LABEL_4:
+  if ( ((__int64)__p.__ptr_[1].__prev_ & 1) != 0 )
+LABEL_5:
+    operator delete(__p.__ptr_[2].__prev_);
+LABEL_6:
+  operator delete(__p.__ptr_);
+  return (std::list<std::pair<RBX::HttpTarget,std::pair<unsigned long,RBX::LuaWebService::CachedRawLuaWebServiceInfo> >>::iterator)next;
+}
+
+
+// Address: 0x1370a30 | Name: _ZNSt3__110__list_impINS_4pairIN3RBX10HttpTargetENS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS7_ISA_EEED2Ev
+// attributes: thunk
+void __fastcall std::__list_imp<std::pair<RBX::HttpTarget,std::string>>::~__list_imp(
+        std::__list_imp<std::pair<RBX::HttpTarget,std::string >> *this)
+{
+  std::__list_imp<std::pair<RBX::HttpTarget,std::string>>::clear(this);
+}
+
+
+// Address: 0x1370a40 | Name: _ZNSt3__110__list_impIN3RBX18BatchAssetApiState13RequestResultENS_9allocatorIS3_EEED2Ev
+// attributes: thunk
+void __fastcall std::__list_imp<RBX::BatchAssetApiState::RequestResult>::~__list_imp(
+        std::__list_imp<RBX::BatchAssetApiState::RequestResult> *this)
+{
+  std::__list_imp<RBX::BatchAssetApiState::RequestResult>::clear(this);
+}
+
+
+// Address: 0x1370a50 | Name: _ZNSt3__110__list_impIdNS_9allocatorIdEEED2Ev
+void __fastcall std::__list_imp<double>::~__list_imp(std::__list_imp<double> *this)
+{
+  std::__list_node_base<double,void *>::__link_pointer prev; // rax
+  std::__list_imp<double> *next; // rdi
+  std::__list_node_base<double,void *>::__link_pointer v4; // rdx
+  std::__list_imp<double> *v5; // rbx
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<double> *)this->__end_.__next_;
+    v4 = next->__end_.__prev_;
+    v4->__next_ = prev->__next_;
+    prev->__next_->__prev_ = v4;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v5 = (std::__list_imp<double> *)next->__end_.__next_;
+        operator delete(next);
+        next = v5;
+      }
+      while ( v5 != this );
+    }
+  }
+}
+
+
+// Address: 0x1370ab0 | Name: _ZNSt3__110__list_impINS_14__map_iteratorINS_15__tree_iteratorINS_12__value_typeIN3RBX10HttpTargetENS4_18BatchAssetApiState3RecEEEPNS_11__tree_nodeIS8_PvEElEEEENS_9allocatorISE_EEED2Ev
+void __fastcall std::__list_imp<std::__map_iterator<std::__tree_iterator<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,std::__tree_node<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,void *> *,long>>>::~__list_imp(
+        std::__list_imp<std::__map_iterator<std::__tree_iterator<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,std::__tree_node<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,void *> *,long> >> *this)
+{
+  std::__list_node_base<std::__map_iterator<std::__tree_iterator<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,std::__tree_node<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,void *> *,long> >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::__map_iterator<std::__tree_iterator<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,std::__tree_node<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,void *> *,long> >> *next; // rdi
+  std::__list_node_base<std::__map_iterator<std::__tree_iterator<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,std::__tree_node<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,void *> *,long> >,void *>::__link_pointer v4; // rdx
+  std::__list_imp<std::__map_iterator<std::__tree_iterator<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,std::__tree_node<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,void *> *,long> >> *v5; // rbx
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::__map_iterator<std::__tree_iterator<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,std::__tree_node<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,void *> *,long> >> *)this->__end_.__next_;
+    v4 = next->__end_.__prev_;
+    v4->__next_ = prev->__next_;
+    prev->__next_->__prev_ = v4;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v5 = (std::__list_imp<std::__map_iterator<std::__tree_iterator<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,std::__tree_node<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,void *> *,long> >> *)next->__end_.__next_;
+        operator delete(next);
+        next = v5;
+      }
+      while ( v5 != this );
+    }
+  }
+}
+
+
+// Address: 0x1370c70 | Name: _ZNSt3__14listIN3RBX18BatchAssetApiState13RequestResultENS_9allocatorIS3_EEE5eraseENS_21__list_const_iteratorIS3_PvEE
+std::list<RBX::BatchAssetApiState::RequestResult>::iterator __fastcall std::list<RBX::BatchAssetApiState::RequestResult>::erase(
+        std::list<RBX::BatchAssetApiState::RequestResult> *this,
+        std::list<RBX::BatchAssetApiState::RequestResult>::const_iterator __p)
+{
+  std::__list_node_base<RBX::BatchAssetApiState::RequestResult,void *>::__link_pointer prev; // rax
+  std::__list_node_base<RBX::BatchAssetApiState::RequestResult,void *>::__link_pointer next; // r14
+  volatile signed __int32 *v4; // r15
+  volatile signed __int64 *v5; // r15
+
+  prev = __p.__ptr_->__prev_;
+  next = __p.__ptr_->__next_;
+  prev->__next_ = next;
+  __p.__ptr_->__next_->__prev_ = prev;
+  --this->__size_alloc_.__value_;
+  v4 = (volatile signed __int32 *)__p.__ptr_[2].__next_;
+  if ( v4 )
+  {
+    if ( !_InterlockedSub(v4 + 2, 1u) )
+    {
+      (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v4 + 16LL))(v4);
+      if ( !_InterlockedSub(v4 + 3, 1u) )
+        (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v4 + 24LL))(v4);
+    }
+  }
+  v5 = (volatile signed __int64 *)__p.__ptr_[1].__next_;
+  if ( v5 && !_InterlockedExchangeAdd64(v5 + 1, 0xFFFFFFFFFFFFFFFFLL) )
+  {
+    (*(void (__fastcall **)(volatile signed __int64 *))(*v5 + 16))(v5);
+    std::__shared_weak_count::__release_weak((std::__shared_weak_count *)v5);
+  }
+  operator delete(__p.__ptr_);
+  return (std::list<RBX::BatchAssetApiState::RequestResult>::iterator)next;
+}
+
+
+// Address: 0x1370d00 | Name: _ZNSt3__14listINS_4pairIN3RBX10HttpTargetENS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS7_ISA_EEE9pop_frontEv
+void __fastcall std::list<std::pair<RBX::HttpTarget,std::string>>::pop_front(
+        std::list<std::pair<RBX::HttpTarget,std::string >> *this)
+{
+  std::__list_node_base<std::pair<RBX::HttpTarget,std::string >,void *>::__link_pointer next; // rbx
+  std::__list_node_base<std::pair<RBX::HttpTarget,std::string >,void *>::__link_pointer prev; // rax
+
+  next = this->__end_.__next_;
+  prev = next->__prev_;
+  prev->__next_ = next->__next_;
+  next->__next_->__prev_ = prev;
+  --this->__size_alloc_.__value_;
+  if ( ((__int64)next[5].__next_ & 1) != 0 )
+  {
+    operator delete(next[6].__next_);
+    if ( ((__int64)next[4].__prev_ & 1) == 0 )
+    {
+LABEL_3:
+      if ( ((__int64)next[2].__next_ & 1) == 0 )
+        goto LABEL_4;
+LABEL_9:
+      operator delete(next[3].__next_);
+      if ( ((__int64)next[1].__prev_ & 1) == 0 )
+        goto LABEL_6;
+      goto LABEL_5;
+    }
+  }
+  else if ( ((__int64)next[4].__prev_ & 1) == 0 )
+  {
+    goto LABEL_3;
+  }
+  operator delete(next[5].__prev_);
+  if ( ((__int64)next[2].__next_ & 1) != 0 )
+    goto LABEL_9;
+LABEL_4:
+  if ( ((__int64)next[1].__prev_ & 1) != 0 )
+LABEL_5:
+    operator delete(next[2].__prev_);
+LABEL_6:
+  operator delete(next);
+}
+
+
+// Address: 0x1370f70 | Name: _ZNSt3__110__list_impINS_4pairIN3RBX10HttpTargetENS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS7_ISA_EEE5clearEv
+void __fastcall std::__list_imp<std::pair<RBX::HttpTarget,std::string>>::clear(
+        std::__list_imp<std::pair<RBX::HttpTarget,std::string >> *this)
+{
+  std::__list_node_base<std::pair<RBX::HttpTarget,std::string >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<RBX::HttpTarget,std::string >> *next; // rbx
+  std::__list_node_base<std::pair<RBX::HttpTarget,std::string >,void *>::__link_pointer v3; // rdx
+  std::__list_imp<std::pair<RBX::HttpTarget,std::string >> *v4; // r15
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<RBX::HttpTarget,std::string >> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v4 = (std::__list_imp<std::pair<RBX::HttpTarget,std::string >> *)next->__end_.__next_;
+        if ( (next[3].__size_alloc_.__value_ & 1) != 0 )
+        {
+          operator delete(next[4].__end_.__next_);
+          if ( (next[2].__size_alloc_.__value_ & 1) != 0 )
+            goto LABEL_5;
+        }
+        else if ( (next[2].__size_alloc_.__value_ & 1) != 0 )
+        {
+LABEL_5:
+          operator delete(next[3].__end_.__next_);
+          if ( (next[1].__size_alloc_.__value_ & 1) != 0 )
+            goto LABEL_6;
+          goto LABEL_11;
+        }
+        if ( (next[1].__size_alloc_.__value_ & 1) != 0 )
+        {
+LABEL_6:
+          operator delete(next[2].__end_.__next_);
+          if ( (next->__size_alloc_.__value_ & 1) == 0 )
+            goto LABEL_13;
+LABEL_12:
+          operator delete(next[1].__end_.__next_);
+          goto LABEL_13;
+        }
+LABEL_11:
+        if ( (next->__size_alloc_.__value_ & 1) != 0 )
+          goto LABEL_12;
+LABEL_13:
+        operator delete(next);
+        next = v4;
+      }
+      while ( v4 != this );
+    }
+  }
+}
+
+
+// Address: 0x1371020 | Name: _ZNSt3__110__list_impIN3RBX18BatchAssetApiState13RequestResultENS_9allocatorIS3_EEE5clearEv
+void __fastcall std::__list_imp<RBX::BatchAssetApiState::RequestResult>::clear(
+        std::__list_imp<RBX::BatchAssetApiState::RequestResult> *this)
+{
+  std::__list_node_base<RBX::BatchAssetApiState::RequestResult,void *>::__link_pointer prev; // rax
+  std::__list_imp<RBX::BatchAssetApiState::RequestResult> *next; // r12
+  std::__list_node_base<RBX::BatchAssetApiState::RequestResult,void *>::__link_pointer v3; // rdx
+  std::__list_imp<RBX::BatchAssetApiState::RequestResult> *v4; // r15
+  volatile signed __int32 *value; // rbx
+  volatile signed __int64 *v6; // rbx
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<RBX::BatchAssetApiState::RequestResult> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    while ( next != this )
+    {
+      v4 = next;
+      next = (std::__list_imp<RBX::BatchAssetApiState::RequestResult> *)next->__end_.__next_;
+      value = (volatile signed __int32 *)v4[1].__size_alloc_.__value_;
+      if ( value )
+      {
+        if ( !_InterlockedSub(value + 2, 1u) )
+        {
+          (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)value + 16LL))(value);
+          if ( !_InterlockedSub(value + 3, 1u) )
+            (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)value + 24LL))(value);
+        }
+      }
+      v6 = (volatile signed __int64 *)v4[1].__end_.__prev_;
+      if ( v6 )
+      {
+        if ( !_InterlockedExchangeAdd64(v6 + 1, 0xFFFFFFFFFFFFFFFFLL) )
+        {
+          (*(void (__fastcall **)(volatile signed __int64 *))(*v6 + 16))(v6);
+          std::__shared_weak_count::__release_weak((std::__shared_weak_count *)v6);
+        }
+      }
+      operator delete(v4);
+    }
+  }
+}
+
+
+// Address: 0x14b94b0 | Name: _ZNK3RBX20ChangeHistoryService16getWaypointCountEv
+int __fastcall RBX::ChangeHistoryService::getWaypointCount(const RBX::ChangeHistoryService *this)
+{
+  return this->waypoints.__size_alloc_.__value_;
+}
+
+
+// Address: 0x14e4d30 | Name: _ZNSt3__110__list_impINS_4pairIN3RBX11ChatService18MessageAndSenderIdENS1_ImNS2_16TextFilterResultEEEEENS_9allocatorIS7_EEE5clearEv
+void __fastcall std::__list_imp<std::pair<RBX::ChatService::MessageAndSenderId,std::pair<unsigned long,RBX::TextFilterResult>>>::clear(
+        std::__list_imp<std::pair<RBX::ChatService::MessageAndSenderId,std::pair<unsigned long,RBX::TextFilterResult> >> *this)
+{
+  std::__list_node_base<std::pair<RBX::ChatService::MessageAndSenderId,std::pair<unsigned long,RBX::TextFilterResult> >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<RBX::ChatService::MessageAndSenderId,std::pair<unsigned long,RBX::TextFilterResult> >> *next; // rbx
+  std::__list_node_base<std::pair<RBX::ChatService::MessageAndSenderId,std::pair<unsigned long,RBX::TextFilterResult> >,void *>::__link_pointer v3; // rdx
+  std::__list_imp<std::pair<RBX::ChatService::MessageAndSenderId,std::pair<unsigned long,RBX::TextFilterResult> >> *v4; // r15
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<RBX::ChatService::MessageAndSenderId,std::pair<unsigned long,RBX::TextFilterResult> >> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v4 = (std::__list_imp<std::pair<RBX::ChatService::MessageAndSenderId,std::pair<unsigned long,RBX::TextFilterResult> >> *)next->__end_.__next_;
+        if ( ((__int64)next[5].__end_.__prev_ & 1) != 0 )
+        {
+          operator delete((void *)next[5].__size_alloc_.__value_);
+          if ( ((__int64)next[4].__end_.__prev_ & 1) != 0 )
+            goto LABEL_5;
+        }
+        else if ( ((__int64)next[4].__end_.__prev_ & 1) != 0 )
+        {
+LABEL_5:
+          operator delete((void *)next[4].__size_alloc_.__value_);
+          if ( ((__int64)next[3].__end_.__prev_ & 1) != 0 )
+            goto LABEL_6;
+          goto LABEL_11;
+        }
+        if ( ((__int64)next[3].__end_.__prev_ & 1) != 0 )
+        {
+LABEL_6:
+          operator delete((void *)next[3].__size_alloc_.__value_);
+          if ( (next->__size_alloc_.__value_ & 1) == 0 )
+            goto LABEL_13;
+LABEL_12:
+          operator delete(next[1].__end_.__next_);
+          goto LABEL_13;
+        }
+LABEL_11:
+        if ( (next->__size_alloc_.__value_ & 1) != 0 )
+          goto LABEL_12;
+LABEL_13:
+        operator delete(next);
+        next = v4;
+      }
+      while ( v4 != this );
+    }
+  }
+}
+
+
+// Address: 0x14e5070 | Name: _ZNSt3__14listINS_4pairIN3RBX11ChatService18MessageAndSenderIdENS1_ImNS2_16TextFilterResultEEEEENS_9allocatorIS7_EEE5eraseENS_21__list_const_iteratorIS7_PvEE
+std::list<std::pair<RBX::ChatService::MessageAndSenderId,std::pair<unsigned long,RBX::TextFilterResult> >>::iterator __fastcall std::list<std::pair<RBX::ChatService::MessageAndSenderId,std::pair<unsigned long,RBX::TextFilterResult>>>::erase(
+        std::list<std::pair<RBX::ChatService::MessageAndSenderId,std::pair<unsigned long,RBX::TextFilterResult> >> *this,
+        std::list<std::pair<RBX::ChatService::MessageAndSenderId,std::pair<unsigned long,RBX::TextFilterResult> >>::const_iterator __p)
+{
+  std::__list_node_base<std::pair<RBX::ChatService::MessageAndSenderId,std::pair<unsigned long,RBX::TextFilterResult> >,void *>::__link_pointer prev; // rax
+  std::__list_node_base<std::pair<RBX::ChatService::MessageAndSenderId,std::pair<unsigned long,RBX::TextFilterResult> >,void *>::__link_pointer next; // r14
+
+  prev = __p.__ptr_->__prev_;
+  next = __p.__ptr_->__next_;
+  prev->__next_ = next;
+  __p.__ptr_->__next_->__prev_ = prev;
+  --this->__size_alloc_.__value_;
+  if ( ((__int64)__p.__ptr_[7].__next_ & 1) != 0 )
+  {
+    operator delete(__p.__ptr_[8].__next_);
+    if ( ((__int64)__p.__ptr_[6].__prev_ & 1) == 0 )
+    {
+LABEL_3:
+      if ( ((__int64)__p.__ptr_[4].__next_ & 1) == 0 )
+        goto LABEL_4;
+LABEL_9:
+      operator delete(__p.__ptr_[5].__next_);
+      if ( ((__int64)__p.__ptr_[1].__prev_ & 1) == 0 )
+        goto LABEL_6;
+      goto LABEL_5;
+    }
+  }
+  else if ( ((__int64)__p.__ptr_[6].__prev_ & 1) == 0 )
+  {
+    goto LABEL_3;
+  }
+  operator delete(__p.__ptr_[7].__prev_);
+  if ( ((__int64)__p.__ptr_[4].__next_ & 1) != 0 )
+    goto LABEL_9;
+LABEL_4:
+  if ( ((__int64)__p.__ptr_[1].__prev_ & 1) != 0 )
+LABEL_5:
+    operator delete(__p.__ptr_[2].__prev_);
+LABEL_6:
+  operator delete(__p.__ptr_);
+  return (std::list<std::pair<RBX::ChatService::MessageAndSenderId,std::pair<unsigned long,RBX::TextFilterResult> >>::iterator)next;
+}
+
+
+// Address: 0x1554130 | Name: _ZNSt3__14listIN5boost8weak_ptrIN3RBX19CustomEventReceiverEEENS_9allocatorIS5_EEEC2ERKS8_
+void __fastcall std::list<boost::weak_ptr<RBX::CustomEventReceiver>>::list(
+        std::list<boost::weak_ptr<RBX::CustomEventReceiver>> *this,
+        const std::list<boost::weak_ptr<RBX::CustomEventReceiver>> *__c)
+{
+  const std::list<boost::weak_ptr<RBX::CustomEventReceiver>> *next; // rbx
+  unsigned __int64 value; // r12
+  std::list<boost::weak_ptr<RBX::CustomEventReceiver>> *v4; // r13
+  std::__list_node_base<boost::weak_ptr<RBX::CustomEventReceiver>,void *> *v5; // rax
+  std::__list_node_base<boost::weak_ptr<RBX::CustomEventReceiver>,void *>::__link_pointer prev; // rcx
+
+  this->__end_.__prev_ = &this->__end_;
+  this->__end_.__next_ = &this->__end_;
+  this->__size_alloc_.__value_ = 0;
+  next = (const std::list<boost::weak_ptr<RBX::CustomEventReceiver>> *)__c->__end_.__next_;
+  if ( __c != next )
+  {
+    value = 0;
+    v4 = this;
+    do
+    {
+      v5 = (std::__list_node_base<boost::weak_ptr<RBX::CustomEventReceiver>,void *> *)operator new(0x20u);
+      v5->__prev_ = 0;
+      v5[1].__prev_ = (std::__list_node_base<boost::weak_ptr<RBX::CustomEventReceiver>,void *>::__link_pointer)next->__size_alloc_.__value_;
+      prev = next[1].__end_.__prev_;
+      v5[1].__next_ = prev;
+      if ( prev )
+      {
+        _InterlockedAdd((volatile signed __int32 *)&prev->__next_ + 1, 1u);
+        v4 = (std::list<boost::weak_ptr<RBX::CustomEventReceiver>> *)this->__end_.__prev_;
+        value = this->__size_alloc_.__value_;
+      }
+      v5->__next_ = &this->__end_;
+      v5->__prev_ = &v4->__end_;
+      v4->__end_.__next_ = v5;
+      this->__end_.__prev_ = v5;
+      this->__size_alloc_.__value_ = ++value;
+      next = (const std::list<boost::weak_ptr<RBX::CustomEventReceiver>> *)next->__end_.__next_;
+      v4 = (std::list<boost::weak_ptr<RBX::CustomEventReceiver>> *)v5;
+    }
+    while ( __c != next );
+  }
+}
+
+
+// Address: 0x15dad70 | Name: _ZNK3RBX16DataStoreService28isThrottleRequestsQueueEmptyEv
+bool __fastcall RBX::DataStoreService::isThrottleRequestsQueueEmpty(const RBX::DataStoreService *this)
+{
+  if ( this->throttledGets.__size_alloc_.__value_ )
+    return 0;
+  if ( this->throttledOrderedGets.__size_alloc_.__value_ )
+    return 0;
+  if ( this->throttledSets.__size_alloc_.__value_ )
+    return 0;
+  return this->throttledOrderedSets.__size_alloc_.__value_ == 0;
+}
+
+
+// Address: 0x160f3b0 | Name: _ZNSt3__110__list_impINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS1_ImN5boost10shared_ptrIN3RBX9DataStore12CachedRecordEEEEEEENS5_ISF_EEE5clearEv
+void __fastcall std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::DataStore::CachedRecord>>>>::clear(
+        std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::DataStore::CachedRecord> > >> *this)
+{
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::DataStore::CachedRecord> > >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::DataStore::CachedRecord> > >> *next; // rbx
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::DataStore::CachedRecord> > >,void *>::__link_pointer v3; // rdx
+  std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::DataStore::CachedRecord> > >> *v4; // r12
+  volatile signed __int32 *v5; // r15
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::DataStore::CachedRecord> > >> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v4 = (std::__list_imp<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::DataStore::CachedRecord> > >> *)next->__end_.__next_;
+        v5 = (volatile signed __int32 *)next[2].__end_.__next_;
+        if ( v5 )
+        {
+          if ( !_InterlockedSub(v5 + 2, 1u) )
+          {
+            (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v5 + 16LL))(v5);
+            if ( !_InterlockedSub(v5 + 3, 1u) )
+              (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v5 + 24LL))(v5);
+          }
+        }
+        if ( (next->__size_alloc_.__value_ & 1) != 0 )
+          operator delete(next[1].__end_.__next_);
+        operator delete(next);
+        next = v4;
+      }
+      while ( v4 != this );
+    }
+  }
+}
+
+
+// Address: 0x160f700 | Name: _ZNSt3__14listINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS1_ImN5boost10shared_ptrIN3RBX9DataStore12CachedRecordEEEEEEENS5_ISF_EEE5eraseENS_21__list_const_iteratorISF_PvEE
+std::list<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::DataStore::CachedRecord> > >>::iterator __fastcall std::list<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::DataStore::CachedRecord>>>>::erase(
+        std::list<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::DataStore::CachedRecord> > >> *this,
+        std::list<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::DataStore::CachedRecord> > >>::const_iterator __p)
+{
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::DataStore::CachedRecord> > >,void *>::__link_pointer prev; // rax
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::DataStore::CachedRecord> > >,void *>::__link_pointer next; // r14
+  volatile signed __int32 *v4; // r15
+
+  prev = __p.__ptr_->__prev_;
+  next = __p.__ptr_->__next_;
+  prev->__next_ = next;
+  __p.__ptr_->__next_->__prev_ = prev;
+  --this->__size_alloc_.__value_;
+  v4 = (volatile signed __int32 *)__p.__ptr_[3].__next_;
+  if ( v4 )
+  {
+    if ( !_InterlockedSub(v4 + 2, 1u) )
+    {
+      (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v4 + 16LL))(v4);
+      if ( !_InterlockedSub(v4 + 3, 1u) )
+        (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v4 + 24LL))(v4);
+    }
+  }
+  if ( ((__int64)__p.__ptr_[1].__prev_ & 1) != 0 )
+    operator delete(__p.__ptr_[2].__prev_);
+  operator delete(__p.__ptr_);
+  return (std::list<std::pair<std::string,std::pair<unsigned long,boost::shared_ptr<RBX::DataStore::CachedRecord> > >>::iterator)next;
+}
+
+
+// Address: 0x1610fd0 | Name: _ZNSt3__110__list_impINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS1_ImN3RBX4TimeEEEEENS5_ISB_EEED2Ev
+void __fastcall std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::Time>>>::~__list_imp(
+        std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::Time> >> *this)
+{
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,RBX::Time> >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::Time> >> *next; // rbx
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,RBX::Time> >,void *>::__link_pointer v3; // rdx
+  std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::Time> >> *v4; // r15
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::Time> >> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v4 = (std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::Time> >> *)next->__end_.__next_;
+        if ( (next->__size_alloc_.__value_ & 1) != 0 )
+          operator delete(next[1].__end_.__next_);
+        operator delete(next);
+        next = v4;
+      }
+      while ( v4 != this );
+    }
+  }
+}
+
+
+// Address: 0x174bf50 | Name: _ZNSt3__110__list_impINS_4pairIlNS1_ImN3RBX12GroupService23GroupRolesRequestRecordEEEEENS_9allocatorIS6_EEE5clearEv
+void __fastcall std::__list_imp<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord>>>::clear(
+        std::__list_imp<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >> *this)
+{
+  std::__list_node_base<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >> *next; // r12
+  std::__list_node_base<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >,void *>::__link_pointer v4; // rdx
+  std::__list_imp<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >> *v5; // r15
+  std::__list_node_base<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >,void *>::__link_pointer v6; // r13
+  unsigned __int64 value; // rbx
+  std::__list_node_base<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >,void *>::__link_pointer v8; // rdi
+  __int64 v9; // rdi
+  volatile signed __int32 *v10; // rbx
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >> *)this->__end_.__next_;
+    v4 = next->__end_.__prev_;
+    v4->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v4;
+    this->__size_alloc_.__value_ = 0;
+    while ( next != this )
+    {
+      v5 = next;
+      next = (std::__list_imp<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >> *)next->__end_.__next_;
+      v6 = v5[2].__end_.__next_;
+      if ( v6 )
+      {
+        value = v5[2].__size_alloc_.__value_;
+        v8 = v5[2].__end_.__next_;
+        if ( (std::__list_node_base<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >,void *>::__link_pointer)value != v6 )
+        {
+          do
+          {
+            while ( 1 )
+            {
+              v9 = *(_QWORD *)(value - 16);
+              value -= 48LL;
+              if ( value != v9 )
+                break;
+              (*(void (__fastcall **)(__int64))(*(_QWORD *)v9 + 32LL))(v9);
+              if ( v6 == (std::__list_node_base<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >,void *>::__link_pointer)value )
+                goto LABEL_13;
+            }
+            if ( v9 )
+              (*(void (__fastcall **)(__int64))(*(_QWORD *)v9 + 40LL))(v9);
+          }
+          while ( v6 != (std::__list_node_base<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >,void *>::__link_pointer)value );
+LABEL_13:
+          v8 = v5[2].__end_.__next_;
+        }
+        v5[2].__size_alloc_.__value_ = (unsigned __int64)v6;
+        operator delete(v8);
+      }
+      v10 = (volatile signed __int32 *)v5[2].__end_.__prev_;
+      if ( v10 && !_InterlockedSub(v10 + 2, 1u) )
+      {
+        (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v10 + 16LL))(v10);
+        if ( !_InterlockedSub(v10 + 3, 1u) )
+          (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v10 + 24LL))(v10);
+      }
+      operator delete(v5);
+    }
+  }
+}
+
+
+// Address: 0x174c190 | Name: _ZNSt3__14listINS_4pairIlNS1_ImN3RBX12GroupService23GroupRolesRequestRecordEEEEENS_9allocatorIS6_EEE5eraseENS_21__list_const_iteratorIS6_PvEE
+std::list<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >>::iterator __fastcall std::list<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord>>>::erase(
+        std::list<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >> *this,
+        std::list<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >>::const_iterator __p)
+{
+  std::__list_node_base<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >,void *>::__link_pointer prev; // rax
+  std::__list_node_base<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >,void *>::__link_pointer next; // r14
+  std::__list_node_base<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >,void *> *v4; // r12
+  std::__list_node_base<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >,void *>::__link_pointer v5; // rbx
+  std::__list_node_base<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >,void *>::__link_pointer v6; // rdi
+  std::__list_node_base<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >,void *> *v7; // rdi
+  volatile signed __int32 *v8; // rbx
+
+  prev = __p.__ptr_->__prev_;
+  next = __p.__ptr_->__next_;
+  prev->__next_ = next;
+  __p.__ptr_->__next_->__prev_ = prev;
+  --this->__size_alloc_.__value_;
+  v4 = __p.__ptr_[3].__next_;
+  if ( v4 )
+  {
+    v5 = __p.__ptr_[4].__prev_;
+    v6 = __p.__ptr_[3].__next_;
+    if ( v5 != v4 )
+    {
+      do
+      {
+        while ( 1 )
+        {
+          v7 = v5[-1].__prev_;
+          v5 -= 3;
+          if ( v5 != v7 )
+            break;
+          ((void (__fastcall *)(std::__list_node_base<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >,void *> *))v7->__prev_[2].__prev_)(v7);
+          if ( v4 == v5 )
+            goto LABEL_9;
+        }
+        if ( v7 )
+          ((void (__fastcall *)(std::__list_node_base<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >,void *> *))v7->__prev_[2].__next_)(v7);
+      }
+      while ( v4 != v5 );
+LABEL_9:
+      v6 = __p.__ptr_[3].__next_;
+    }
+    __p.__ptr_[4].__prev_ = v4;
+    operator delete(v6);
+  }
+  v8 = (volatile signed __int32 *)__p.__ptr_[3].__prev_;
+  if ( v8 )
+  {
+    if ( !_InterlockedSub(v8 + 2, 1u) )
+    {
+      (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v8 + 16LL))(v8);
+      if ( !_InterlockedSub(v8 + 3, 1u) )
+        (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v8 + 24LL))(v8);
+    }
+  }
+  operator delete(__p.__ptr_);
+  return (std::list<std::pair<long,std::pair<unsigned long,RBX::GroupService::GroupRolesRequestRecord> >>::iterator)next;
+}
+
+
+// Address: 0x17ca940 | Name: _ZNSt3__14listIPN3RBX10GuiService13DialogWrapperENS_9allocatorIS4_EEE6removeERKS4_
+void __fastcall std::list<RBX::GuiService::DialogWrapper *>::remove(
+        std::list<RBX::GuiService::DialogWrapper *> *this,
+        const std::list<RBX::GuiService::DialogWrapper *>::value_type *__x)
+{
+  std::list<RBX::GuiService::DialogWrapper *> *next; // rax
+  __int64 v3; // r9
+  std::__list_node_base<RBX::GuiService::DialogWrapper *,void *> *prev; // r10
+  char v5; // r11
+  std::list<RBX::GuiService::DialogWrapper *> *v6; // r14
+  RBX::GuiService::DialogWrapper *value; // rbx
+  std::list<RBX::GuiService::DialogWrapper *> *v8; // rdx
+  std::list<RBX::GuiService::DialogWrapper *> *v9; // rcx
+  __int64 i; // rbx
+  std::__list_node_base<RBX::GuiService::DialogWrapper *,void *>::__link_pointer v11; // rbx
+  std::__list_node_base<RBX::GuiService::DialogWrapper *,void *> *v12; // rdx
+  std::__list_node_base<RBX::GuiService::DialogWrapper *,void *> **v13; // rdi
+  std::__list_node_base<RBX::GuiService::DialogWrapper *,void *> *v14; // rcx
+  std::__list_node_base<RBX::GuiService::DialogWrapper *,void *> **v15; // rbx
+  std::__list_node_base<RBX::GuiService::DialogWrapper *,void *> *v16; // [rsp+0h] [rbp-28h] BYREF
+  void *ptr; // [rsp+8h] [rbp-20h]
+  __int64 v18; // [rsp+10h] [rbp-18h]
+
+  v16 = (std::__list_node_base<RBX::GuiService::DialogWrapper *,void *> *)&v16;
+  ptr = &v16;
+  v18 = 0;
+  next = (std::list<RBX::GuiService::DialogWrapper *> *)this->__end_.__next_;
+  if ( this != next )
+  {
+    v3 = 0;
+    prev = (std::__list_node_base<RBX::GuiService::DialogWrapper *,void *> *)&v16;
+    do
+    {
+      value = (RBX::GuiService::DialogWrapper *)next->__size_alloc_.__value_;
+      v8 = (std::list<RBX::GuiService::DialogWrapper *> *)next->__end_.__next_;
+      if ( value == *__x )
+      {
+        if ( this == v8 )
+        {
+          v5 = 0;
+          v9 = (std::list<RBX::GuiService::DialogWrapper *> *)next->__end_.__next_;
+LABEL_12:
+          v6 = this;
+          if ( next != this )
+          {
+LABEL_13:
+            if ( &v16 != (std::__list_node_base<RBX::GuiService::DialogWrapper *,void *> **)this )
+            {
+              for ( i = 1; v8 != v6; ++i )
+                v8 = (std::list<RBX::GuiService::DialogWrapper *> *)v8->__end_.__next_;
+              this->__size_alloc_.__value_ -= i;
+              v3 += i;
+              v18 = v3;
+            }
+            prev = v6->__end_.__prev_;
+            v11 = next->__end_.__prev_;
+            v11->__next_ = v6->__end_.__prev_->__next_;
+            prev->__next_->__prev_ = v11;
+            v12 = v16;
+            v16->__next_ = &next->__end_;
+            next->__end_.__prev_ = v12;
+            v16 = prev;
+            prev->__next_ = (std::__list_node_base<RBX::GuiService::DialogWrapper *,void *>::__link_pointer)&v16;
+          }
+        }
+        else
+        {
+          v9 = (std::list<RBX::GuiService::DialogWrapper *> *)next->__end_.__next_;
+          while ( (RBX::GuiService::DialogWrapper *)v9->__size_alloc_.__value_ == value )
+          {
+            v9 = (std::list<RBX::GuiService::DialogWrapper *> *)v9->__end_.__next_;
+            if ( this == v9 )
+            {
+              v5 = 0;
+              goto LABEL_12;
+            }
+          }
+          v5 = 1;
+          v6 = v9;
+          if ( next != v9 )
+            goto LABEL_13;
+        }
+        if ( v5 )
+          v8 = (std::list<RBX::GuiService::DialogWrapper *> *)v6->__end_.__next_;
+        else
+          v8 = v9;
+      }
+      next = v8;
+    }
+    while ( this != v8 );
+    if ( v3 )
+    {
+      v13 = (std::__list_node_base<RBX::GuiService::DialogWrapper *,void *> **)ptr;
+      v14 = *(std::__list_node_base<RBX::GuiService::DialogWrapper *,void *> **)ptr;
+      v14->__next_ = prev->__next_;
+      prev->__next_->__prev_ = v14;
+      v18 = 0;
+      if ( v13 != &v16 )
+      {
+        do
+        {
+          v15 = (std::__list_node_base<RBX::GuiService::DialogWrapper *,void *> **)v13[1];
+          operator delete(v13);
+          v13 = v15;
+        }
+        while ( v15 != &v16 );
+      }
+    }
+  }
+}
+
+
+// Address: 0x193cd60 | Name: _ZNSt3__14listIN3RBX9TouchPairENS_9allocatorIS2_EEE6insertIN5boost9unordered15iterator_detail10c_iteratorINS8_6detail8ptr_nodeIS2_EEEEEENS_15__list_iteratorIS2_PvEENS_21__list_const_iteratorIS2_SG_EET_SK_PNS_9enable_ifIXsr19__is_input_iteratorISK_EE5valueEvE4typeE
+std::list<RBX::TouchPair>::iterator __fastcall std::list<RBX::TouchPair>::insert<boost::unordered::iterator_detail::c_iterator<boost::unordered::detail::ptr_node<RBX::TouchPair>>>(
+        std::list<RBX::TouchPair> *this,
+        std::list<RBX::TouchPair>::const_iterator __p,
+        boost::unordered::iterator_detail::c_iterator<boost::unordered::detail::ptr_node<RBX::TouchPair> > __f,
+        boost::unordered::iterator_detail::c_iterator<boost::unordered::detail::ptr_node<RBX::TouchPair> > __l,
+        std::enable_if<true,void>::type *a5)
+{
+  std::list<RBX::TouchPair> *v7; // rbp
+  std::__list_node_base<RBX::TouchPair,void *> *v8; // r12
+  __int64 v9; // rax
+  __int64 v10; // rax
+  boost::unordered::detail::ptr_bucket::link_pointer next; // r14
+  __int64 v12; // rbx
+  boost::unordered::detail::ptr_bucket *v13; // rbp
+  boost::unordered::detail::ptr_bucket *v14; // rax
+  boost::unordered::detail::ptr_bucket::link_pointer v15; // rcx
+  boost::unordered::detail::ptr_bucket::link_pointer v16; // rcx
+  std::__list_node_base<RBX::TouchPair,void *>::__link_pointer prev; // rcx
+
+  if ( __f.node_ == __l.node_ )
+    return (std::list<RBX::TouchPair>::iterator)__p.__ptr_;
+  v7 = this;
+  v8 = (std::__list_node_base<RBX::TouchPair,void *> *)operator new(0x40u);
+  v8->__prev_ = 0;
+  v8[1].__prev_ = *(std::__list_node_base<RBX::TouchPair,void *>::__link_pointer *)__f.node_->value_base_.data_.data_.buf;
+  v9 = *((_QWORD *)&__f.node_->value_base_.data_.data_.align_ + 1);
+  v8[1].__next_ = (std::__list_node_base<RBX::TouchPair,void *>::__link_pointer)v9;
+  if ( v9 )
+    _InterlockedAdd((volatile signed __int32 *)(v9 + 8), 1u);
+  v8[2].__prev_ = (std::__list_node_base<RBX::TouchPair,void *>::__link_pointer)*((_QWORD *)&__f.node_->value_base_.data_.data_.align_
+                                                                                + 2);
+  v10 = *((_QWORD *)&__f.node_->value_base_.data_.data_.align_ + 3);
+  v8[2].__next_ = (std::__list_node_base<RBX::TouchPair,void *>::__link_pointer)v10;
+  if ( v10 )
+    _InterlockedAdd((volatile signed __int32 *)(v10 + 8), 1u);
+  LOWORD(v8[3].__next_) = *((_WORD *)&__f.node_->value_base_.data_.data_.align_ + 20);
+  v8[3].__prev_ = (std::__list_node_base<RBX::TouchPair,void *>::__link_pointer)*((_QWORD *)&__f.node_->value_base_.data_.data_.align_
+                                                                                + 4);
+  next = __f.node_->next_;
+  if ( __f.node_->next_ == __l.node_ )
+  {
+    v12 = 1;
+    v14 = (boost::unordered::detail::ptr_bucket *)v8;
+  }
+  else
+  {
+    v12 = 1;
+    v13 = (boost::unordered::detail::ptr_bucket *)v8;
+    do
+    {
+      v14 = (boost::unordered::detail::ptr_bucket *)operator new(0x40u);
+      v14[2].next_ = next[2].next_;
+      v15 = next[3].next_;
+      v14[3].next_ = v15;
+      if ( v15 )
+        _InterlockedAdd((volatile signed __int32 *)&v15[1], 1u);
+      v14[4].next_ = next[4].next_;
+      v16 = next[5].next_;
+      v14[5].next_ = v16;
+      if ( v16 )
+        _InterlockedAdd((volatile signed __int32 *)&v16[1], 1u);
+      LOWORD(v14[7].next_) = next[7].next_;
+      v14[6].next_ = next[6].next_;
+      v13[1].next_ = v14;
+      v14->next_ = v13;
+      ++v12;
+      next = next->next_;
+      v13 = v14;
+    }
+    while ( next != __l.node_ );
+    v7 = this;
+  }
+  prev = __p.__ptr_->__prev_;
+  prev->__next_ = v8;
+  v8->__prev_ = prev;
+  __p.__ptr_->__prev_ = (std::__list_node_base<RBX::TouchPair,void *>::__link_pointer)v14;
+  v14[1].next_ = (boost::unordered::detail::ptr_bucket::link_pointer)__p.__ptr_;
+  v7->__size_alloc_.__value_ += v12;
+  return (std::list<RBX::TouchPair>::iterator)v8;
+}
+
+
+// Address: 0x1963110 | Name: _ZNSt3__110__list_impIN5boost8functionIFvbEEENS_9allocatorIS4_EEED2Ev
+void __fastcall std::__list_imp<boost::function<void ()(bool)>>::~__list_imp(
+        std::__list_imp<boost::function<void (bool)>> *this)
+{
+  std::__list_node_base<boost::function<void (bool)>,void *>::__link_pointer prev; // rax
+  std::__list_imp<boost::function<void (bool)>> *next; // r15
+  std::__list_node_base<boost::function<void (bool)>,void *>::__link_pointer v3; // rdx
+  std::__list_imp<boost::function<void (bool)>> *v4; // rbx
+  unsigned __int64 value; // rax
+  void (__fastcall *v6)(std::__list_imp<boost::function<void (bool)>> *, std::__list_imp<boost::function<void (bool)>> *, __int64); // rax
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<boost::function<void (bool)>> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    while ( next != this )
+    {
+      v4 = next;
+      next = (std::__list_imp<boost::function<void (bool)>> *)next->__end_.__next_;
+      value = v4->__size_alloc_.__value_;
+      if ( value && (value & 1) == 0 )
+      {
+        v6 = *(void (__fastcall **)(std::__list_imp<boost::function<void (bool)>> *, std::__list_imp<boost::function<void (bool)>> *, __int64))(value & 0xFFFFFFFFFFFFFFFELL);
+        if ( v6 )
+          v6(v4 + 1, v4 + 1, 2);
+      }
+      operator delete(v4);
+    }
+  }
+}
+
+
+// Address: 0x197b3e0 | Name: _ZNSt3__110__list_impINS_4pairIlNS1_ImN5boost10shared_ptrIN3RBX9AnimationEEEEEEENS_9allocatorIS8_EEED2Ev
+void __fastcall std::__list_imp<std::pair<long,std::pair<unsigned long,boost::shared_ptr<RBX::Animation>>>>::~__list_imp(
+        std::__list_imp<std::pair<long,std::pair<unsigned long,boost::shared_ptr<RBX::Animation> > >> *this)
+{
+  std::__list_node_base<std::pair<long,std::pair<unsigned long,boost::shared_ptr<RBX::Animation> > >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<long,std::pair<unsigned long,boost::shared_ptr<RBX::Animation> > >> *next; // r12
+  std::__list_node_base<std::pair<long,std::pair<unsigned long,boost::shared_ptr<RBX::Animation> > >,void *>::__link_pointer v3; // rdx
+  std::__list_imp<std::pair<long,std::pair<unsigned long,boost::shared_ptr<RBX::Animation> > >> *v4; // r15
+  volatile signed __int32 *value; // rbx
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<long,std::pair<unsigned long,boost::shared_ptr<RBX::Animation> > >> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    while ( next != this )
+    {
+      v4 = next;
+      next = (std::__list_imp<std::pair<long,std::pair<unsigned long,boost::shared_ptr<RBX::Animation> > >> *)next->__end_.__next_;
+      value = (volatile signed __int32 *)v4[1].__size_alloc_.__value_;
+      if ( value && !_InterlockedSub(value + 2, 1u) )
+      {
+        (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)value + 16LL))(value);
+        if ( !_InterlockedSub(value + 3, 1u) )
+          (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)value + 24LL))(value);
+      }
+      operator delete(v4);
+    }
+  }
+}
+
+
+// Address: 0x19f5c20 | Name: _ZNSt3__14listIN3RBX11AbuseReport7MessageENS_9allocatorIS3_EEE9push_backERKS3_
+void __fastcall std::list<RBX::AbuseReport::Message>::push_back(
+        std::list<RBX::AbuseReport::Message> *this,
+        const std::list<RBX::AbuseReport::Message>::value_type *__x)
+{
+  std::__list_node_base<RBX::AbuseReport::Message,void *> *v2; // rbx
+  std::__list_node_base<RBX::AbuseReport::Message,void *>::__link_pointer prev; // rax
+
+  v2 = (std::__list_node_base<RBX::AbuseReport::Message,void *> *)operator new(0x48u);
+  v2->__prev_ = 0;
+  v2[1].__prev_ = *(std::__list_node_base<RBX::AbuseReport::Message,void *>::__link_pointer *)__x;
+  std::string::basic_string(&v2[1].__next_, (char *)__x + 8);
+  std::string::basic_string(&v2[3], (char *)__x + 32);
+  v2->__next_ = &this->__end_;
+  prev = this->__end_.__prev_;
+  v2->__prev_ = this->__end_.__prev_;
+  prev->__next_ = v2;
+  this->__end_.__prev_ = v2;
+  ++this->__size_alloc_.__value_;
+}
+
+
+// Address: 0x19f68e0 | Name: _ZNSt3__14listIN3RBX11ChatMessageENS_9allocatorIS2_EEE10push_frontERKS2_
+void __fastcall std::list<RBX::ChatMessage>::push_front(
+        std::list<RBX::ChatMessage> *this,
+        const std::list<RBX::ChatMessage>::value_type *__x)
+{
+  std::__list_node_base<RBX::ChatMessage,void *> *v2; // rbx
+  __int64 v3; // rax
+  __int64 v4; // rax
+  std::__list_node_base<RBX::ChatMessage,void *>::__link_pointer next; // rax
+
+  v2 = (std::__list_node_base<RBX::ChatMessage,void *> *)operator new(0x68u);
+  v2->__prev_ = 0;
+  std::string::basic_string(&v2[1], __x);
+  std::string::basic_string(&v2[2].__next_, (char *)__x + 24);
+  LODWORD(v2[4].__prev_) = *((_DWORD *)__x + 12);
+  v2[4].__next_ = (std::__list_node_base<RBX::ChatMessage,void *>::__link_pointer)*((_QWORD *)__x + 7);
+  v3 = *((_QWORD *)__x + 8);
+  v2[5].__prev_ = (std::__list_node_base<RBX::ChatMessage,void *>::__link_pointer)v3;
+  if ( v3 )
+    _InterlockedAdd((volatile signed __int32 *)(v3 + 8), 1u);
+  v2[5].__next_ = (std::__list_node_base<RBX::ChatMessage,void *>::__link_pointer)*((_QWORD *)__x + 9);
+  v4 = *((_QWORD *)__x + 10);
+  v2[6].__prev_ = (std::__list_node_base<RBX::ChatMessage,void *>::__link_pointer)v4;
+  if ( v4 )
+    _InterlockedAdd((volatile signed __int32 *)(v4 + 8), 1u);
+  v2->__prev_ = &this->__end_;
+  next = this->__end_.__next_;
+  v2->__next_ = next;
+  next->__prev_ = v2;
+  this->__end_.__next_ = v2;
+  ++this->__size_alloc_.__value_;
+}
+
+
+// Address: 0x19feb40 | Name: _ZNSt3__14listIN3RBX11AbuseReport7MessageENS_9allocatorIS3_EEE6assignINS_21__list_const_iteratorIS3_PvEEEEvT_SB_PNS_9enable_ifIXsr19__is_input_iteratorISB_EE5valueEvE4typeE
+void __fastcall std::list<RBX::AbuseReport::Message>::assign<std::__list_const_iterator<RBX::AbuseReport::Message,void *>>(
+        std::list<RBX::AbuseReport::Message> *this,
+        std::__list_const_iterator<RBX::AbuseReport::Message,void *> __f,
+        std::__list_const_iterator<RBX::AbuseReport::Message,void *> __l,
+        std::enable_if<true,void>::type *a4,
+        size_t a5,
+        const void *a6)
+{
+  std::__list_const_iterator<RBX::AbuseReport::Message,void *>::__link_pointer ptr; // r12
+  std::__list_node_base<RBX::AbuseReport::Message,void *>::__link_pointer next; // r13
+  std::__list_const_iterator<RBX::AbuseReport::Message,void *>::__link_pointer v9; // rbx
+  int v10; // edx
+  void *v11; // rcx
+  size_t v12; // r8
+  const void *v13; // r9
+  std::__list_node_base<RBX::AbuseReport::Message,void *>::__link_pointer prev; // rax
+  std::__list_node_base<RBX::AbuseReport::Message,void *>::__link_pointer v15; // rdx
+  std::list<RBX::AbuseReport::Message> *v16; // rbx
+
+  ptr = __f.__ptr_;
+  next = this->__end_.__next_;
+  if ( __f.__ptr_ != __l.__ptr_ )
+  {
+    v9 = __f.__ptr_;
+    while ( this != (std::list<RBX::AbuseReport::Message> *)next )
+    {
+      next[1].__prev_ = v9[1].__prev_;
+      std::string::operator=((soap *)&next[1].__next_, (_DWORD)v9 + 24, (int)__l.__ptr_, a4, a5, a6);
+      std::string::operator=((soap *)&next[3], (_DWORD)v9 + 48, v10, v11, v12, v13);
+      ptr = ptr->__next_;
+      next = next->__next_;
+      v9 = ptr;
+      if ( ptr == __l.__ptr_ )
+      {
+        ptr = __l.__ptr_;
+        break;
+      }
+    }
+  }
+  if ( this == (std::list<RBX::AbuseReport::Message> *)next )
+  {
+    std::list<RBX::AbuseReport::Message>::insert<std::__list_const_iterator<RBX::AbuseReport::Message,void *>>(
+      this,
+      (std::list<RBX::AbuseReport::Message>::const_iterator)this,
+      (std::__list_const_iterator<RBX::AbuseReport::Message,void *>)ptr,
+      __l,
+      0);
+  }
+  else
+  {
+    prev = this->__end_.__prev_;
+    v15 = next->__prev_;
+    v15->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v15;
+    do
+    {
+      v16 = (std::list<RBX::AbuseReport::Message> *)next->__next_;
+      --this->__size_alloc_.__value_;
+      if ( ((__int64)next[3].__prev_ & 1) != 0 )
+        operator delete(next[4].__prev_);
+      if ( ((__int64)next[1].__next_ & 1) != 0 )
+        operator delete(next[2].__next_);
+      operator delete(next);
+      next = &v16->__end_;
+    }
+    while ( v16 != this );
+  }
+}
+
+
+// Address: 0x19fec20 | Name: _ZNSt3__14listIN3RBX11AbuseReport7MessageENS_9allocatorIS3_EEE6insertINS_21__list_const_iteratorIS3_PvEEEENS_15__list_iteratorIS3_S9_EESA_T_SD_PNS_9enable_ifIXsr19__is_input_iteratorISD_EE5valueEvE4typeE
+std::list<RBX::AbuseReport::Message>::iterator __fastcall std::list<RBX::AbuseReport::Message>::insert<std::__list_const_iterator<RBX::AbuseReport::Message,void *>>(
+        std::list<RBX::AbuseReport::Message> *this,
+        std::list<RBX::AbuseReport::Message>::const_iterator __p,
+        std::__list_const_iterator<RBX::AbuseReport::Message,void *> __f,
+        std::__list_const_iterator<RBX::AbuseReport::Message,void *> __l,
+        std::enable_if<true,void>::type *a5)
+{
+  std::__list_node_base<RBX::AbuseReport::Message,void *> *v7; // rbp
+  std::__list_node_base<RBX::AbuseReport::Message,void *>::__link_pointer next; // r12
+  __int64 v9; // r15
+  std::__list_node_base<RBX::AbuseReport::Message,void *>::__link_pointer v10; // r14
+  std::__list_node_base<RBX::AbuseReport::Message,void *> *v11; // r13
+  std::__list_node_base<RBX::AbuseReport::Message,void *>::__link_pointer prev; // rax
+  std::__list_node_base<RBX::AbuseReport::Message,void *> *v14; // [rsp+0h] [rbp-48h]
+
+  if ( __f.__ptr_ == __l.__ptr_ )
+    return (std::list<RBX::AbuseReport::Message>::iterator)__p.__ptr_;
+  v7 = (std::__list_node_base<RBX::AbuseReport::Message,void *> *)operator new(0x48u);
+  v7->__prev_ = 0;
+  v7[1].__prev_ = __f.__ptr_[1].__prev_;
+  std::string::basic_string(&v7[1].__next_, &__f.__ptr_[1].__next_);
+  std::string::basic_string(&v7[3], &__f.__ptr_[3]);
+  next = __f.__ptr_->__next_;
+  v9 = 1;
+  if ( next == __l.__ptr_ )
+  {
+    v11 = v7;
+  }
+  else
+  {
+    v10 = __f.__ptr_->__next_;
+    v14 = v7;
+    do
+    {
+      v11 = (std::__list_node_base<RBX::AbuseReport::Message,void *> *)operator new(0x48u);
+      v11[1].__prev_ = next[1].__prev_;
+      std::string::basic_string(&v11[1].__next_, &next[1].__next_);
+      std::string::basic_string(&v11[3], &next[3]);
+      v7->__next_ = v11;
+      v11->__prev_ = v7;
+      ++v9;
+      v10 = v10->__next_;
+      next = v10;
+      v7 = v11;
+    }
+    while ( v10 != __l.__ptr_ );
+    v7 = v14;
+  }
+  prev = __p.__ptr_->__prev_;
+  prev->__next_ = v7;
+  v7->__prev_ = prev;
+  __p.__ptr_->__prev_ = v11;
+  v11->__next_ = __p.__ptr_;
+  this->__size_alloc_.__value_ += v9;
+  return (std::list<RBX::AbuseReport::Message>::iterator)v7;
+}
+
+
+// Address: 0x19feed0 | Name: _ZNSt3__14listIN3RBX11AbuseReport7MessageENS_9allocatorIS3_EEEC2ERKS6_
+void __fastcall std::list<RBX::AbuseReport::Message>::list(
+        std::list<RBX::AbuseReport::Message> *this,
+        const std::list<RBX::AbuseReport::Message> *__c)
+{
+  std::__list_node_base<RBX::AbuseReport::Message,void *>::__link_pointer next; // rsi
+  const std::list<RBX::AbuseReport::Message> *v4; // rbx
+
+  this->__end_.__prev_ = &this->__end_;
+  this->__end_.__next_ = &this->__end_;
+  this->__size_alloc_.__value_ = 0;
+  next = __c->__end_.__next_;
+  if ( __c != (const std::list<RBX::AbuseReport::Message> *)next )
+  {
+    v4 = (const std::list<RBX::AbuseReport::Message> *)next;
+    do
+    {
+      std::list<RBX::AbuseReport::Message>::push_back(
+        this,
+        (const std::list<RBX::AbuseReport::Message>::value_type *)&next[1]);
+      v4 = (const std::list<RBX::AbuseReport::Message> *)v4->__end_.__next_;
+      next = &v4->__end_;
+    }
+    while ( __c != v4 );
+  }
+}
+
+
+// Address: 0x1a060a0 | Name: _ZNSt3__110__list_impINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS1_ImN3RBX7Players22ThumbnailRequestRecordEEEEENS5_ISC_EEED2Ev
+void __fastcall std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::Players::ThumbnailRequestRecord>>>::~__list_imp(
+        std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::Players::ThumbnailRequestRecord> >> *this)
+{
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,RBX::Players::ThumbnailRequestRecord> >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::Players::ThumbnailRequestRecord> >> *next; // rbx
+  std::__list_node_base<std::pair<std::string,std::pair<unsigned long,RBX::Players::ThumbnailRequestRecord> >,void *>::__link_pointer v3; // rdx
+  std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::Players::ThumbnailRequestRecord> >> *v4; // r15
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::Players::ThumbnailRequestRecord> >> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v4 = (std::__list_imp<std::pair<std::string,std::pair<unsigned long,RBX::Players::ThumbnailRequestRecord> >> *)next->__end_.__next_;
+        if ( (next->__size_alloc_.__value_ & 1) != 0 )
+          operator delete(next[1].__end_.__next_);
+        operator delete(next);
+        next = v4;
+      }
+      while ( v4 != this );
+    }
+  }
+}
+
+
+// Address: 0x1a2a470 | Name: _ZN3RBX13PluginManager14StateDataEntryC2Ev
+void __fastcall RBX::PluginManager::StateDataEntry::StateDataEntry(RBX::PluginManager::StateDataEntry *this)
+{
+  this->pluginsList.__end_.__prev_ = &this->pluginsList.__end_;
+  this->pluginsList.__end_.__next_ = &this->pluginsList.__end_;
+  *(_OWORD *)&this->pluginsList.__size_alloc_.__value_ = 0;
+}
+
+
+// Address: 0x1a2da20 | Name: _ZNSt3__14listIN5boost10shared_ptrIN3RBX6PluginEEENS_9allocatorIS5_EEE6removeERKS5_
+void __fastcall std::list<boost::shared_ptr<RBX::Plugin>>::remove(
+        std::list<boost::shared_ptr<RBX::Plugin>> *this,
+        const std::list<boost::shared_ptr<RBX::Plugin>>::value_type *__x)
+{
+  std::list<boost::shared_ptr<RBX::Plugin>> *next; // rcx
+  boost::shared_ptr<RBX::Plugin>::element_type *px; // r14
+  __int64 v4; // r9
+  std::__list_node_base<boost::shared_ptr<RBX::Plugin>,void *> *prev; // r11
+  char v6; // r10
+  std::list<boost::shared_ptr<RBX::Plugin>> *v7; // rsi
+  std::list<boost::shared_ptr<RBX::Plugin>> *v8; // rbx
+  std::list<boost::shared_ptr<RBX::Plugin>> *v9; // rax
+  __int64 i; // rdx
+  std::__list_node_base<boost::shared_ptr<RBX::Plugin>,void *>::__link_pointer v11; // rbx
+  std::__list_node_base<boost::shared_ptr<RBX::Plugin>,void *> *v12; // rdx
+  std::__list_node_base<boost::shared_ptr<RBX::Plugin>,void *> **v13; // r15
+  std::__list_node_base<boost::shared_ptr<RBX::Plugin>,void *> *v14; // rcx
+  std::__list_node_base<boost::shared_ptr<RBX::Plugin>,void *> **v15; // r14
+  volatile signed __int32 *v16; // rbx
+  std::__list_node_base<boost::shared_ptr<RBX::Plugin>,void *> *v17; // [rsp+0h] [rbp-38h] BYREF
+  void *ptr; // [rsp+8h] [rbp-30h]
+  __int64 v19; // [rsp+10h] [rbp-28h]
+
+  v17 = (std::__list_node_base<boost::shared_ptr<RBX::Plugin>,void *> *)&v17;
+  ptr = &v17;
+  v19 = 0;
+  next = (std::list<boost::shared_ptr<RBX::Plugin>> *)this->__end_.__next_;
+  if ( this != next )
+  {
+    px = __x->px;
+    v4 = 0;
+    prev = (std::__list_node_base<boost::shared_ptr<RBX::Plugin>,void *> *)&v17;
+    do
+    {
+      v8 = (std::list<boost::shared_ptr<RBX::Plugin>> *)next->__end_.__next_;
+      if ( (boost::shared_ptr<RBX::Plugin>::element_type *)next->__size_alloc_.__value_ == px )
+      {
+        if ( this == v8 )
+        {
+          v6 = 0;
+          v9 = (std::list<boost::shared_ptr<RBX::Plugin>> *)next->__end_.__next_;
+LABEL_12:
+          v7 = this;
+          if ( next != this )
+          {
+LABEL_13:
+            if ( &v17 != (std::__list_node_base<boost::shared_ptr<RBX::Plugin>,void *> **)this )
+            {
+              for ( i = 1; v8 != v7; ++i )
+                v8 = (std::list<boost::shared_ptr<RBX::Plugin>> *)v8->__end_.__next_;
+              this->__size_alloc_.__value_ -= i;
+              v4 += i;
+              v19 = v4;
+            }
+            prev = v7->__end_.__prev_;
+            v11 = next->__end_.__prev_;
+            v11->__next_ = v7->__end_.__prev_->__next_;
+            prev->__next_->__prev_ = v11;
+            v12 = v17;
+            v17->__next_ = &next->__end_;
+            next->__end_.__prev_ = v12;
+            v17 = prev;
+            prev->__next_ = (std::__list_node_base<boost::shared_ptr<RBX::Plugin>,void *>::__link_pointer)&v17;
+          }
+        }
+        else
+        {
+          v9 = (std::list<boost::shared_ptr<RBX::Plugin>> *)next->__end_.__next_;
+          while ( (boost::shared_ptr<RBX::Plugin>::element_type *)v9->__size_alloc_.__value_ == px )
+          {
+            v9 = (std::list<boost::shared_ptr<RBX::Plugin>> *)v9->__end_.__next_;
+            if ( this == v9 )
+            {
+              v6 = 0;
+              goto LABEL_12;
+            }
+          }
+          v6 = 1;
+          v7 = v9;
+          if ( next != v9 )
+            goto LABEL_13;
+        }
+        if ( v6 )
+          v8 = (std::list<boost::shared_ptr<RBX::Plugin>> *)v7->__end_.__next_;
+        else
+          v8 = v9;
+      }
+      next = v8;
+    }
+    while ( this != v8 );
+    if ( v4 )
+    {
+      v13 = (std::__list_node_base<boost::shared_ptr<RBX::Plugin>,void *> **)ptr;
+      v14 = *(std::__list_node_base<boost::shared_ptr<RBX::Plugin>,void *> **)ptr;
+      v14->__next_ = prev->__next_;
+      prev->__next_->__prev_ = v14;
+      v19 = 0;
+      while ( v13 != &v17 )
+      {
+        v15 = v13;
+        v13 = (std::__list_node_base<boost::shared_ptr<RBX::Plugin>,void *> **)v13[1];
+        v16 = (volatile signed __int32 *)v15[3];
+        if ( v16 && !_InterlockedSub(v16 + 2, 1u) )
+        {
+          (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v16 + 16LL))(v16);
+          if ( !_InterlockedSub(v16 + 3, 1u) )
+            (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v16 + 24LL))(v16);
+        }
+        operator delete(v15);
+      }
+    }
+  }
+}
+
+
+// Address: 0x1ad0830 | Name: _ZNSt3__14listIPN3RBX13SpawnLocationENS_9allocatorIS3_EEE6removeERKS3_
+void __fastcall std::list<RBX::SpawnLocation *>::remove(
+        std::list<RBX::SpawnLocation *> *this,
+        const std::list<RBX::SpawnLocation *>::value_type *__x)
+{
+  std::list<RBX::SpawnLocation *> *next; // rax
+  __int64 v3; // r9
+  std::__list_node_base<RBX::SpawnLocation *,void *> *prev; // r10
+  char v5; // r11
+  std::list<RBX::SpawnLocation *> *v6; // r14
+  RBX::SpawnLocation *value; // rbx
+  std::list<RBX::SpawnLocation *> *v8; // rdx
+  std::list<RBX::SpawnLocation *> *v9; // rcx
+  __int64 i; // rbx
+  std::__list_node_base<RBX::SpawnLocation *,void *>::__link_pointer v11; // rbx
+  std::__list_node_base<RBX::SpawnLocation *,void *> *v12; // rdx
+  std::__list_node_base<RBX::SpawnLocation *,void *> **v13; // rdi
+  std::__list_node_base<RBX::SpawnLocation *,void *> *v14; // rcx
+  std::__list_node_base<RBX::SpawnLocation *,void *> **v15; // rbx
+  std::__list_node_base<RBX::SpawnLocation *,void *> *v16; // [rsp+0h] [rbp-28h] BYREF
+  void *ptr; // [rsp+8h] [rbp-20h]
+  __int64 v18; // [rsp+10h] [rbp-18h]
+
+  v16 = (std::__list_node_base<RBX::SpawnLocation *,void *> *)&v16;
+  ptr = &v16;
+  v18 = 0;
+  next = (std::list<RBX::SpawnLocation *> *)this->__end_.__next_;
+  if ( this != next )
+  {
+    v3 = 0;
+    prev = (std::__list_node_base<RBX::SpawnLocation *,void *> *)&v16;
+    do
+    {
+      value = (RBX::SpawnLocation *)next->__size_alloc_.__value_;
+      v8 = (std::list<RBX::SpawnLocation *> *)next->__end_.__next_;
+      if ( value == *__x )
+      {
+        if ( this == v8 )
+        {
+          v5 = 0;
+          v9 = (std::list<RBX::SpawnLocation *> *)next->__end_.__next_;
+LABEL_12:
+          v6 = this;
+          if ( next != this )
+          {
+LABEL_13:
+            if ( &v16 != (std::__list_node_base<RBX::SpawnLocation *,void *> **)this )
+            {
+              for ( i = 1; v8 != v6; ++i )
+                v8 = (std::list<RBX::SpawnLocation *> *)v8->__end_.__next_;
+              this->__size_alloc_.__value_ -= i;
+              v3 += i;
+              v18 = v3;
+            }
+            prev = v6->__end_.__prev_;
+            v11 = next->__end_.__prev_;
+            v11->__next_ = v6->__end_.__prev_->__next_;
+            prev->__next_->__prev_ = v11;
+            v12 = v16;
+            v16->__next_ = &next->__end_;
+            next->__end_.__prev_ = v12;
+            v16 = prev;
+            prev->__next_ = (std::__list_node_base<RBX::SpawnLocation *,void *>::__link_pointer)&v16;
+          }
+        }
+        else
+        {
+          v9 = (std::list<RBX::SpawnLocation *> *)next->__end_.__next_;
+          while ( (RBX::SpawnLocation *)v9->__size_alloc_.__value_ == value )
+          {
+            v9 = (std::list<RBX::SpawnLocation *> *)v9->__end_.__next_;
+            if ( this == v9 )
+            {
+              v5 = 0;
+              goto LABEL_12;
+            }
+          }
+          v5 = 1;
+          v6 = v9;
+          if ( next != v9 )
+            goto LABEL_13;
+        }
+        if ( v5 )
+          v8 = (std::list<RBX::SpawnLocation *> *)v6->__end_.__next_;
+        else
+          v8 = v9;
+      }
+      next = v8;
+    }
+    while ( this != v8 );
+    if ( v3 )
+    {
+      v13 = (std::__list_node_base<RBX::SpawnLocation *,void *> **)ptr;
+      v14 = *(std::__list_node_base<RBX::SpawnLocation *,void *> **)ptr;
+      v14->__next_ = prev->__next_;
+      prev->__next_->__prev_ = v14;
+      v18 = 0;
+      if ( v13 != &v16 )
+      {
+        do
+        {
+          v15 = (std::__list_node_base<RBX::SpawnLocation *,void *> **)v13[1];
+          operator delete(v13);
+          v13 = v15;
+        }
+        while ( v15 != &v16 );
+      }
+    }
+  }
+}
+
+
+// Address: 0x1ca3630 | Name: _ZNSt3__110__list_impIPN3RBX9FlagStandENS_9allocatorIS3_EEED2Ev
+void __fastcall std::__list_imp<RBX::FlagStand *>::~__list_imp(std::__list_imp<RBX::FlagStand *> *this)
+{
+  std::__list_node_base<RBX::FlagStand *,void *>::__link_pointer prev; // rax
+  std::__list_imp<RBX::FlagStand *> *next; // rdi
+  std::__list_node_base<RBX::FlagStand *,void *>::__link_pointer v4; // rdx
+  std::__list_imp<RBX::FlagStand *> *v5; // rbx
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<RBX::FlagStand *> *)this->__end_.__next_;
+    v4 = next->__end_.__prev_;
+    v4->__next_ = prev->__next_;
+    prev->__next_->__prev_ = v4;
+    this->__size_alloc_.__value_ = 0;
+    if ( next != this )
+    {
+      do
+      {
+        v5 = (std::__list_imp<RBX::FlagStand *> *)next->__end_.__next_;
+        operator delete(next);
+        next = v5;
+      }
+      while ( v5 != this );
+    }
+  }
+}
+
+
+// Address: 0x1ca3690 | Name: _ZNSt3__14listIPN3RBX9FlagStandENS_9allocatorIS3_EEE6removeERKS3_
+void __fastcall std::list<RBX::FlagStand *>::remove(
+        std::list<RBX::FlagStand *> *this,
+        const std::list<RBX::FlagStand *>::value_type *__x)
+{
+  std::list<RBX::FlagStand *> *next; // rax
+  __int64 v3; // r9
+  std::__list_node_base<RBX::FlagStand *,void *> *prev; // r10
+  char v5; // r11
+  std::list<RBX::FlagStand *> *v6; // r14
+  RBX::FlagStand *value; // rbx
+  std::list<RBX::FlagStand *> *v8; // rdx
+  std::list<RBX::FlagStand *> *v9; // rcx
+  __int64 i; // rbx
+  std::__list_node_base<RBX::FlagStand *,void *>::__link_pointer v11; // rbx
+  std::__list_node_base<RBX::FlagStand *,void *> *v12; // rdx
+  std::__list_node_base<RBX::FlagStand *,void *> **v13; // rdi
+  std::__list_node_base<RBX::FlagStand *,void *> *v14; // rcx
+  std::__list_node_base<RBX::FlagStand *,void *> **v15; // rbx
+  std::__list_node_base<RBX::FlagStand *,void *> *v16; // [rsp+0h] [rbp-28h] BYREF
+  void *ptr; // [rsp+8h] [rbp-20h]
+  __int64 v18; // [rsp+10h] [rbp-18h]
+
+  v16 = (std::__list_node_base<RBX::FlagStand *,void *> *)&v16;
+  ptr = &v16;
+  v18 = 0;
+  next = (std::list<RBX::FlagStand *> *)this->__end_.__next_;
+  if ( this != next )
+  {
+    v3 = 0;
+    prev = (std::__list_node_base<RBX::FlagStand *,void *> *)&v16;
+    do
+    {
+      value = (RBX::FlagStand *)next->__size_alloc_.__value_;
+      v8 = (std::list<RBX::FlagStand *> *)next->__end_.__next_;
+      if ( value == *__x )
+      {
+        if ( this == v8 )
+        {
+          v5 = 0;
+          v9 = (std::list<RBX::FlagStand *> *)next->__end_.__next_;
+LABEL_12:
+          v6 = this;
+          if ( next != this )
+          {
+LABEL_13:
+            if ( &v16 != (std::__list_node_base<RBX::FlagStand *,void *> **)this )
+            {
+              for ( i = 1; v8 != v6; ++i )
+                v8 = (std::list<RBX::FlagStand *> *)v8->__end_.__next_;
+              this->__size_alloc_.__value_ -= i;
+              v3 += i;
+              v18 = v3;
+            }
+            prev = v6->__end_.__prev_;
+            v11 = next->__end_.__prev_;
+            v11->__next_ = v6->__end_.__prev_->__next_;
+            prev->__next_->__prev_ = v11;
+            v12 = v16;
+            v16->__next_ = &next->__end_;
+            next->__end_.__prev_ = v12;
+            v16 = prev;
+            prev->__next_ = (std::__list_node_base<RBX::FlagStand *,void *>::__link_pointer)&v16;
+          }
+        }
+        else
+        {
+          v9 = (std::list<RBX::FlagStand *> *)next->__end_.__next_;
+          while ( (RBX::FlagStand *)v9->__size_alloc_.__value_ == value )
+          {
+            v9 = (std::list<RBX::FlagStand *> *)v9->__end_.__next_;
+            if ( this == v9 )
+            {
+              v5 = 0;
+              goto LABEL_12;
+            }
+          }
+          v5 = 1;
+          v6 = v9;
+          if ( next != v9 )
+            goto LABEL_13;
+        }
+        if ( v5 )
+          v8 = (std::list<RBX::FlagStand *> *)v6->__end_.__next_;
+        else
+          v8 = v9;
+      }
+      next = v8;
+    }
+    while ( this != v8 );
+    if ( v3 )
+    {
+      v13 = (std::__list_node_base<RBX::FlagStand *,void *> **)ptr;
+      v14 = *(std::__list_node_base<RBX::FlagStand *,void *> **)ptr;
+      v14->__next_ = prev->__next_;
+      prev->__next_->__prev_ = v14;
+      v18 = 0;
+      if ( v13 != &v16 )
+      {
+        do
+        {
+          v15 = (std::__list_node_base<RBX::FlagStand *,void *> **)v13[1];
+          operator delete(v13);
+          v13 = v15;
+        }
+        while ( v15 != &v16 );
+      }
+    }
+  }
+}
+
+
+// Address: 0x1ec1390 | Name: _ZNSt3__110__list_impINS_4pairIN3G3D12Vector2int16ENS1_ImN5boost10shared_ptrIN3RBX8TileDataEEEEEEENS_9allocatorISA_EEED2Ev
+void __fastcall std::__list_imp<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData>>>>::~__list_imp(
+        std::__list_imp<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >> *this)
+{
+  std::__list_node_base<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >,void *>::__link_pointer prev; // rax
+  std::__list_imp<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >> *next; // r12
+  std::__list_node_base<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >,void *>::__link_pointer v3; // rdx
+  std::__list_imp<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >> *v4; // r15
+  volatile signed __int32 *value; // rbx
+
+  if ( this->__size_alloc_.__value_ )
+  {
+    prev = this->__end_.__prev_;
+    next = (std::__list_imp<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >> *)this->__end_.__next_;
+    v3 = next->__end_.__prev_;
+    v3->__next_ = this->__end_.__prev_->__next_;
+    prev->__next_->__prev_ = v3;
+    this->__size_alloc_.__value_ = 0;
+    while ( next != this )
+    {
+      v4 = next;
+      next = (std::__list_imp<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >> *)next->__end_.__next_;
+      value = (volatile signed __int32 *)v4[1].__size_alloc_.__value_;
+      if ( value && !_InterlockedSub(value + 2, 1u) )
+      {
+        (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)value + 16LL))(value);
+        if ( !_InterlockedSub(value + 3, 1u) )
+          (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)value + 24LL))(value);
+      }
+      operator delete(v4);
+    }
+  }
+}
+
+
+// Address: 0x1ecffd0 | Name: _ZNSt3__14listINS_4pairIN3G3D12Vector2int16ENS1_ImN5boost10shared_ptrIN3RBX8TileDataEEEEEEENS_9allocatorISA_EEEC2ERKSD_
+void __fastcall std::list<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData>>>>::list(
+        std::list<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >> *this,
+        const std::list<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >> *__c)
+{
+  std::__list_node_base<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >,void *>::__link_pointer next; // rbx
+  unsigned __int64 value; // r12
+  std::list<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >> *prev; // r13
+  char *v5; // rax
+  std::__list_node_base<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >,void *>::__link_pointer v6; // rcx
+
+  this->__end_.__prev_ = &this->__end_;
+  this->__end_.__next_ = &this->__end_;
+  this->__size_alloc_.__value_ = 0;
+  next = __c->__end_.__next_;
+  if ( __c != (const std::list<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >> *)next )
+  {
+    value = 0;
+    prev = this;
+    do
+    {
+      v5 = (char *)operator new(0x30u);
+      *(_QWORD *)v5 = 0;
+      *((_DWORD *)v5 + 4) = next[1].__prev_;
+      *(std::__list_node_base<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >,void *> *)(v5 + 24) = *(std::__list_node_base<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >,void *>::__link_pointer)((char *)next + 24);
+      v6 = next[2].__next_;
+      *((_QWORD *)v5 + 5) = v6;
+      if ( v6 )
+      {
+        _InterlockedAdd((volatile signed __int32 *)&v6->__next_, 1u);
+        prev = (std::list<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >> *)this->__end_.__prev_;
+        value = this->__size_alloc_.__value_;
+      }
+      *((_QWORD *)v5 + 1) = this;
+      *(_QWORD *)v5 = prev;
+      prev->__end_.__next_ = (std::__list_node_base<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >,void *>::__link_pointer)v5;
+      this->__end_.__prev_ = (std::__list_node_base<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >,void *>::__link_pointer)v5;
+      this->__size_alloc_.__value_ = ++value;
+      next = next->__next_;
+      prev = (std::list<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >> *)v5;
+    }
+    while ( __c != (const std::list<std::pair<G3D::Vector2int16,std::pair<unsigned long,boost::shared_ptr<RBX::TileData> > >> *)next );
+  }
+}
+
+

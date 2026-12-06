@@ -1,0 +1,313 @@
+// Address: 0x126d570 | Name: _ZNSt3__114__thread_proxyINS_5tupleIJNS_10unique_ptrINS_15__thread_structENS_14default_deleteIS3_EEEEZN3RBX15CrashpadManager12suicideAfterERKNS_6chrono8durationIxNS_5ratioILl1ELl1000000000EEEEEE3$_0EEEEEPvSI_
+void *__fastcall std::__thread_proxy<std::tuple<std::unique_ptr<std::__thread_struct>,RBX::CrashpadManager::suicideAfter(std::chrono::duration<long long,std::ratio<1l,1000000000l>> const&)::$_0>>(
+        void *__vp)
+{
+  pthread_key_t *v1; // rax
+  std::__thread_struct *v2; // rsi
+  __pid_t v3; // eax
+  std::__thread_struct *v4; // rbx
+  __int64 v6[4]; // [rsp+8h] [rbp-20h] BYREF
+
+  v1 = (pthread_key_t *)std::__thread_local_data();
+  v2 = *(std::__thread_struct **)__vp;
+  *(_QWORD *)__vp = 0;
+  pthread_setspecific(*v1, v2);
+  std::this_thread::sleep_for((char *)__vp + 8);
+  if ( byte_2870CA0 )
+    FLog::FastLog(byte_2870CA0, "Timed out, committing suicide", 0);
+  RBXCRASH("Suicide", (const char *)&uri_string);
+  v6[0] = *((_QWORD *)__vp + 1) / 2LL;
+  std::this_thread::sleep_for(v6);
+  v3 = getpid();
+  kill(v3, 9);
+  v4 = *(std::__thread_struct **)__vp;
+  *(_QWORD *)__vp = 0;
+  if ( v4 )
+  {
+    std::__thread_struct::~__thread_struct(v4);
+    operator delete(v4);
+  }
+  operator delete(__vp);
+  return 0;
+}
+
+
+// Address: 0x126dbd0 | Name: _ZNSt3__16threadC2IMN3RBX15CrashpadManagerEFvvEJPS3_EvEEOT_DpOT0_
+void __fastcall std::thread::thread<void (RBX::CrashpadManager::*)(void),RBX::CrashpadManager*,void>(
+        std::thread *this,
+        void (**__f)(RBX::CrashpadManager *),
+        RBX::CrashpadManager **__args)
+{
+  std::__thread_struct *v4; // r15
+  char *v5; // rbx
+  __int128 v6; // xmm0
+  RBX::CrashpadManager *v7; // rax
+  int v8; // eax
+  struct _Unwind_Exception *v9; // r14
+  std::__thread_struct *v10; // r15
+
+  v4 = (std::__thread_struct *)operator new(8u);
+  std::__thread_struct::__thread_struct(v4);
+  v5 = (char *)operator new(0x20u);
+  v6 = *(_OWORD *)__f;
+  v7 = *__args;
+  *(_QWORD *)v5 = v4;
+  *(_OWORD *)(v5 + 8) = v6;
+  *((_QWORD *)v5 + 3) = v7;
+  v8 = pthread_create(
+         &this->__t_,
+         0,
+         std::__thread_proxy<std::tuple<std::unique_ptr<std::__thread_struct>,void (RBX::CrashpadManager::*)(void),RBX::CrashpadManager*>>,
+         v5);
+  if ( v8 )
+  {
+    v9 = (struct _Unwind_Exception *)std::__throw_system_error(v8, "thread constructor failed");
+    v10 = *(std::__thread_struct **)v5;
+    *(_QWORD *)v5 = 0;
+    if ( v10 )
+    {
+      std::__thread_struct::~__thread_struct(v10);
+      operator delete(v10);
+    }
+    operator delete(v5);
+    _Unwind_Resume(v9);
+  }
+}
+
+
+// Address: 0x126de90 | Name: _ZNSt3__114__thread_proxyINS_5tupleIJNS_10unique_ptrINS_15__thread_structENS_14default_deleteIS3_EEEEMN3RBX15CrashpadManagerEFvvEPS8_EEEEEPvSD_
+void *__fastcall std::__thread_proxy<std::tuple<std::unique_ptr<std::__thread_struct>,void (RBX::CrashpadManager::*)(void),RBX::CrashpadManager*>>(
+        void *__vp)
+{
+  pthread_key_t *v2; // rax
+  std::__thread_struct *v3; // rsi
+  void (__fastcall *v4)(_QWORD); // rax
+  _QWORD *v5; // rdi
+  std::__thread_struct *v6; // rbx
+
+  v2 = (pthread_key_t *)std::__thread_local_data();
+  v3 = *(std::__thread_struct **)__vp;
+  *(_QWORD *)__vp = 0;
+  pthread_setspecific(*v2, v3);
+  v4 = (void (__fastcall *)(_QWORD))*((_QWORD *)__vp + 1);
+  v5 = (_QWORD *)(*((_QWORD *)__vp + 2) + *((_QWORD *)__vp + 3));
+  if ( ((unsigned __int8)v4 & 1) != 0 )
+    v4 = *(void (__fastcall **)(_QWORD))((char *)v4 + *v5 - 1);
+  v4(v5);
+  v6 = *(std::__thread_struct **)__vp;
+  *(_QWORD *)__vp = 0;
+  if ( v6 )
+  {
+    std::__thread_struct::~__thread_struct(v6);
+    operator delete(v6);
+  }
+  operator delete(__vp);
+  return 0;
+}
+
+
+// Address: 0x25f6d50 | Name: _ZNSt3__16threadC2IZN3web10websockets6client7details20wspp_callback_client12connect_implIN11websocketpp6config15asio_tls_clientEEEN4pplx4taskIvEEvEUlvE_JEvEEOT_DpOT0_
+void __fastcall ZNSt3__16threadC2IZN3web10websockets6client7details20wspp_callback_client12connect_implIN11websocketpp6config15asio_tls_clientEEEN4pplx4taskIvEEvEUlvE_JEvEEOT_DpOT0_(
+        std::thread *this,
+        struct __cppobj {websocketpp::client<websocketpp::config::asio_tls_client> *client;} *__f)
+{
+  std::__thread_struct *v2; // r15
+  _QWORD *v3; // rbx
+  websocketpp::client<websocketpp::config::asio_tls_client> *client; // rax
+  int v5; // eax
+  struct _Unwind_Exception *v6; // r14
+  std::__thread_struct *v7; // r15
+
+  v2 = (std::__thread_struct *)operator new(8u);
+  std::__thread_struct::__thread_struct(v2);
+  v3 = operator new(0x10u);
+  client = __f->client;
+  *v3 = v2;
+  v3[1] = client;
+  v5 = pthread_create(
+         &this->__t_,
+         0,
+         std::__thread_proxy<std::tuple<std::unique_ptr<std::__thread_struct>,pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_tls_client>(void)::{lambda(void)#1}>>,
+         v3);
+  if ( v5 )
+  {
+    v6 = (struct _Unwind_Exception *)std::__throw_system_error(v5, "thread constructor failed");
+    v7 = (std::__thread_struct *)*v3;
+    *v3 = 0;
+    if ( v7 )
+    {
+      std::__thread_struct::~__thread_struct(v7);
+      operator delete(v7);
+    }
+    operator delete(v3);
+    _Unwind_Resume(v6);
+  }
+}
+
+
+// Address: 0x264bfd0 | Name: _ZNSt3__114__thread_proxyINS_5tupleIJNS_10unique_ptrINS_15__thread_structENS_14default_deleteIS3_EEEEZN3web10websockets6client7details20wspp_callback_client12connect_implIN11websocketpp6config15asio_tls_clientEEEN4pplx4taskIvEEvEUlvE_EEEEEPvSL_
+void *__fastcall std::__thread_proxy<std::tuple<std::unique_ptr<std::__thread_struct>,pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_tls_client>(void)::{lambda(void)#1}>>(
+        void *__vp)
+{
+  pthread_key_t *v1; // rax
+  std::__thread_struct *v2; // rsi
+  std::__thread_struct *v3; // rbx
+
+  v1 = (pthread_key_t *)std::__thread_local_data();
+  v2 = *(std::__thread_struct **)__vp;
+  *(_QWORD *)__vp = 0;
+  pthread_setspecific(*v1, v2);
+  websocketpp::transport::asio::endpoint<websocketpp::config::asio_tls_client::transport_config>::run(*((websocketpp::transport::asio::endpoint<websocketpp::config::asio_tls_client::transport_config> **)__vp + 1));
+  ERR_remove_thread_state(0);
+  v3 = *(std::__thread_struct **)__vp;
+  *(_QWORD *)__vp = 0;
+  if ( v3 )
+  {
+    std::__thread_struct::~__thread_struct(v3);
+    operator delete(v3);
+  }
+  operator delete(__vp);
+  return 0;
+}
+
+
+// Address: 0x264da20 | Name: _ZNSt3__16threadC2IZN3web10websockets6client7details20wspp_callback_client12connect_implIN11websocketpp6config11asio_clientEEEN4pplx4taskIvEEvEUlvE_JEvEEOT_DpOT0_
+void __fastcall ZNSt3__16threadC2IZN3web10websockets6client7details20wspp_callback_client12connect_implIN11websocketpp6config11asio_clientEEEN4pplx4taskIvEEvEUlvE_JEvEEOT_DpOT0_(
+        std::thread *this,
+        struct __cppobj {websocketpp::client<websocketpp::config::asio_client> *client;} *__f)
+{
+  std::__thread_struct *v2; // r15
+  _QWORD *v3; // rbx
+  websocketpp::client<websocketpp::config::asio_client> *client; // rax
+  int v5; // eax
+  struct _Unwind_Exception *v6; // r14
+  std::__thread_struct *v7; // r15
+
+  v2 = (std::__thread_struct *)operator new(8u);
+  std::__thread_struct::__thread_struct(v2);
+  v3 = operator new(0x10u);
+  client = __f->client;
+  *v3 = v2;
+  v3[1] = client;
+  v5 = pthread_create(
+         &this->__t_,
+         0,
+         std::__thread_proxy<std::tuple<std::unique_ptr<std::__thread_struct>,pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_client>(void)::{lambda(void)#1}>>,
+         v3);
+  if ( v5 )
+  {
+    v6 = (struct _Unwind_Exception *)std::__throw_system_error(v5, "thread constructor failed");
+    v7 = (std::__thread_struct *)*v3;
+    *v3 = 0;
+    if ( v7 )
+    {
+      std::__thread_struct::~__thread_struct(v7);
+      operator delete(v7);
+    }
+    operator delete(v3);
+    _Unwind_Resume(v6);
+  }
+}
+
+
+// Address: 0x267e5b0 | Name: _ZNSt3__114__thread_proxyINS_5tupleIJNS_10unique_ptrINS_15__thread_structENS_14default_deleteIS3_EEEEZN3web10websockets6client7details20wspp_callback_client12connect_implIN11websocketpp6config11asio_clientEEEN4pplx4taskIvEEvEUlvE_EEEEEPvSL_
+void *__fastcall std::__thread_proxy<std::tuple<std::unique_ptr<std::__thread_struct>,pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_client>(void)::{lambda(void)#1}>>(
+        void *__vp)
+{
+  pthread_key_t *v1; // rax
+  std::__thread_struct *v2; // rsi
+  std::__thread_struct *v3; // rbx
+
+  v1 = (pthread_key_t *)std::__thread_local_data();
+  v2 = *(std::__thread_struct **)__vp;
+  *(_QWORD *)__vp = 0;
+  pthread_setspecific(*v1, v2);
+  websocketpp::transport::asio::endpoint<websocketpp::config::asio_client::transport_config>::run(*((websocketpp::transport::asio::endpoint<websocketpp::config::asio_client::transport_config> **)__vp
+                                                                                                  + 1));
+  ERR_remove_thread_state(0);
+  v3 = *(std::__thread_struct **)__vp;
+  *(_QWORD *)__vp = 0;
+  if ( v3 )
+  {
+    std::__thread_struct::~__thread_struct(v3);
+    operator delete(v3);
+  }
+  operator delete(__vp);
+  return 0;
+}
+
+
+// Address: 0x27bc6b0 | Name: _ZNSt3__16threadC2IMN3RBX8Profiler17PercentileMonitorEFvvEJPS4_EvEEOT_DpOT0_
+void __fastcall std::thread::thread<void (RBX::Profiler::PercentileMonitor::*)(void),RBX::Profiler::PercentileMonitor*,void>(
+        std::thread *this,
+        void (**__f)(RBX::Profiler::PercentileMonitor *),
+        RBX::Profiler::PercentileMonitor **__args)
+{
+  std::__thread_struct *v4; // r15
+  char *v5; // rbx
+  __int128 v6; // xmm0
+  RBX::Profiler::PercentileMonitor *v7; // rax
+  int v8; // eax
+  struct _Unwind_Exception *v9; // r14
+  std::__thread_struct *v10; // r15
+
+  v4 = (std::__thread_struct *)operator new(8u);
+  std::__thread_struct::__thread_struct(v4);
+  v5 = (char *)operator new(0x20u);
+  v6 = *(_OWORD *)__f;
+  v7 = *__args;
+  *(_QWORD *)v5 = v4;
+  *(_OWORD *)(v5 + 8) = v6;
+  *((_QWORD *)v5 + 3) = v7;
+  v8 = pthread_create(
+         &this->__t_,
+         0,
+         std::__thread_proxy<std::tuple<std::unique_ptr<std::__thread_struct>,void (RBX::Profiler::PercentileMonitor::*)(void),RBX::Profiler::PercentileMonitor*>>,
+         v5);
+  if ( v8 )
+  {
+    v9 = (struct _Unwind_Exception *)std::__throw_system_error(v8, "thread constructor failed");
+    v10 = *(std::__thread_struct **)v5;
+    *(_QWORD *)v5 = 0;
+    if ( v10 )
+    {
+      std::__thread_struct::~__thread_struct(v10);
+      operator delete(v10);
+    }
+    operator delete(v5);
+    _Unwind_Resume(v9);
+  }
+}
+
+
+// Address: 0x27bc970 | Name: _ZNSt3__114__thread_proxyINS_5tupleIJNS_10unique_ptrINS_15__thread_structENS_14default_deleteIS3_EEEEMN3RBX8Profiler17PercentileMonitorEFvvEPS9_EEEEEPvSE_
+void *__fastcall std::__thread_proxy<std::tuple<std::unique_ptr<std::__thread_struct>,void (RBX::Profiler::PercentileMonitor::*)(void),RBX::Profiler::PercentileMonitor*>>(
+        void *__vp)
+{
+  pthread_key_t *v2; // rax
+  std::__thread_struct *v3; // rsi
+  void (__fastcall *v4)(_QWORD); // rax
+  _QWORD *v5; // rdi
+  std::__thread_struct *v6; // rbx
+
+  v2 = (pthread_key_t *)std::__thread_local_data();
+  v3 = *(std::__thread_struct **)__vp;
+  *(_QWORD *)__vp = 0;
+  pthread_setspecific(*v2, v3);
+  v4 = (void (__fastcall *)(_QWORD))*((_QWORD *)__vp + 1);
+  v5 = (_QWORD *)(*((_QWORD *)__vp + 2) + *((_QWORD *)__vp + 3));
+  if ( ((unsigned __int8)v4 & 1) != 0 )
+    v4 = *(void (__fastcall **)(_QWORD))((char *)v4 + *v5 - 1);
+  v4(v5);
+  v6 = *(std::__thread_struct **)__vp;
+  *(_QWORD *)__vp = 0;
+  if ( v6 )
+  {
+    std::__thread_struct::~__thread_struct(v6);
+    operator delete(v6);
+  }
+  operator delete(__vp);
+  return 0;
+}
+
+

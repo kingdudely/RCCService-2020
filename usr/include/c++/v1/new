@@ -1,0 +1,2340 @@
+// Address: 0xd9a350 | Name: j__ZdlPv_2
+// attributes: thunk
+void __fastcall operator delete(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ClientShared_DataModelSerialize_cpp:116:23),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ClientShared_DataModelSerialize_cpp:116:23)>,void (RBX::HttpErrorCode,RBX::HttpResponse &)> *this)
+{
+  _ZdlPv(this);
+}
+
+
+// Address: 0xdaba30 | Name: j__ZdlPv_21
+// attributes: thunk
+void __fastcall operator delete(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_RCCService_RCCServiceSoapServiceImpl_cpp:2410:15),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_RCCService_RCCServiceSoapServiceImpl_cpp:2410:15)>,void (RBX::HttpErrorCode,RBX::HttpResponse &)> *this)
+{
+  _ZdlPv(this);
+}
+
+
+// Address: 0xdd42d0 | Name: j__ZdlPv_18
+// attributes: thunk
+void __fastcall operator delete(std::__function::__func<void (*)(),std::allocator<void (*)()>,void ()> *this)
+{
+  _ZdlPv(this);
+}
+
+
+// Address: 0xde2eb0 | Name: j__ZdlPv_26
+// attributes: thunk
+void __fastcall operator delete(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_RCCService_RCCMonitoring_cpp:947:33),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_RCCService_RCCMonitoring_cpp:947:33)>,void (const std::string &,const std::string &)> *this)
+{
+  _ZdlPv(this);
+}
+
+
+// Address: 0xde2fe0 | Name: j__ZdlPv_28
+// attributes: thunk
+void __fastcall operator delete(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_RCCService_RCCMonitoring_cpp:951:36),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_RCCService_RCCMonitoring_cpp:951:36)>,void ()> *this)
+{
+  _ZdlPv(this);
+}
+
+
+// Address: 0xde3080 | Name: j__ZdlPv_30
+// attributes: thunk
+void __fastcall operator delete(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_RCCService_RCCMonitoring_cpp:955:41),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_RCCService_RCCMonitoring_cpp:955:41)>,void (const std::string &)> *this)
+{
+  _ZdlPv(this);
+}
+
+
+// Address: 0xde31f0 | Name: j__ZdlPv_32
+// attributes: thunk
+void __fastcall operator delete(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_RCCService_RCCMonitoring_cpp:966:44),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_RCCService_RCCMonitoring_cpp:966:44)>,std::string (const std::string &,const std::string &)> *this)
+{
+  _ZdlPv(this);
+}
+
+
+// Address: 0xde33a0 | Name: j__ZdlPv_34
+// attributes: thunk
+void __fastcall operator delete(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_RCCService_RCCMonitoring_cpp:979:29),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_RCCService_RCCMonitoring_cpp:979:29)>,std::string ()> *this)
+{
+  _ZdlPv(this);
+}
+
+
+// Address: 0xef88f0 | Name: _ZNSt3__110__function6__funcIZN3RBX16PlayerConfigurer15onDisconnectionERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEbS9_iE3$_1NS7_ISC_EEFvNS2_13HttpErrorCodeERNS2_12HttpResponseEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_109'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::PlayerConfigurer::onDisconnection(std::string const&,bool,std::string,int)::$_1,std::allocator<RBX::PlayerConfigurer::onDisconnection(std::string const&,bool,std::string,int)::$_1>,void ()(RBX::HttpErrorCode,RBX::HttpResponse &)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_GameConfigurer_cpp:652:19),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_GameConfigurer_cpp:652:19)>,void (RBX::HttpErrorCode,RBX::HttpResponse &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0xf6a030 | Name: _ZNSt3__110__function6__funcIZN3RBX7Network10Replicator16megaOnChildAddedERKN5boost10shared_ptrINS2_8InstanceEEEPKNS7_20ChildAddedSignalDataEbbE3$_1NS_9allocatorISE_EEFvSA_RKNS3_13NetworkSchema9ClassInfoEONS6_INS3_15CachedBitstreamEEEbEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_147'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::Network::Replicator::megaOnChildAdded(boost::shared_ptr<RBX::Instance> const&,RBX::Instance::ChildAddedSignalData const*,bool,bool)::$_1,std::allocator<RBX::Network::Replicator::megaOnChildAdded(boost::shared_ptr<RBX::Instance> const&,RBX::Instance::ChildAddedSignalData const*,bool,bool)::$_1>,void ()(boost::shared_ptr<RBX::Instance> const&,RBX::Network::NetworkSchema::ClassInfo const&,boost::shared_ptr<RBX::Network::CachedBitstream> &&,bool)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_Replicator_cpp:2647:85),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_Replicator_cpp:2647:85)>,void (const boost::shared_ptr<RBX::Instance> &,const RBX::Network::NetworkSchema::ClassInfo &,boost::shared_ptr<RBX::Network::CachedBitstream> &&,bool)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0xf6a190 | Name: _ZNSt3__110__function6__funcIZN3RBX7Network10Replicator48schemaReadTopReplicationContainerStateFromStreamERNS3_13NetworkStreamEE3$_2NS_9allocatorIS7_EEFvRKN5boost10shared_ptrINS2_8InstanceEEERKNS3_13NetworkSchema9ClassInfoEONSB_INS3_15CachedBitstreamEEEbEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_152'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::Network::Replicator::schemaReadTopReplicationContainerStateFromStream(RBX::Network::NetworkStream &)::$_2,std::allocator<RBX::Network::Replicator::schemaReadTopReplicationContainerStateFromStream(RBX::Network::NetworkStream &)::$_2>,void ()(boost::shared_ptr<RBX::Instance> const&,RBX::Network::NetworkSchema::ClassInfo const&,boost::shared_ptr<RBX::Network::CachedBitstream> &&,bool)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_Replicator_cpp:5660:9),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_Replicator_cpp:5660:9)>,void (const boost::shared_ptr<RBX::Instance> &,const RBX::Network::NetworkSchema::ClassInfo &,boost::shared_ptr<RBX::Network::CachedBitstream> &&,bool)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0xf8a4b0 | Name: _ZNSt3__110__function6__funcIZN3RBX7Network10Replicator15schemaReadValueINS3_19InstanceValueSetterEEEvRNS3_13NetworkStreamERKNS3_13NetworkSchema4TypeEbRT_mRN5boost9unordered13unordered_mapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_6vectorINS3_26DeferredSharedStringSetterENSL_ISP_EEEENSF_4hashISN_EENS_8equal_toISN_EENSL_INS_4pairIKSN_SR_EEEEEEEUlS8_RSN_E_NSL_IS13_EEFvS8_S12_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_154'
+// attributes: thunk
+void __fastcall std::__function::__func<void RBX::Network::Replicator::schemaReadValue<RBX::Network::InstanceValueSetter>(RBX::Network::NetworkStream &,RBX::Network::NetworkSchema::Type const&,bool,RBX::Network::InstanceValueSetter &,unsigned long,boost::unordered::unordered_map<std::string,std::vector<RBX::Network::DeferredSharedStringSetter>,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,std::vector<RBX::Network::DeferredSharedStringSetter>>>> &)::{lambda(RBX::Network::NetworkStream &,std::string&)#1},std::allocator<void RBX::Network::Replicator::schemaReadValue<RBX::Network::InstanceValueSetter>(RBX::Network::NetworkStream &,RBX::Network::NetworkSchema::Type const&,bool,RBX::Network::InstanceValueSetter &,unsigned long,boost::unordered::unordered_map<std::string,std::vector<RBX::Network::DeferredSharedStringSetter>,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,std::vector<RBX::Network::DeferredSharedStringSetter>>>> &)::{lambda(RBX::Network::NetworkStream &,std::string&)#1}>,void ()(RBX::Network::NetworkStream &,std::string&)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_Replicator_cpp:1819:84),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_Replicator_cpp:1819:84)>,void (RBX::Network::NetworkStream &,std::string &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0xf8ac10 | Name: _ZNSt3__110__function6__funcIZN3RBX7Network10Replicator15schemaReadValueINS3_18VariantValueSetterEEEvRNS3_13NetworkStreamERKNS3_13NetworkSchema4TypeEbRT_mRN5boost9unordered13unordered_mapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_6vectorINS3_26DeferredSharedStringSetterENSL_ISP_EEEENSF_4hashISN_EENS_8equal_toISN_EENSL_INS_4pairIKSN_SR_EEEEEEEUlS8_RSN_E_NSL_IS13_EEFvS8_S12_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_157'
+// attributes: thunk
+void __fastcall std::__function::__func<void RBX::Network::Replicator::schemaReadValue<RBX::Network::VariantValueSetter>(RBX::Network::NetworkStream &,RBX::Network::NetworkSchema::Type const&,bool,RBX::Network::VariantValueSetter &,unsigned long,boost::unordered::unordered_map<std::string,std::vector<RBX::Network::DeferredSharedStringSetter>,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,std::vector<RBX::Network::DeferredSharedStringSetter>>>> &)::{lambda(RBX::Network::NetworkStream &,std::string&)#1},std::allocator<void RBX::Network::Replicator::schemaReadValue<RBX::Network::VariantValueSetter>(RBX::Network::NetworkStream &,RBX::Network::NetworkSchema::Type const&,bool,RBX::Network::VariantValueSetter &,unsigned long,boost::unordered::unordered_map<std::string,std::vector<RBX::Network::DeferredSharedStringSetter>,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,std::vector<RBX::Network::DeferredSharedStringSetter>>>> &)::{lambda(RBX::Network::NetworkStream &,std::string&)#1}>,void ()(RBX::Network::NetworkStream &,std::string&)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_Replicator_cpp:1819:84),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_Replicator_cpp:1819:84)>,void (RBX::Network::NetworkStream &,std::string &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0xf8baf0 | Name: _ZNSt3__110__function6__funcIZN3RBX7Network10Replicator16schemaWriteValueINS3_19InstanceValueGetterEEEvRNS3_13NetworkStreamERKNS3_13NetworkSchema4TypeEbRKT_mRNS_6vectorINS2_12SharedStringENS_9allocatorISH_EEEEEUlS8_RKNS_12basic_stringIcNS_11char_traitsIcEENSI_IcEEEEE_NSI_IST_EEFvS8_SS_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_159'
+// attributes: thunk
+void __fastcall std::__function::__func<void RBX::Network::Replicator::schemaWriteValue<RBX::Network::InstanceValueGetter>(RBX::Network::NetworkStream &,RBX::Network::NetworkSchema::Type const&,bool,RBX::Network::InstanceValueGetter const&,unsigned long,std::vector<RBX::SharedString> &)::{lambda(RBX::Network::NetworkStream &,std::string const&)#1},std::allocator<void RBX::Network::Replicator::schemaWriteValue<RBX::Network::InstanceValueGetter>(RBX::Network::NetworkStream &,RBX::Network::NetworkSchema::Type const&,bool,RBX::Network::InstanceValueGetter const&,unsigned long,std::vector<RBX::SharedString> &)::{lambda(RBX::Network::NetworkStream &,std::string const&)#1}>,void ()(RBX::Network::NetworkStream &,std::string const&)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_Replicator_cpp:1168:79),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_Replicator_cpp:1168:79)>,void (RBX::Network::NetworkStream &,const std::string &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0xf8bd40 | Name: _ZNSt3__110__function6__funcIZN3RBX7Network10Replicator16schemaWriteValueINS3_18VariantValueGetterEEEvRNS3_13NetworkStreamERKNS3_13NetworkSchema4TypeEbRKT_mRNS_6vectorINS2_12SharedStringENS_9allocatorISH_EEEEEUlS8_RKNS_12basic_stringIcNS_11char_traitsIcEENSI_IcEEEEE_NSI_IST_EEFvS8_SS_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_161'
+// attributes: thunk
+void __fastcall std::__function::__func<void RBX::Network::Replicator::schemaWriteValue<RBX::Network::VariantValueGetter>(RBX::Network::NetworkStream &,RBX::Network::NetworkSchema::Type const&,bool,RBX::Network::VariantValueGetter const&,unsigned long,std::vector<RBX::SharedString> &)::{lambda(RBX::Network::NetworkStream &,std::string const&)#1},std::allocator<void RBX::Network::Replicator::schemaWriteValue<RBX::Network::VariantValueGetter>(RBX::Network::NetworkStream &,RBX::Network::NetworkSchema::Type const&,bool,RBX::Network::VariantValueGetter const&,unsigned long,std::vector<RBX::SharedString> &)::{lambda(RBX::Network::NetworkStream &,std::string const&)#1}>,void ()(RBX::Network::NetworkStream &,std::string const&)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_Replicator_cpp:1168:79),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_Replicator_cpp:1168:79)>,void (RBX::Network::NetworkStream &,const std::string &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0xf8be00 | Name: _ZNSt3__110__function6__funcIZN3RBX7Network10Replicator16schemaWriteValueINS3_19GuidDataValueGetterEEEvRNS3_13NetworkStreamERKNS3_13NetworkSchema4TypeEbRKT_mRNS_6vectorINS2_12SharedStringENS_9allocatorISH_EEEEEUlS8_RKNS_12basic_stringIcNS_11char_traitsIcEENSI_IcEEEEE_NSI_IST_EEFvS8_SS_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_163'
+// attributes: thunk
+void __fastcall std::__function::__func<void RBX::Network::Replicator::schemaWriteValue<RBX::Network::GuidDataValueGetter>(RBX::Network::NetworkStream &,RBX::Network::NetworkSchema::Type const&,bool,RBX::Network::GuidDataValueGetter const&,unsigned long,std::vector<RBX::SharedString> &)::{lambda(RBX::Network::NetworkStream &,std::string const&)#1},std::allocator<void RBX::Network::Replicator::schemaWriteValue<RBX::Network::GuidDataValueGetter>(RBX::Network::NetworkStream &,RBX::Network::NetworkSchema::Type const&,bool,RBX::Network::GuidDataValueGetter const&,unsigned long,std::vector<RBX::SharedString> &)::{lambda(RBX::Network::NetworkStream &,std::string const&)#1}>,void ()(RBX::Network::NetworkStream &,std::string const&)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_Replicator_cpp:1168:79),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_Replicator_cpp:1168:79)>,void (RBX::Network::NetworkStream &,const std::string &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x101a2a0 | Name: _ZNSt3__120__shared_ptr_pointerIPN3RBX9Analytics8InfluxDb6PointsENS_14default_deleteIS4_EENS_9allocatorIS4_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_252'
+// attributes: thunk
+void __fastcall std::__shared_ptr_pointer<RBX::Analytics::InfluxDb::Points  *>::__on_zero_shared_weak(
+        std::__shared_ptr_pointer<RBX::Analytics::InfluxDb::Points  *> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x101ad80 | Name: _ZNSt3__120__shared_ptr_pointerIPNS_13__empty_stateIcEENS_14default_deleteIS2_EENS_9allocatorIS2_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_254'
+// attributes: thunk
+void __fastcall std::__shared_ptr_pointer<std::__empty_state<char> *>::__on_zero_shared_weak(
+        std::__shared_ptr_pointer<std::__empty_state<char> *> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x10f80c0 | Name: _ZNSt3__110__function6__funcIZN3RBX19HumanoidDescription21createFromAvatarFetchERKN5boost10shared_ptrIKNS4_9unordered13unordered_mapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS2_10Reflection7VariantENS4_4hashISD_EENS_8equal_toISD_EENSB_INS_4pairIKSD_SF_EEEEEEEEE3$_0NSB_IST_EEFvlNS2_12AssetService9AssetTypeEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_335'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HumanoidDescription::createFromAvatarFetch(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const> const&)::$_0,std::allocator<RBX::HumanoidDescription::createFromAvatarFetch(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const> const&)::$_0>,void ()(long,RBX::AssetService::AssetType)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:160:69),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:160:69)>,void (long,RBX::AssetService::AssetType)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x10f8190 | Name: _ZNSt3__110__function6__funcIZN3RBX19HumanoidDescription21createFromOutfitFetchERKN5boost10shared_ptrIKNS4_9unordered13unordered_mapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS2_10Reflection7VariantENS4_4hashISD_EENS_8equal_toISD_EENSB_INS_4pairIKSD_SF_EEEEEEEEE3$_1NSB_IST_EEFvlNS2_12AssetService9AssetTypeEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_337'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HumanoidDescription::createFromOutfitFetch(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const> const&)::$_1,std::allocator<RBX::HumanoidDescription::createFromOutfitFetch(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const> const&)::$_1>,void ()(long,RBX::AssetService::AssetType)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:188:65),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:188:65)>,void (long,RBX::AssetService::AssetType)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x10f8260 | Name: _ZNSt3__110__function6__funcIZNK3RBX19HumanoidDescription19forEachCostumeAssetERKNS_8functionIFvNS2_12AssetService9AssetTypeElEEEE3$_2NS_9allocatorISB_EEFvS6_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_339'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HumanoidDescription::forEachCostumeAsset(std::function<void ()(RBX::AssetService::AssetType,long)> const&)::$_2,std::allocator<RBX::HumanoidDescription::forEachCostumeAsset(std::function<void ()(RBX::AssetService::AssetType,long)> const&)::$_2>,void ()(RBX::AssetService::AssetType)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:265:58),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:265:58)>,void (RBX::AssetService::AssetType)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x10f8390 | Name: _ZNSt3__110__function6__funcIZN3RBX19HumanoidDescription38checkCommonCostumeAssetsAreTheSameTypeERKN5boost10shared_ptrIS3_EES8_E3$_3NS_9allocatorIS9_EEFvNS2_12AssetService9AssetTypeElEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_341'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HumanoidDescription::checkCommonCostumeAssetsAreTheSameType(boost::shared_ptr<RBX::HumanoidDescription> const&,boost::shared_ptr<RBX::HumanoidDescription> const&)::$_3,std::allocator<RBX::HumanoidDescription::checkCommonCostumeAssetsAreTheSameType(boost::shared_ptr<RBX::HumanoidDescription> const&,boost::shared_ptr<RBX::HumanoidDescription> const&)::$_3>,void ()(RBX::AssetService::AssetType,long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:319:40),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:319:40)>,void (RBX::AssetService::AssetType,long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x10f84d0 | Name: _ZNSt3__110__function6__funcIZNK3RBX19HumanoidDescription25getDuplicateCostumeAssetsERN5boost9unordered13unordered_setIlNS4_4hashIlEENS_8equal_toIlEENS_9allocatorIlEEEEE3$_4NSB_ISF_EEFvNS2_12AssetService9AssetTypeElEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_343'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HumanoidDescription::getDuplicateCostumeAssets(boost::unordered::unordered_set<long,boost::hash<long>,std::equal_to<long>,std::allocator<long>> &)::$_4,std::allocator<RBX::HumanoidDescription::getDuplicateCostumeAssets(boost::unordered::unordered_set<long,boost::hash<long>,std::equal_to<long>,std::allocator<long>> &)::$_4>,void ()(RBX::AssetService::AssetType,long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:341:25),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:341:25)>,void (RBX::AssetService::AssetType,long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x10f8620 | Name: _ZNSt3__110__function6__funcIZN3RBX19HumanoidDescription27getCostumeAssetRequirementsERNS_6vectorIN5boost10shared_ptrINS2_24HumanoidAssetRequirementEEENS_9allocatorIS8_EEEEE3$_5NS9_ISD_EEFvNS2_12AssetService9AssetTypeElEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_345'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HumanoidDescription::getCostumeAssetRequirements(std::vector<boost::shared_ptr<RBX::HumanoidAssetRequirement>> &)::$_5,std::allocator<RBX::HumanoidDescription::getCostumeAssetRequirements(std::vector<boost::shared_ptr<RBX::HumanoidAssetRequirement>> &)::$_5>,void ()(RBX::AssetService::AssetType,long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:401:25),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:401:25)>,void (RBX::AssetService::AssetType,long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x10f87a0 | Name: _ZNSt3__110__function6__funcIZN3RBX19HumanoidDescription26getHumanoidCostumeAssetIDsERNS_6vectorIlNS_9allocatorIlEEEEE3$_6NS5_IS9_EEFvNS2_12AssetService9AssetTypeElEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_347'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HumanoidDescription::getHumanoidCostumeAssetIDs(std::vector<long> &)::$_6,std::allocator<RBX::HumanoidDescription::getHumanoidCostumeAssetIDs(std::vector<long> &)::$_6>,void ()(RBX::AssetService::AssetType,long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:409:25),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:409:25)>,void (RBX::AssetService::AssetType,long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x10f8880 | Name: _ZNSt3__110__function6__funcIZN3RBX19HumanoidDescription27getHumanoidCostumeAssetURLsEPNS2_9DataModelERNS_6vectorINS2_9ContentIdENS_9allocatorIS7_EEEEPNS6_INS2_12AssetService9AssetTypeENS8_ISD_EEEEE3$_7NS8_ISH_EEFvSD_lEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_349'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HumanoidDescription::getHumanoidCostumeAssetURLs(RBX::DataModel *,std::vector<RBX::ContentId> &,std::vector<RBX::AssetService::AssetType> *)::$_7,std::allocator<RBX::HumanoidDescription::getHumanoidCostumeAssetURLs(RBX::DataModel *,std::vector<RBX::ContentId> &,std::vector<RBX::AssetService::AssetType> *)::$_7>,void ()(RBX::AssetService::AssetType,long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:422:29),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:422:29)>,void (RBX::AssetService::AssetType,long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x10f8ab0 | Name: _ZNSt3__110__function6__funcIZNK3RBX19HumanoidDescription24getHumanoidCostumeAssetsERN5boost9unordered13unordered_setIlNS4_4hashIlEENS_8equal_toIlEENS_9allocatorIlEEEEE3$_8NSB_ISF_EEFvNS2_12AssetService9AssetTypeElEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_351'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HumanoidDescription::getHumanoidCostumeAssets(boost::unordered::unordered_set<long,boost::hash<long>,std::equal_to<long>,std::allocator<long>> &)::$_8,std::allocator<RBX::HumanoidDescription::getHumanoidCostumeAssets(boost::unordered::unordered_set<long,boost::hash<long>,std::equal_to<long>,std::allocator<long>> &)::$_8>,void ()(RBX::AssetService::AssetType,long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:435:25),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:435:25)>,void (RBX::AssetService::AssetType,long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x10f8b80 | Name: _ZNSt3__110__function6__funcIZNK3RBX19HumanoidDescription24getHumanoidCostumeAssetsERN5boost9unordered13unordered_mapIlNS2_12AssetService9AssetTypeENS4_4hashIlEENS_8equal_toIlEENS_9allocatorINS_4pairIKlS8_EEEEEEE3$_9NSD_ISK_EEFvS8_lEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_353'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HumanoidDescription::getHumanoidCostumeAssets(boost::unordered::unordered_map<long,RBX::AssetService::AssetType,boost::hash<long>,std::equal_to<long>,std::allocator<std::pair<long const,RBX::AssetService::AssetType>>> &)::$_9,std::allocator<RBX::HumanoidDescription::getHumanoidCostumeAssets(boost::unordered::unordered_map<long,RBX::AssetService::AssetType,boost::hash<long>,std::equal_to<long>,std::allocator<std::pair<long const,RBX::AssetService::AssetType>>> &)::$_9>,void ()(RBX::AssetService::AssetType,long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:443:25),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:443:25)>,void (RBX::AssetService::AssetType,long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x10f8c60 | Name: _ZNSt3__110__function6__funcIZN3RBX19HumanoidDescription19getCostumeAssetTypeElE4$_10NS_9allocatorIS4_EEFvNS2_12AssetService9AssetTypeElEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_355'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HumanoidDescription::getCostumeAssetType(long)::$_10,std::allocator<RBX::HumanoidDescription::getCostumeAssetType(long)::$_10>,void ()(RBX::AssetService::AssetType,long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:585:29),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:585:29)>,void (RBX::AssetService::AssetType,long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x110f0d0 | Name: _ZNSt3__110__function6__funcIPFN5boost10filesystem4pathEbN3RBX13FileSystemDirEPKcENS_9allocatorISA_EES9_E18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_358'
+// attributes: thunk
+void __fastcall std::__function::__func<boost::filesystem::path (*)(bool,RBX::FileSystemDir,char const*),std::allocator<boost::filesystem::path (*)(bool,RBX::FileSystemDir,char const*)>,boost::filesystem::path ()(bool,RBX::FileSystemDir,char const*)>::destroy_deallocate(
+        std::__function::__func<boost::filesystem::path (*)(bool,RBX::FileSystemDir,const char *),std::allocator<boost::filesystem::path (*)(bool,RBX::FileSystemDir,const char *)>,boost::filesystem::path (bool,RBX::FileSystemDir,const char *)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x110f2c0 | Name: _ZNSt3__110__function6__funcIPFP8_IO_FILERKN5boost10filesystem4pathEENS_9allocatorISA_EES9_E18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_360'
+// attributes: thunk
+void __fastcall std::__function::__func<_IO_FILE * (*)(boost::filesystem::path const&),std::allocator<_IO_FILE * (*)(boost::filesystem::path const&)>,_IO_FILE * ()(boost::filesystem::path const&)>::destroy_deallocate(
+        std::__function::__func<_IO_FILE *(*)(const boost::filesystem::path &),std::allocator<_IO_FILE *(*)(const boost::filesystem::path &)>,_IO_FILE *(const boost::filesystem::path &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x110f4a0 | Name: _ZNSt3__110__function6__funcIPFmPKvmmP8_IO_FILEENS_9allocatorIS7_EES6_E18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_362'
+// attributes: thunk
+void __fastcall std::__function::__func<unsigned long (*)(void const*,unsigned long,unsigned long,_IO_FILE *),std::allocator<unsigned long (*)(void const*,unsigned long,unsigned long,_IO_FILE *)>,unsigned long ()(void const*,unsigned long,unsigned long,_IO_FILE *)>::destroy_deallocate(
+        std::__function::__func<unsigned long (*)(const void *,unsigned long,unsigned long,_IO_FILE *),std::allocator<unsigned long (*)(const void *,unsigned long,unsigned long,_IO_FILE *)>,unsigned long (const void *,unsigned long,unsigned long,_IO_FILE *)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x110f690 | Name: _ZNSt3__110__function6__funcIPFNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEvENS5_IS9_EES8_E18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_364'
+// attributes: thunk
+void __fastcall std::__function::__func<std::string (*)(void),std::allocator<std::string (*)(void)>,std::string ()(void)>::destroy_deallocate(
+        std::__function::__func<std::string (*)(),std::allocator<std::string (*)()>,std::string ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x110f860 | Name: _ZNSt3__110__function6__funcIPFiP8_IO_FILEENS_9allocatorIS5_EES4_E18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_366'
+// attributes: thunk
+void __fastcall std::__function::__func<int (*)(_IO_FILE *),std::allocator<int (*)(_IO_FILE *)>,int ()(_IO_FILE *)>::destroy_deallocate(
+        std::__function::__func<int (*)(_IO_FILE *),std::allocator<int (*)(_IO_FILE *)>,int (_IO_FILE *)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1110cf0 | Name: _ZNSt3__110__function6__funcIPFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERS7_ENS5_ISC_EESB_E18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_368'
+// attributes: thunk
+void __fastcall std::__function::__func<void (*)(std::string const&,std::string&),std::allocator<void (*)(std::string const&,std::string&)>,void ()(std::string const&,std::string&)>::destroy_deallocate(
+        std::__function::__func<void (*)(const std::string &,std::string &),std::allocator<void (*)(const std::string &,std::string &)>,void (const std::string &,std::string &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1110ec0 | Name: _ZNSt3__110__function6__funcIPFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES9_S9_RKN5boost9unordered13unordered_mapIS7_S7_NSA_4hashIS7_EENS_8equal_toIS7_EENS5_INS_4pairIS8_S7_EEEEEEENS5_ISO_EESN_E18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_370'
+// attributes: thunk
+void __fastcall std::__function::__func<void (*)(std::string const&,std::string const&,std::string const&,boost::unordered::unordered_map<std::string,std::string,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,std::string>>> const&),std::allocator<void (*)(std::string const&,std::string const&,std::string const&,boost::unordered::unordered_map<std::string,std::string,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,std::string>>> const&)>,void ()(std::string const&,std::string const&,std::string const&,boost::unordered::unordered_map<std::string,std::string,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,std::string>>> const&)>::destroy_deallocate(
+        std::__function::__func<void (*)(const std::string &,const std::string &,const std::string &,const boost::unordered::unordered_map<std::string,std::string,boost::hash<std::string>,std::equal_to<std::string >,std::allocator<std::pair<const std::string,std::string > > > &),std::allocator<void (*)(const std::string &,const std::string &,const std::string &,const boost::unordered::unordered_map<std::string,std::string,boost::hash<std::string>,std::equal_to<std::string >,std::allocator<std::pair<const std::string,std::string > > > &)>,void (const std::string &,const std::string &,const std::string &,const boost::unordered::unordered_map<std::string,std::string,boost::hash<std::string>,std::equal_to<std::string >,std::allocator<std::pair<const std::string,std::string > > > &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1110fb0 | Name: _ZNSt3__110__function6__funcIPFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEibENS5_ISB_EESA_E18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_372'
+// attributes: thunk
+void __fastcall std::__function::__func<void (*)(std::string const&,int,bool),std::allocator<void (*)(std::string const&,int,bool)>,void ()(std::string const&,int,bool)>::destroy_deallocate(
+        std::__function::__func<void (*)(const std::string &,int,bool),std::allocator<void (*)(const std::string &,int,bool)>,void (const std::string &,int,bool)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x11ec950 | Name: _ZNSt3__110__function6__funcIN5boost3_bi6bind_tIvNS2_4_mfi3mf1IvN3RBX21CoreScriptSyncServiceEPNS7_8InstanceEEENS3_5list2INS3_5valueIPS8_EENS2_3argILi1EEEEEEENS_9allocatorISJ_EEFvSA_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_424'
+// attributes: thunk
+void __fastcall std::__function::__func<boost::_bi::bind_t<void,boost::_mfi::mf1<void,RBX::CoreScriptSyncService,RBX::Instance *>,boost::_bi::list2<boost::_bi::value<RBX::CoreScriptSyncService*>,boost::arg<1>>>,std::allocator<boost::_bi::bind_t<void,boost::_mfi::mf1<void,RBX::CoreScriptSyncService,RBX::Instance *>,boost::_bi::list2<boost::_bi::value<RBX::CoreScriptSyncService*>,boost::arg<1>>>>,void ()(RBX::Instance *)>::destroy_deallocate(
+        std::__function::__func<boost::_bi::bind_t<void,boost::_mfi::mf1<void,RBX::CoreScriptSyncService,RBX::Instance *>,boost::_bi::list2<boost::_bi::value<RBX::CoreScriptSyncService *>,boost::arg<1> > >,std::allocator<boost::_bi::bind_t<void,boost::_mfi::mf1<void,RBX::CoreScriptSyncService,RBX::Instance *>,boost::_bi::list2<boost::_bi::value<RBX::CoreScriptSyncService *>,boost::arg<1> > > >,void (RBX::Instance *)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x11f5370 | Name: _ZNSt3__110__function6__funcIZN3RBX17OutfitFetchParser15parseAnimationsERKN5boost10shared_ptrIKNS4_9unordered13unordered_mapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS2_10Reflection7VariantENS4_4hashISD_EENS_8equal_toISD_EENSB_INS_4pairIKSD_SF_EEEEEEEERlST_ST_ST_ST_ST_ST_E3$_0NSB_ISU_EEFvlNS2_12AssetService9AssetTypeEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_427'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::OutfitFetchParser::parseAnimations(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const> const&,long &,long &,long &,long &,long &,long &,long &)::$_0,std::allocator<RBX::OutfitFetchParser::parseAnimations(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const> const&,long &,long &,long &,long &,long &,long &,long &)::$_0>,void ()(long,RBX::AssetService::AssetType)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65)>,void (long,RBX::AssetService::AssetType)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x11ff270 | Name: _ZNSt3__110__function6__funcIZZN3RBX9Analytics3NS112_GLOBAL__N_110ProbeState15makeNextRequestERKN5boost10shared_ptrIS6_EEENKUlNS2_13HttpErrorCodeERNS2_12HttpResponseEE_clESC_SE_EUlSC_SE_E_NS_9allocatorISG_EEFvSC_SE_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_430'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::Analytics::NS1::`anonymous namespace'::ProbeState::makeNextRequest(boost::shared_ptr<RBX::Analytics::NS1::`anonymous namespace'::ProbeState> const&)::{lambda(RBX::HttpErrorCode,RBX::HttpResponse &)#1}::operator() const(RBX::HttpErrorCode,RBX::HttpResponse &)::{lambda(RBX::HttpErrorCode,RBX::HttpResponse &)#1},std::allocator<RBX::Analytics::NS1::`anonymous namespace'::ProbeState::makeNextRequest(boost::shared_ptr<RBX::Analytics::NS1::`anonymous namespace'::ProbeState> const&)::{lambda(RBX::HttpErrorCode,RBX::HttpResponse &)#1}::operator() const(RBX::HttpErrorCode,RBX::HttpResponse &)::{lambda(RBX::HttpErrorCode,RBX::HttpResponse &)#1}>,void ()(RBX::HttpErrorCode,RBX::HttpResponse &)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_Analytics_cpp:1721:30),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_Analytics_cpp:1721:30)>,void (RBX::HttpErrorCode,RBX::HttpResponse &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1208210 | Name: _ZNSt3__110__function6__funcIZN3RBX9Analytics24AnalyticsSingletonHolderC1EvEUlvE_NS_9allocatorIS5_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_432'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::Analytics::AnalyticsSingletonHolder::AnalyticsSingletonHolder(void)::{lambda(void)#1},std::allocator<RBX::Analytics::AnalyticsSingletonHolder::AnalyticsSingletonHolder(void)::{lambda(void)#1}>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_Analytics_cpp:1887:65),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_Analytics_cpp:1887:65)>,void ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x120b2e0 | Name: _ZNSt3__110__function6__funcIZN3RBX9AnalyticsL11httpHandlerERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEESB_SB_bbbE3$_0NS7_ISC_EEFvNS2_13HttpErrorCodeERNS2_12HttpResponseEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_436'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::Analytics::httpHandler(std::string const&,std::string const&,std::string const&,bool,bool,bool)::$_0,std::allocator<RBX::Analytics::httpHandler(std::string const&,std::string const&,std::string const&,bool,bool,bool)::$_0>,void ()(RBX::HttpErrorCode,RBX::HttpResponse &)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_AnalyticsHttpHandler_cpp:36:19),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_AnalyticsHttpHandler_cpp:36:19)>,void (RBX::HttpErrorCode,RBX::HttpResponse &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x128f540 | Name: _ZNSt3__110__function6__funcIZN3RBX10HttpClient12handleResultERN5boost11unique_lockINS4_5mutexEEERNS2_16HttpResponseImplEE3$_0NS_9allocatorISB_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_450'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HttpClient::handleResult(boost::unique_lock<boost::mutex> &,RBX::HttpResponseImpl &)::$_0,std::allocator<RBX::HttpClient::handleResult(boost::unique_lock<boost::mutex> &,RBX::HttpResponseImpl &)::$_0>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_HttpClient_cpp:1131:25),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_HttpClient_cpp:1131:25)>,void ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x128f5e0 | Name: _ZNSt3__110__function6__funcIZN3RBX10HttpClient22handleCompletedRequestEvE3$_1NS_9allocatorIS4_EEFvNS2_13HttpErrorCodeERNS2_12HttpResponseEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_452'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HttpClient::handleCompletedRequest(void)::$_1,std::allocator<RBX::HttpClient::handleCompletedRequest(void)::$_1>,void ()(RBX::HttpErrorCode,RBX::HttpResponse &)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_HttpClient_cpp:1290:32),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_HttpClient_cpp:1290:32)>,void (RBX::HttpErrorCode,RBX::HttpResponse &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x128f680 | Name: _ZNSt3__110__function6__funcIZN3RBX10HttpClient22handleCacheAsyncWriterEvE3$_2NS_9allocatorIS4_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_454'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HttpClient::handleCacheAsyncWriter(void)::$_2,std::allocator<RBX::HttpClient::handleCacheAsyncWriter(void)::$_2>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_HttpClient_cpp:1312:41),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_HttpClient_cpp:1312:41)>,void ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x128fac0 | Name: _ZNSt3__110__function6__funcIZN3RBX10HttpClient22updateCacheAsyncWriterERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN5boost10shared_ptrINS2_9HttpCache10CacheEntryEEEE3$_6NS7_ISH_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_456'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HttpClient::updateCacheAsyncWriter(std::string const&,boost::shared_ptr<RBX::HttpCache::CacheEntry>)::$_6,std::allocator<RBX::HttpClient::updateCacheAsyncWriter(std::string const&,boost::shared_ptr<RBX::HttpCache::CacheEntry>)::$_6>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_HttpClient_cpp:1665:36),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_HttpClient_cpp:1665:36)>,void ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x128fb60 | Name: _ZNSt3__110__function6__funcIZN3RBX10HttpClient20cacheCleanupScheduleERKN5boost11unique_lockINS4_5mutexEEEE3$_7NS_9allocatorISA_EEFvRS3_RNS2_11HttpRequestEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_458'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HttpClient::cacheCleanupSchedule(boost::unique_lock<boost::mutex> const&)::$_7,std::allocator<RBX::HttpClient::cacheCleanupSchedule(boost::unique_lock<boost::mutex> const&)::$_7>,void ()(RBX::HttpClient&,RBX::HttpRequest &)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_HttpClient_cpp:1677:67),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_HttpClient_cpp:1677:67)>,void (RBX::HttpClient &,RBX::HttpRequest &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x135f870 | Name: _ZNSt3__110__function6__funcIZN3RBX8WsClient21requestHandleWsResultERN5boost11unique_lockINS4_5mutexEEEE3$_0NS_9allocatorIS9_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_517'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::WsClient::requestHandleWsResult(boost::unique_lock<boost::mutex> &)::$_0,std::allocator<RBX::WsClient::requestHandleWsResult(boost::unique_lock<boost::mutex> &)::$_0>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_WsClient_cpp:104:57),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_WsClient_cpp:104:57)>,void ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x135f930 | Name: _ZNSt3__110__function6__funcIZN3RBX8WsClient7connectERNS2_11HttpRequestERNS2_9WebSocketEE3$_1NS_9allocatorIS8_EEFvNS2_13HttpErrorCodeERNS2_12HttpResponseEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_519'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::WsClient::connect(RBX::HttpRequest &,RBX::WebSocket &)::$_1,std::allocator<RBX::WsClient::connect(RBX::HttpRequest &,RBX::WebSocket &)::$_1>,void ()(RBX::HttpErrorCode,RBX::HttpResponse &)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_WsClient_cpp:146:23),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_WsClient_cpp:146:23)>,void (RBX::HttpErrorCode,RBX::HttpResponse &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1371b70 | Name: _ZNSt3__120__shared_ptr_emplaceINS_6vectorINS_14__map_iteratorINS_15__tree_iteratorINS_12__value_typeIN3RBX10HttpTargetENS5_18BatchAssetApiState3RecEEEPNS_11__tree_nodeIS9_PvEElEEEENS_9allocatorISF_EEEENSG_ISI_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_524'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<std::vector<std::__map_iterator<std::__tree_iterator<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,std::__tree_node<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,void *> *,long>>>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<std::vector<std::__map_iterator<std::__tree_iterator<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,std::__tree_node<std::__value_type<RBX::HttpTarget,RBX::BatchAssetApiState::Rec>,void *> *,long> >>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x161fda0 | Name: _ZNSt3__110__function6__funcIPFvN3RBX13HttpErrorCodeERNS2_12HttpResponseEENS_9allocatorIS7_EES6_E18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_694'
+// attributes: thunk
+void __fastcall std::__function::__func<void (*)(RBX::HttpErrorCode,RBX::HttpResponse &),std::allocator<void (*)(RBX::HttpErrorCode,RBX::HttpResponse &)>,void ()(RBX::HttpErrorCode,RBX::HttpResponse &)>::destroy_deallocate(
+        std::__function::__func<void (*)(RBX::HttpErrorCode,RBX::HttpResponse &),std::allocator<void (*)(RBX::HttpErrorCode,RBX::HttpResponse &)>,void (RBX::HttpErrorCode,RBX::HttpResponse &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1685eb0 | Name: _ZNSt3__120__shared_ptr_pointerIPN3RBX6Solver12LDLComponentENS_14default_deleteIS3_EENS_9allocatorIS3_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_727'
+// attributes: thunk
+void __fastcall std::__shared_ptr_pointer<RBX::Solver::LDLComponent  *>::__on_zero_shared_weak(
+        std::__shared_ptr_pointer<RBX::Solver::LDLComponent  *> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x16aa2e0 | Name: _ZNSt3__110__function6__funcIZN3RBX6Solver14LDLPGSSolverMT11reportStatsEvE3$_1NS_9allocatorIS5_EEFdvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_729'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::Solver::LDLPGSSolverMT::reportStats(void)::$_1,std::allocator<RBX::Solver::LDLPGSSolverMT::reportStats(void)::$_1>,double ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_solver_LDLPGSSolverMT_cpp:2960:55),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_solver_LDLPGSSolverMT_cpp:2960:55)>,double ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x16aa3d0 | Name: _ZNSt3__110__function6__funcIZN3RBX6Solver14LDLPGSSolverMT11reportStatsEvE3$_2NS_9allocatorIS5_EEFdvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_731'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::Solver::LDLPGSSolverMT::reportStats(void)::$_2,std::allocator<RBX::Solver::LDLPGSSolverMT::reportStats(void)::$_2>,double ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_solver_LDLPGSSolverMT_cpp:2989:45),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_solver_LDLPGSSolverMT_cpp:2989:45)>,double ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x16aa4c0 | Name: _ZNSt3__110__function6__funcIZN3RBX6Solver14LDLPGSSolverMT11reportStatsEvE3$_3NS_9allocatorIS5_EEFdvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_733'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::Solver::LDLPGSSolverMT::reportStats(void)::$_3,std::allocator<RBX::Solver::LDLPGSSolverMT::reportStats(void)::$_3>,double ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_solver_LDLPGSSolverMT_cpp:2992:49),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_solver_LDLPGSSolverMT_cpp:2992:49)>,double ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x19a1b30 | Name: _ZNSt3__110__function6__funcIZN3RBX21PlayerCharacterLoader31getCharacterAppearanceAssetListEN5boost10shared_ptrIKNS4_9unordered13unordered_mapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS2_10Reflection7VariantENS4_4hashISD_EENS_8equal_toISD_EENSB_INS_4pairIKSD_SF_EEEEEEEENS4_8weak_ptrINS2_9DataModelEEEbbbRNS3_28CharacterAppearanceAssetInfoERiE3$_0NSB_ISX_EEFvlNS2_12AssetService9AssetTypeEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1081'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::PlayerCharacterLoader::getCharacterAppearanceAssetList(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const>,boost::weak_ptr<RBX::DataModel>,bool,bool,bool,RBX::PlayerCharacterLoader::CharacterAppearanceAssetInfo &,int &)::$_0,std::allocator<RBX::PlayerCharacterLoader::getCharacterAppearanceAssetList(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const>,boost::weak_ptr<RBX::DataModel>,bool,bool,bool,RBX::PlayerCharacterLoader::CharacterAppearanceAssetInfo &,int &)::$_0>,void ()(long,RBX::AssetService::AssetType)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_PlayerCharacterLoader_cpp:690:73),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_PlayerCharacterLoader_cpp:690:73)>,void (long,RBX::AssetService::AssetType)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x19a1d60 | Name: _ZNSt3__110__function6__funcIZN3RBX21PlayerCharacterLoader31getCharacterAppearanceAssetListEN5boost10shared_ptrIKNS4_9unordered13unordered_mapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS2_10Reflection7VariantENS4_4hashISD_EENS_8equal_toISD_EENSB_INS_4pairIKSD_SF_EEEEEEEENS4_8weak_ptrINS2_9DataModelEEEbbbRNS3_28CharacterAppearanceAssetInfoERiE3$_1NSB_ISX_EEFvlEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1083'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::PlayerCharacterLoader::getCharacterAppearanceAssetList(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const>,boost::weak_ptr<RBX::DataModel>,bool,bool,bool,RBX::PlayerCharacterLoader::CharacterAppearanceAssetInfo &,int &)::$_1,std::allocator<RBX::PlayerCharacterLoader::getCharacterAppearanceAssetList(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const>,boost::weak_ptr<RBX::DataModel>,bool,bool,bool,RBX::PlayerCharacterLoader::CharacterAppearanceAssetInfo &,int &)::$_1>,void ()(long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_PlayerCharacterLoader_cpp:697:79),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_PlayerCharacterLoader_cpp:697:79)>,void (long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x19a1f90 | Name: _ZNSt3__110__function6__funcIZN3RBX21PlayerCharacterLoader31getCharacterAppearanceAssetListEN5boost10shared_ptrIKNS4_9unordered13unordered_mapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS2_10Reflection7VariantENS4_4hashISD_EENS_8equal_toISD_EENSB_INS_4pairIKSD_SF_EEEEEEEENS4_8weak_ptrINS2_9DataModelEEEbbbRNS3_28CharacterAppearanceAssetInfoERiE3$_2NSB_ISX_EEFvlEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1085'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::PlayerCharacterLoader::getCharacterAppearanceAssetList(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const>,boost::weak_ptr<RBX::DataModel>,bool,bool,bool,RBX::PlayerCharacterLoader::CharacterAppearanceAssetInfo &,int &)::$_2,std::allocator<RBX::PlayerCharacterLoader::getCharacterAppearanceAssetList(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const>,boost::weak_ptr<RBX::DataModel>,bool,bool,bool,RBX::PlayerCharacterLoader::CharacterAppearanceAssetInfo &,int &)::$_2>,void ()(long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_PlayerCharacterLoader_cpp:706:73),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_PlayerCharacterLoader_cpp:706:73)>,void (long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1a179b0 | Name: _ZNSt3__120__shared_ptr_emplaceIbNS_9allocatorIbEEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1112'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<bool>::__on_zero_shared_weak(std::__shared_ptr_emplace<bool> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1a17cb0 | Name: _ZNSt3__120__shared_ptr_emplaceIN3RBX16AppConfigurationENS_9allocatorIS2_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1113'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<RBX::AppConfiguration>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<RBX::AppConfiguration> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1a25f10 | Name: _ZNSt3__120__shared_ptr_emplaceIKN3RBX14PluginDragImplENS_9allocatorIS3_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1117'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<RBX::PluginDragImpl const>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<const RBX::PluginDragImpl> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1ae7c40 | Name: _ZNSt3__110__function6__funcIZN3RBX15MorpherTemplate22setUpFromGameStartInfoERKN5boost10shared_ptrIKNS4_9unordered13unordered_mapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS2_10Reflection7VariantENS4_4hashISD_EENS_8equal_toISD_EENSB_INS_4pairIKSD_SF_EEEEEEEEE3$_0NSB_IST_EEFvlNS2_12AssetService9AssetTypeEbEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1238'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::MorpherTemplate::setUpFromGameStartInfo(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const> const&)::$_0,std::allocator<RBX::MorpherTemplate::setUpFromGameStartInfo(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const> const&)::$_0>,void ()(long,RBX::AssetService::AssetType,bool)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_morpher_MorpherTemplate_cpp:19:64),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_morpher_MorpherTemplate_cpp:19:64)>,void (long,RBX::AssetService::AssetType,bool)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1ae7d20 | Name: _ZNSt3__110__function6__funcIZN3RBX15MorpherTemplate5applyERKN5boost10shared_ptrINS2_19HumanoidDescriptionEEEE3$_1NS_9allocatorISA_EEFvNS2_12AssetService9AssetTypeEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1240'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::MorpherTemplate::apply(boost::shared_ptr<RBX::HumanoidDescription> const&)::$_1,std::allocator<RBX::MorpherTemplate::apply(boost::shared_ptr<RBX::HumanoidDescription> const&)::$_1>,void ()(RBX::AssetService::AssetType)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_morpher_MorpherTemplate_cpp:34:62),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_morpher_MorpherTemplate_cpp:34:62)>,void (RBX::AssetService::AssetType)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1b146b0 | Name: _ZNSt3__110__function6__funcIZN3RBX21PackageLinkManagement28hasModifiedOrPendingPackagesEPKNS2_9DataModelEE3$_6NS_9allocatorIS7_EEFbN5boost10shared_ptrINS2_8InstanceEEEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1289'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::PackageLinkManagement::hasModifiedOrPendingPackages(RBX::DataModel const*)::$_6,std::allocator<RBX::PackageLinkManagement::hasModifiedOrPendingPackages(RBX::DataModel const*)::$_6>,bool ()(boost::shared_ptr<RBX::Instance>)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_Packages_PackageLinkManagement_cpp:626:68),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_Packages_PackageLinkManagement_cpp:626:68)>,bool (boost::shared_ptr<RBX::Instance>)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1b2ef30 | Name: _ZNSt3__110__function6__funcIZN3RBX14PackageService28retrievePackageAssetDataSyncElE4$_20NS_9allocatorIS4_EEFvNS2_13HttpErrorCodeERNS2_12HttpResponseEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1291'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::PackageService::retrievePackageAssetDataSync(long)::$_20,std::allocator<RBX::PackageService::retrievePackageAssetDataSync(long)::$_20>,void ()(RBX::HttpErrorCode,RBX::HttpResponse &)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_Packages_PackageService_cpp:1179:9),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_Packages_PackageService_cpp:1179:9)>,void (RBX::HttpErrorCode,RBX::HttpResponse &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1bbc1f0 | Name: _ZNSt3__110__function6__funcIZN3RBX11TextScraper16ServerScraperJob11sendContentEvE3$_0NS_9allocatorIS5_EEFvNS2_13HttpErrorCodeERNS2_12HttpResponseEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1369'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::TextScraper::ServerScraperJob::sendContent(void)::$_0,std::allocator<RBX::TextScraper::ServerScraperJob::sendContent(void)::$_0>,void ()(RBX::HttpErrorCode,RBX::HttpResponse &)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_TextScraper_cpp:822:12),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_TextScraper_cpp:822:12)>,void (RBX::HttpErrorCode,RBX::HttpResponse &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1c3f810 | Name: _ZNSt3__110__function6__funcIZZZN3RBX18HttpRequestWrapper5startENS2_3Lua15WeakFunctionRefEENK3$_0clENS2_13HttpErrorCodeERNS2_12HttpResponseEENKUlPNS2_9DataModelEE_clESB_EUlNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEE_NSG_ISJ_EEFvSI_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1438'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::HttpRequestWrapper::start(RBX::Lua::WeakFunctionRef)::$_0::operator() const(RBX::HttpErrorCode,RBX::HttpResponse &)::{lambda(RBX::DataModel *)#1}::operator() const(RBX::DataModel *)::{lambda(std::string)#1},std::allocator<RBX::HttpRequestWrapper::start(RBX::Lua::WeakFunctionRef)::$_0::operator() const(RBX::HttpErrorCode,RBX::HttpResponse &)::{lambda(RBX::DataModel *)#1}::operator() const(RBX::DataModel *)::{lambda(std::string)#1}>,void ()(std::string)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_HttpRequestWrapper_cpp:151:64),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_HttpRequestWrapper_cpp:151:64)>,void (std::string)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1dfd9c0 | Name: _ZNSt3__110__function6__funcIZN3RBX9Collision13GridHierarchyC1EmiE3$_0NS_9allocatorIS5_EEFdvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1656'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::Collision::GridHierarchy::GridHierarchy(unsigned long,int)::$_0,std::allocator<RBX::Collision::GridHierarchy::GridHierarchy(unsigned long,int)::$_0>,double ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_collision_SpatialHashHierarchical_cpp:1634:141),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_collision_SpatialHashHierarchical_cpp:1634:141)>,double ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1dfdaa0 | Name: _ZNSt3__110__function6__funcIZN3RBX9Collision13GridHierarchyC1EmiE3$_1NS_9allocatorIS5_EEFdvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1658'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::Collision::GridHierarchy::GridHierarchy(unsigned long,int)::$_1,std::allocator<RBX::Collision::GridHierarchy::GridHierarchy(unsigned long,int)::$_1>,double ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_collision_SpatialHashHierarchical_cpp:1635:142),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_collision_SpatialHashHierarchical_cpp:1635:142)>,double ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1dfdb80 | Name: _ZNSt3__110__function6__funcIZN3RBX9Collision13GridHierarchyC1EmiE3$_2NS_9allocatorIS5_EEFdvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1660'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::Collision::GridHierarchy::GridHierarchy(unsigned long,int)::$_2,std::allocator<RBX::Collision::GridHierarchy::GridHierarchy(unsigned long,int)::$_2>,double ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_collision_SpatialHashHierarchical_cpp:1636:147),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_collision_SpatialHashHierarchical_cpp:1636:147)>,double ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1dfdc60 | Name: _ZNSt3__110__function6__funcIZN3RBX9Collision13GridHierarchyC1EmiE3$_3NS_9allocatorIS5_EEFdvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1662'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::Collision::GridHierarchy::GridHierarchy(unsigned long,int)::$_3,std::allocator<RBX::Collision::GridHierarchy::GridHierarchy(unsigned long,int)::$_3>,double ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_collision_SpatialHashHierarchical_cpp:1637:142),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_collision_SpatialHashHierarchical_cpp:1637:142)>,double ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1dfdd40 | Name: _ZNSt3__110__function6__funcIZN3RBX9Collision13GridHierarchyC1EmiE3$_4NS_9allocatorIS5_EEFdvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1664'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::Collision::GridHierarchy::GridHierarchy(unsigned long,int)::$_4,std::allocator<RBX::Collision::GridHierarchy::GridHierarchy(unsigned long,int)::$_4>,double ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_collision_SpatialHashHierarchical_cpp:1639:141),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_collision_SpatialHashHierarchical_cpp:1639:141)>,double ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x1dfde50 | Name: _ZNSt3__110__function6__funcIZN3RBX9Collision13GridHierarchyC1EmiE3$_5NS_9allocatorIS5_EEFdvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1666'
+// attributes: thunk
+void __fastcall std::__function::__func<RBX::Collision::GridHierarchy::GridHierarchy(unsigned long,int)::$_5,std::allocator<RBX::Collision::GridHierarchy::GridHierarchy(unsigned long,int)::$_5>,double ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_collision_SpatialHashHierarchical_cpp:1645:112),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_collision_SpatialHashHierarchical_cpp:1645:112)>,double ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2547200 | Name: _ZNSt3__110__function6__funcIZN3web4http6client18http_client_configC1EvEUlPvE_NS_9allocatorIS7_EEFvS6_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1795'
+// attributes: thunk
+void __fastcall std::__function::__func<web::http::client::http_client_config::http_client_config(void)::{lambda(void *)#1},std::allocator<web::http::client::http_client_config::http_client_config(void)::{lambda(void *)#1}>,void ()(void *)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_SignalR-Common____ThirdParty_cpprestsdk_Release_include_cpprest_http_client_h:101:43),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_SignalR-Common____ThirdParty_cpprestsdk_Release_include_cpprest_http_client_h:101:43)>,void (void *)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25472c0 | Name: _ZNSt3__110__function6__funcIZN3web4http6client18http_client_configC1EvEUlRN5boost4asio3ssl7contextEE_NS_9allocatorISB_EEFvSA_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1797'
+// attributes: thunk
+void __fastcall std::__function::__func<web::http::client::http_client_config::http_client_config(void)::{lambda(boost::asio::ssl::context &)#1},std::allocator<web::http::client::http_client_config::http_client_config(void)::{lambda(boost::asio::ssl::context &)#1}>,void ()(boost::asio::ssl::context &)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_SignalR-Common____ThirdParty_cpprestsdk_Release_include_cpprest_http_client_h:103:34),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_SignalR-Common____ThirdParty_cpprestsdk_Release_include_cpprest_http_client_h:103:34)>,void (boost::asio::ssl::context &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2547b90 | Name: _ZNSt3__120__shared_ptr_pointerIPN5boost4asio3ssl6detail17openssl_init_base7do_initENS_14default_deleteIS6_EENS_9allocatorIS6_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1798'
+// attributes: thunk
+void __fastcall std::__shared_ptr_pointer<boost::asio::ssl::detail::openssl_init_base::do_init  *>::__on_zero_shared_weak(
+        std::__shared_ptr_pointer<boost::asio::ssl::detail::openssl_init_base::do_init  *> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2547d50 | Name: _ZNSt3__120__shared_ptr_emplaceIN3RBX15RobloxLogWriterENS_9allocatorIS2_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1799'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<RBX::RobloxLogWriter>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<RBX::RobloxLogWriter> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25485f0 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details10_Task_implIhEENS_9allocatorIS4_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1801'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_impl<unsigned char>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_impl<unsigned char>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2548ed0 | Name: _ZNSt3__110__function6__funcIZN4pplx7details10_Task_implIhE26_CancelAndRunContinuationsEbbbRKNS_10shared_ptrINS3_16_ExceptionHolderEEEEUlvE_NS_9allocatorISB_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1803'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::details::_Task_impl<unsigned char>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1},std::allocator<pplx::details::_Task_impl<unsigned char>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1}>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_SignalR-Common____ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_SignalR-Common____ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49)>,void ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2549430 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details16_ExceptionHolderENS_9allocatorIS3_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1804'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_ExceptionHolder>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_ExceptionHolder> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x254b8c0 | Name: _ZNSt3__110__function6__funcIZN7signalr9hub_proxy6invokeIvEEN4pplx4taskIT_EERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERKN3web4json5valueERKNS_8functionIFvSL_EEEEUlSL_E_NSC_ISR_EESN_E18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1807'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::task<void> signalr::hub_proxy::invoke<void>(std::string const&,web::json::value const&,std::function<void ()(web::json::value const&)> const&)::{lambda(web::json::value const&)#1},std::allocator<pplx::task<void> signalr::hub_proxy::invoke<void>(std::string const&,web::json::value const&,std::function<void ()(web::json::value const&)> const&)::{lambda(web::json::value const&)#1}>,void ()(web::json::value const&)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_SignalR-Common____ThirdParty_SignalR-Client-Cpp_include_signalrclient_hub_proxy_h:50:54),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_SignalR-Common____ThirdParty_SignalR-Client-Cpp_include_signalrclient_hub_proxy_h:50:54)>,void (const web::json::value &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2550f60 | Name: _ZNSt3__110__function6__funcIZN7signalr19hub_connection_impl10initializeEvE3$_1NS_9allocatorIS4_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1812'
+// attributes: thunk
+void __fastcall std::__function::__func<signalr::hub_connection_impl::initialize(void)::$_1,std::allocator<signalr::hub_connection_impl::initialize(void)::$_1>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_hub_connection_impl_cpp:68:26),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_hub_connection_impl_cpp:68:26)>,void ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2552fe0 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details27_Task_completion_event_implIhEENS_9allocatorIS4_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1808'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<unsigned char>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<unsigned char>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2553a40 | Name: _ZNSt3__120__shared_ptr_emplaceIN7signalr16trace_log_writerENS_9allocatorIS2_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1809'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<signalr::trace_log_writer>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<signalr::trace_log_writer> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2553ab0 | Name: _ZNSt3__120__shared_ptr_pointerIPN7signalr19hub_connection_implENS_14default_deleteIS2_EENS_9allocatorIS2_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1810'
+// attributes: thunk
+void __fastcall std::__shared_ptr_pointer<signalr::hub_connection_impl  *>::__on_zero_shared_weak(
+        std::__shared_ptr_pointer<signalr::hub_connection_impl  *> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2553e50 | Name: _ZNSt3__120__shared_ptr_emplaceIN7signalr18internal_hub_proxyENS_9allocatorIS2_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1813'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<signalr::internal_hub_proxy>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<signalr::internal_hub_proxy> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2554430 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details27_Task_completion_event_implIN3web4json5valueEEENS_9allocatorIS7_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1814'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<web::json::value>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<web::json::value>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2555530 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details10_Task_implIN3web4json5valueEEENS_9allocatorIS7_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1815'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_impl<web::json::value>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_impl<web::json::value>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2555a10 | Name: _ZNSt3__110__function6__funcIZN4pplx7details10_Task_implIN3web4json5valueEE26_CancelAndRunContinuationsEbbbRKNS_10shared_ptrINS3_16_ExceptionHolderEEEEUlvE_NS_9allocatorISE_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1817'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::details::_Task_impl<web::json::value>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1},std::allocator<pplx::details::_Task_impl<web::json::value>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1}>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49)>,void ()>_9 *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2563440 | Name: _ZNSt3__110__function6__funcIZN7signalr15connection_implC1ERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEESB_NS2_11trace_levelERKNS_10shared_ptrINS2_10log_writerEEENS_10unique_ptrINS2_19web_request_factoryENS_14default_deleteISJ_EEEENSI_INS2_17transport_factoryENSK_ISN_EEEEE3$_0NS7_ISQ_EEFvRKN3web4json5valueEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1820'
+// attributes: thunk
+void __fastcall std::__function::__func<signalr::connection_impl::connection_impl(std::string const&,std::string const&,signalr::trace_level,std::shared_ptr<signalr::log_writer> const&,std::unique_ptr<signalr::web_request_factory>,std::unique_ptr<signalr::transport_factory>)::$_0,std::allocator<signalr::connection_impl::connection_impl(std::string const&,std::string const&,signalr::trace_level,std::shared_ptr<signalr::log_writer> const&,std::unique_ptr<signalr::web_request_factory>,std::unique_ptr<signalr::transport_factory>)::$_0>,void ()(web::json::value const&)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_connection_impl_cpp:42:79),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_connection_impl_cpp:42:79)>,void (const web::json::value &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25634e0 | Name: _ZNSt3__110__function6__funcIZN7signalr15connection_implC1ERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEESB_NS2_11trace_levelERKNS_10shared_ptrINS2_10log_writerEEENS_10unique_ptrINS2_19web_request_factoryENS_14default_deleteISJ_EEEENSI_INS2_17transport_factoryENSK_ISN_EEEEE3$_1NS7_ISQ_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1822'
+// attributes: thunk
+void __fastcall std::__function::__func<signalr::connection_impl::connection_impl(std::string const&,std::string const&,signalr::trace_level,std::shared_ptr<signalr::log_writer> const&,std::unique_ptr<signalr::web_request_factory>,std::unique_ptr<signalr::transport_factory>)::$_1,std::allocator<signalr::connection_impl::connection_impl(std::string const&,std::string const&,signalr::trace_level,std::shared_ptr<signalr::log_writer> const&,std::unique_ptr<signalr::web_request_factory>,std::unique_ptr<signalr::transport_factory>)::$_1>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_connection_impl_cpp:43:24),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_connection_impl_cpp:43:24)>,void ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2563580 | Name: _ZNSt3__110__function6__funcIZN7signalr15connection_implC1ERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEESB_NS2_11trace_levelERKNS_10shared_ptrINS2_10log_writerEEENS_10unique_ptrINS2_19web_request_factoryENS_14default_deleteISJ_EEEENSI_INS2_17transport_factoryENSK_ISN_EEEEE3$_2NS7_ISQ_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1824'
+// attributes: thunk
+void __fastcall std::__function::__func<signalr::connection_impl::connection_impl(std::string const&,std::string const&,signalr::trace_level,std::shared_ptr<signalr::log_writer> const&,std::unique_ptr<signalr::web_request_factory>,std::unique_ptr<signalr::transport_factory>)::$_2,std::allocator<signalr::connection_impl::connection_impl(std::string const&,std::string const&,signalr::trace_level,std::shared_ptr<signalr::log_writer> const&,std::unique_ptr<signalr::web_request_factory>,std::unique_ptr<signalr::transport_factory>)::$_2>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_connection_impl_cpp:43:47),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_connection_impl_cpp:43:47)>,void ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2563620 | Name: _ZNSt3__110__function6__funcIZN7signalr15connection_implC1ERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEESB_NS2_11trace_levelERKNS_10shared_ptrINS2_10log_writerEEENS_10unique_ptrINS2_19web_request_factoryENS_14default_deleteISJ_EEEENSI_INS2_17transport_factoryENSK_ISN_EEEEE3$_3NS7_ISQ_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1826'
+// attributes: thunk
+void __fastcall std::__function::__func<signalr::connection_impl::connection_impl(std::string const&,std::string const&,signalr::trace_level,std::shared_ptr<signalr::log_writer> const&,std::unique_ptr<signalr::web_request_factory>,std::unique_ptr<signalr::transport_factory>)::$_3,std::allocator<signalr::connection_impl::connection_impl(std::string const&,std::string const&,signalr::trace_level,std::shared_ptr<signalr::log_writer> const&,std::unique_ptr<signalr::web_request_factory>,std::unique_ptr<signalr::transport_factory>)::$_3>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_connection_impl_cpp:43:71),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_connection_impl_cpp:43:71)>,void ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x256c4c0 | Name: _ZNSt3__110__function6__funcIZN7signalr15connection_impl8shutdownEvE4$_15NS_9allocatorIS4_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1835'
+// attributes: thunk
+void __fastcall std::__function::__func<signalr::connection_impl::shutdown(void)::$_15,std::allocator<signalr::connection_impl::shutdown(void)::$_15>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_connection_impl_cpp:469:42),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_connection_impl_cpp:469:42)>,void ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x256ca60 | Name: _ZNSt3__110__function6__funcIZN7signalr15connection_impl8shutdownEvE4$_16NS_9allocatorIS4_EEFvN4pplx4taskINS_12basic_stringIcNS_11char_traitsIcEENS5_IcEEEEEEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1837'
+// attributes: thunk
+void __fastcall std::__function::__func<signalr::connection_impl::shutdown(void)::$_16,std::allocator<signalr::connection_impl::shutdown(void)::$_16>,void ()(pplx::task<std::string>)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_connection_impl_cpp:496:19),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_connection_impl_cpp:496:19)>,void (pplx::task<std::string >)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2570f80 | Name: _ZNSt3__120__shared_ptr_pointerIPN7signalr15connection_implENS_14default_deleteIS2_EENS_9allocatorIS2_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1818'
+// attributes: thunk
+void __fastcall std::__shared_ptr_pointer<signalr::connection_impl  *>::__on_zero_shared_weak(
+        std::__shared_ptr_pointer<signalr::connection_impl  *> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25713d0 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details10_Task_implIN7signalr20negotiation_responseEEENS_9allocatorIS6_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1827'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_impl<signalr::negotiation_response>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_impl<signalr::negotiation_response>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2571940 | Name: _ZNSt3__110__function6__funcIZN4pplx7details10_Task_implIN7signalr20negotiation_responseEE26_CancelAndRunContinuationsEbbbRKNS_10shared_ptrINS3_16_ExceptionHolderEEEEUlvE_NS_9allocatorISD_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1829'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::details::_Task_impl<signalr::negotiation_response>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1},std::allocator<pplx::details::_Task_impl<signalr::negotiation_response>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1}>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49)>,void ()>_8 *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2574850 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details27_Task_completion_event_implINS_10shared_ptrIN7signalr9transportEEEEENS_9allocatorIS8_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1830'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<std::shared_ptr<signalr::transport>>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<std::shared_ptr<signalr::transport> >> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25753c0 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details10_Task_implINS_10shared_ptrIN7signalr9transportEEEEENS_9allocatorIS8_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1831'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_impl<std::shared_ptr<signalr::transport>>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_impl<std::shared_ptr<signalr::transport> >> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25758a0 | Name: _ZNSt3__110__function6__funcIZN4pplx7details10_Task_implINS_10shared_ptrIN7signalr9transportEEEE26_CancelAndRunContinuationsEbbbRKNS5_INS3_16_ExceptionHolderEEEEUlvE_NS_9allocatorISE_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1833'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::details::_Task_impl<std::shared_ptr<signalr::transport>>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1},std::allocator<pplx::details::_Task_impl<std::shared_ptr<signalr::transport>>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1}>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49)>,void ()>_10 *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2578a00 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details27_Task_completion_event_implIbEENS_9allocatorIS4_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1838'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<bool>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<bool>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25793a0 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details10_Task_implIbEENS_9allocatorIS4_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1839'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_impl<bool>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_impl<bool>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2579890 | Name: _ZNSt3__110__function6__funcIZN4pplx7details10_Task_implIbE26_CancelAndRunContinuationsEbbbRKNS_10shared_ptrINS3_16_ExceptionHolderEEEEUlvE_NS_9allocatorISB_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1841'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::details::_Task_impl<bool>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1},std::allocator<pplx::details::_Task_impl<bool>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1}>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49)>,void ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2580d90 | Name: _ZNSt3__110__function6__funcIZN7signalr14request_sender9negotiateERNS2_19web_request_factoryERKN3web3uriERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEESH_RKNS2_21signalr_client_configEE3$_0NSD_ISL_EEFNS2_20negotiation_responseESF_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1843'
+// attributes: thunk
+void __fastcall std::__function::__func<signalr::request_sender::negotiate(signalr::web_request_factory &,web::uri const&,std::string const&,std::string const&,signalr::signalr_client_config const&)::$_0,std::allocator<signalr::request_sender::negotiate(signalr::web_request_factory &,web::uri const&,std::string const&,std::string const&,signalr::signalr_client_config const&)::$_0>,signalr::negotiation_response ()(std::string)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_request_sender_cpp:21:23),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_request_sender_cpp:21:23)>,signalr::negotiation_response (std::string)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25819f0 | Name: _ZNSt3__110__function6__funcIZN7signalr14request_sender5startERNS2_19web_request_factoryERKN3web3uriENS2_14transport_typeERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEESI_SI_RKNS2_21signalr_client_configEE3$_1NSE_ISM_EEFvSG_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1845'
+// attributes: thunk
+void __fastcall std::__function::__func<signalr::request_sender::start(signalr::web_request_factory &,web::uri const&,signalr::transport_type,std::string const&,std::string const&,std::string const&,signalr::signalr_client_config const&)::$_1,std::allocator<signalr::request_sender::start(signalr::web_request_factory &,web::uri const&,signalr::transport_type,std::string const&,std::string const&,std::string const&,signalr::signalr_client_config const&)::$_1>,void ()(std::string)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_request_sender_cpp:47:23),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_request_sender_cpp:47:23)>,void (std::string)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2583120 | Name: _ZNSt3__110__function6__funcIZN7signalr11http_sender3getERNS2_19web_request_factoryERKN3web3uriERKNS2_21signalr_client_configEE3$_0NS_9allocatorISD_EEFN4pplx4taskINS_12basic_stringIcNS_11char_traitsIcEENSE_IcEEEEEENS2_12web_responseEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1850'
+// attributes: thunk
+void __fastcall std::__function::__func<signalr::http_sender::get(signalr::web_request_factory &,web::uri const&,signalr::signalr_client_config const&)::$_0,std::allocator<signalr::http_sender::get(signalr::web_request_factory &,web::uri const&,signalr::signalr_client_config const&)::$_0>,pplx::task<std::string> ()(signalr::web_response)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_http_sender_cpp:22:49),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_http_sender_cpp:22:49)>,pplx::task<std::string > (signalr::web_response)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2583780 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details10_Task_implINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS7_ISA_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1846'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_impl<std::string>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_impl<std::string >> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2583c70 | Name: _ZNSt3__110__function6__funcIZN4pplx7details10_Task_implINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEE26_CancelAndRunContinuationsEbbbRKNS_10shared_ptrINS3_16_ExceptionHolderEEEEUlvE_NS8_ISH_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1848'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::details::_Task_impl<std::string>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1},std::allocator<pplx::details::_Task_impl<std::string>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1}>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49)>,void ()>_2 *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2586610 | Name: _ZNSt3__120__shared_ptr_emplaceIN7signalr24default_websocket_clientENS_9allocatorIS2_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1853'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<signalr::default_websocket_client>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<signalr::default_websocket_client> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2587960 | Name: _ZNSt3__110__function6__funcIZN7signalr24default_websocket_client7receiveEvE3$_0NS_9allocatorIS4_EEFN4pplx4taskINS_12basic_stringIcNS_11char_traitsIcEENS5_IcEEEEEEN3web10websockets6client26websocket_incoming_messageEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1889'
+// attributes: thunk
+void __fastcall std::__function::__func<signalr::default_websocket_client::receive(void)::$_0,std::allocator<signalr::default_websocket_client::receive(void)::$_0>,pplx::task<std::string> ()(web::websockets::client::websocket_incoming_message)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_default_websocket_client_cpp:40:19),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_default_websocket_client_cpp:40:19)>,pplx::task<std::string > (web::websockets::client::websocket_incoming_message)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25882b0 | Name: _ZNSt3__120__shared_ptr_emplaceIN3web10websockets6client7details26websocket_client_task_implENS_9allocatorIS5_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1854'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<web::websockets::client::details::websocket_client_task_impl>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<web::websockets::client::details::websocket_client_task_impl> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25909e0 | Name: _ZNSt3__110__function6__funcIZN4pplx7details12_WhenAllImplIvPNS2_4taskIvEEE8_PerformERKNS2_12task_optionsES7_S7_EUlhE_NS_9allocatorISC_EEFvhEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1856'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::details::_WhenAllImpl<void,pplx::task<void> *>::_Perform(pplx::task_options const&,pplx::task<void> *,pplx::task<void> *)::{lambda(unsigned char)#1},std::allocator<pplx::details::_WhenAllImpl<void,pplx::task<void> *>::_Perform(pplx::task_options const&,pplx::task<void> *,pplx::task<void> *)::{lambda(unsigned char)#1}>,void ()(unsigned char)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:6509:59),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:6509:59)>,void (unsigned char)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2591380 | Name: _ZNSt3__110__function6__funcIZN4pplx7details12_WhenAllImplIvPNS2_4taskIvEEE8_PerformERKNS2_12task_optionsES7_S7_EUlS6_E_NS_9allocatorISC_EEFvS6_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1858'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::details::_WhenAllImpl<void,pplx::task<void> *>::_Perform(pplx::task_options const&,pplx::task<void> *,pplx::task<void> *)::{lambda(pplx::task<void>)#1},std::allocator<pplx::details::_WhenAllImpl<void,pplx::task<void> *>::_Perform(pplx::task_options const&,pplx::task<void> *,pplx::task<void> *)::{lambda(pplx::task<void>)#1}>,void ()(pplx::task<void>)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:6544:35),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:6544:35)>,void (pplx::task<void>)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2594e80 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details27_Task_completion_event_implIiEENS_9allocatorIS4_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1859'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<int>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<int>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2595820 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details10_Task_implIiEENS_9allocatorIS4_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1860'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_impl<int>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_impl<int>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2595d10 | Name: _ZNSt3__110__function6__funcIZN4pplx7details10_Task_implIiE26_CancelAndRunContinuationsEbbbRKNS_10shared_ptrINS3_16_ExceptionHolderEEEEUlvE_NS_9allocatorISB_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1862'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::details::_Task_impl<int>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1},std::allocator<pplx::details::_Task_impl<int>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1}>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49)>,void ()>_0 *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2598880 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIcE4putcEcEUliE_NS_9allocatorIS7_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1864'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<char>::putc(char)::{lambda(int)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<char>::putc(char)::{lambda(int)#1}>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:451:71),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:451:71)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2599650 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details27_Task_completion_event_implImEENS_9allocatorIS4_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1865'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<unsigned long>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<unsigned long>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x259a220 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details10_Task_implImEENS_9allocatorIS4_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1866'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_impl<unsigned long>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_impl<unsigned long>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x259a710 | Name: _ZNSt3__110__function6__funcIZN4pplx7details10_Task_implImE26_CancelAndRunContinuationsEbbbRKNS_10shared_ptrINS3_16_ExceptionHolderEEEEUlvE_NS_9allocatorISB_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1868'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::details::_Task_impl<unsigned long>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1},std::allocator<pplx::details::_Task_impl<unsigned long>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1}>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49)>,void ()>_3 *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x259d140 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIcE4putnEPKcmEUlmE_NS_9allocatorIS9_EEFbmEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1870'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<char>::putn(char const*,unsigned long)::{lambda(unsigned long)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<char>::putn(char const*,unsigned long)::{lambda(unsigned long)#1}>,bool ()(unsigned long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:470:83),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:470:83)>,bool (unsigned long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x259d1f0 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIcE11putn_nocopyEPKcmEUlmE_NS_9allocatorIS9_EEFbmEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1872'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<char>::putn_nocopy(char const*,unsigned long)::{lambda(unsigned long)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<char>::putn_nocopy(char const*,unsigned long)::{lambda(unsigned long)#1}>,bool ()(unsigned long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:489:77),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:489:77)>,bool (unsigned long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x259d290 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIcE5bumpcEvEUliE_NS_9allocatorIS7_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1874'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<char>::bumpc(void)::{lambda(int)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<char>::bumpc(void)::{lambda(int)#1}>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:503:70),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:503:70)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x259d340 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIcE4getcEvEUliE_NS_9allocatorIS7_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1876'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<char>::getc(void)::{lambda(int)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<char>::getc(void)::{lambda(int)#1}>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:531:69),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:531:69)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x259d3e0 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIcE5nextcEvEUliE_NS_9allocatorIS7_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1878'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<char>::nextc(void)::{lambda(int)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<char>::nextc(void)::{lambda(int)#1}>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:559:70),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:559:70)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x259d480 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIcE6ungetcEvEUliE_NS_9allocatorIS7_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1880'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<char>::ungetc(void)::{lambda(int)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<char>::ungetc(void)::{lambda(int)#1}>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:573:71),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:573:71)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x259d520 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIcE4getnEPcmEUlmE_NS_9allocatorIS8_EEFbmEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1882'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<char>::getn(char *,unsigned long)::{lambda(unsigned long)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<char>::getn(char *,unsigned long)::{lambda(unsigned long)#1}>,bool ()(unsigned long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:591:77),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:591:77)>,bool (unsigned long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x259f480 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIcE4syncEvEUlbE_NS_9allocatorIS7_EEFbbEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1884'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<char>::sync(void)::{lambda(bool)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<char>::sync(void)::{lambda(bool)#1}>,bool ()(bool)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:626:65),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:626:65)>,bool (bool)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25a0360 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIcE4syncEvEUlbE0_NS_9allocatorIS7_EEFvbEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1886'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<char>::sync(void)::{lambda(bool)#2},std::allocator<Concurrency::streams::details::streambuf_state_manager<char>::sync(void)::{lambda(bool)#2}>,void ()(bool)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:628:21),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:628:21)>,void (bool)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25a0410 | Name: _ZNSt3__120__shared_ptr_pointerIPN11Concurrency7streams7details22basic_container_bufferINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS_14default_deleteISB_EENS8_ISB_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1887'
+// attributes: thunk
+void __fastcall std::__shared_ptr_pointer<Concurrency::streams::details::basic_container_buffer<std::string> *>::__on_zero_shared_weak(
+        std::__shared_ptr_pointer<Concurrency::streams::details::basic_container_buffer<std::string > *> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25a2360 | Name: _ZNSt3__110__function6__funcIZN3web11uri_builder12append_queryINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEERS3_RKSA_RKT_bEUliE_NS8_ISH_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1891'
+// attributes: thunk
+void __fastcall std::__function::__func<web::uri_builder& web::uri_builder::append_query<std::string>(std::string const&,std::string const&,bool)::{lambda(int)#1},std::allocator<web::uri_builder& web::uri_builder::append_query<std::string>(std::string const&,std::string const&,bool)::{lambda(int)#1}>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_uri_builder_h:245:38),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_uri_builder_h:245:38)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25a26e0 | Name: _ZNSt3__110__function6__funcIZN3web11uri_builder12append_queryIA4_cEERS3_RKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERKT_bEUliE_NSA_ISI_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1893'
+// attributes: thunk
+void __fastcall std::__function::__func<web::uri_builder& web::uri_builder::append_query<char [4]>(std::string const&,char [4] const&,bool)::{lambda(int)#1},std::allocator<web::uri_builder& web::uri_builder::append_query<char [4]>(std::string const&,char [4] const&,bool)::{lambda(int)#1}>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_uri_builder_h:245:38),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_uri_builder_h:245:38)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25a3d20 | Name: _ZNSt3__110__function6__funcIZN7signalr11web_request12get_responseEvE3$_0NS_9allocatorIS4_EEFNS2_12web_responseEN3web4http13http_responseEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1900'
+// attributes: thunk
+void __fastcall std::__function::__func<signalr::web_request::get_response(void)::$_0,std::allocator<signalr::web_request::get_response(void)::$_0>,signalr::web_response ()(web::http::http_response)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_web_request_cpp:40:19),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_web_request_cpp:40:19)>,signalr::web_response (web::http::http_response)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25a3fa0 | Name: _ZNSt3__120__shared_ptr_emplaceIN3web4http7details13_http_requestENS_9allocatorIS4_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1895'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<web::http::details::_http_request>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<web::http::details::_http_request> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25a4540 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details10_Task_implIN7signalr12web_responseEEENS_9allocatorIS6_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1896'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_impl<signalr::web_response>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_impl<signalr::web_response>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25a4ab0 | Name: _ZNSt3__110__function6__funcIZN4pplx7details10_Task_implIN7signalr12web_responseEE26_CancelAndRunContinuationsEbbbRKNS_10shared_ptrINS3_16_ExceptionHolderEEEEUlvE_NS_9allocatorISD_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1898'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::details::_Task_impl<signalr::web_response>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1},std::allocator<pplx::details::_Task_impl<signalr::web_response>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1}>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49)>,void ()>_7 *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25ae160 | Name: _ZNSt3__110__function6__funcIZZN7signalr19websocket_transport12receive_loopEN4pplx25cancellation_token_sourceEEN3$_3clENS4_4taskIvEEEUlS8_E0_NS_9allocatorIS9_EEFvS8_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1903'
+// attributes: thunk
+void __fastcall std::__function::__func<signalr::websocket_transport::receive_loop(pplx::cancellation_token_source)::$_3::operator()(pplx::task<void>)::{lambda(pplx::task<void>)#2},std::allocator<signalr::websocket_transport::receive_loop(pplx::cancellation_token_source)::$_3::operator()(pplx::task<void>)::{lambda(pplx::task<void>)#2}>,void ()(pplx::task<void>)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_websocket_transport_cpp:221:31),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_websocket_transport_cpp:221:31)>,void (pplx::task<void>)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25ae790 | Name: _ZNSt3__110__function6__funcIZZN7signalr19websocket_transport12receive_loopEN4pplx25cancellation_token_sourceEEN3$_3clENS4_4taskIvEEEUlS8_E_NS_9allocatorIS9_EEFvS8_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1905'
+// attributes: thunk
+void __fastcall std::__function::__func<signalr::websocket_transport::receive_loop(pplx::cancellation_token_source)::$_3::operator()(pplx::task<void>)::{lambda(pplx::task<void>)#1},std::allocator<signalr::websocket_transport::receive_loop(pplx::cancellation_token_source)::$_3::operator()(pplx::task<void>)::{lambda(pplx::task<void>)#1}>,void ()(pplx::task<void>)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_websocket_transport_cpp:200:31),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_SignalR-Client-Cpp_src_signalrclient_websocket_transport_cpp:200:31)>,void (pplx::task<void>)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25ae990 | Name: _ZNSt3__120__shared_ptr_pointerIPN7signalr19websocket_transportENS_14default_deleteIS2_EENS_9allocatorIS2_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1901'
+// attributes: thunk
+void __fastcall std::__shared_ptr_pointer<signalr::websocket_transport  *>::__on_zero_shared_weak(
+        std::__shared_ptr_pointer<signalr::websocket_transport  *> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25bb9a0 | Name: _ZNSt3__110__function6__funcIZZN3web4http7details13http_msg_base9_completeEmRKSt13exception_ptrENK3$_0clEN4pplx4taskIvEEEUlNSB_ImEEE_NS_9allocatorISE_EEFvSD_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1931'
+// attributes: thunk
+void __fastcall std::__function::__func<web::http::details::http_msg_base::_complete(unsigned long,std::exception_ptr const&)::$_0::operator() const(pplx::task<void>)::{lambda(pplx::task<unsigned long>)#1},std::allocator<web::http::details::http_msg_base::_complete(unsigned long,std::exception_ptr const&)::$_0::operator() const(pplx::task<void>)::{lambda(pplx::task<unsigned long>)#1}>,void ()(pplx::task<unsigned long>)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_http_common_http_msg_cpp:191:57),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_http_common_http_msg_cpp:191:57)>,void (pplx::task<unsigned long>)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25bccb0 | Name: _ZNSt3__110__function6__funcIZZN3web4http7details13http_msg_base9_completeEmRKSt13exception_ptrENK3$_1clEN4pplx4taskIvEEEUlNSB_ImEEE_NS_9allocatorISE_EEFvSD_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1933'
+// attributes: thunk
+void __fastcall std::__function::__func<web::http::details::http_msg_base::_complete(unsigned long,std::exception_ptr const&)::$_1::operator() const(pplx::task<void>)::{lambda(pplx::task<unsigned long>)#1},std::allocator<web::http::details::http_msg_base::_complete(unsigned long,std::exception_ptr const&)::$_1::operator() const(pplx::task<void>)::{lambda(pplx::task<unsigned long>)#1}>,void ()(pplx::task<unsigned long>)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_http_common_http_msg_cpp:212:53),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_http_common_http_msg_cpp:212:53)>,void (pplx::task<unsigned long>)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25bed90 | Name: _ZNSt3__120__shared_ptr_emplaceIN11Concurrency7streams7details20basic_istream_helperIhEENS_9allocatorIS5_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1906'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<Concurrency::streams::details::basic_istream_helper<unsigned char>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<Concurrency::streams::details::basic_istream_helper<unsigned char>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25bf0a0 | Name: _ZNSt3__120__shared_ptr_emplaceIN11Concurrency7streams7details30basic_producer_consumer_bufferIhEENS_9allocatorIS5_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1907'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25c7630 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIhE4putcEhEUliE_NS_9allocatorIS7_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1909'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<unsigned char>::putc(unsigned char)::{lambda(int)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<unsigned char>::putc(unsigned char)::{lambda(int)#1}>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:451:71),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:451:71)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25c8dc0 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIhE4putnEPKhmEUlmE_NS_9allocatorIS9_EEFbmEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1911'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<unsigned char>::putn(unsigned char const*,unsigned long)::{lambda(unsigned long)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<unsigned char>::putn(unsigned char const*,unsigned long)::{lambda(unsigned long)#1}>,bool ()(unsigned long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:470:83),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:470:83)>,bool (unsigned long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25c8e60 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIhE11putn_nocopyEPKhmEUlmE_NS_9allocatorIS9_EEFbmEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1913'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<unsigned char>::putn_nocopy(unsigned char const*,unsigned long)::{lambda(unsigned long)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<unsigned char>::putn_nocopy(unsigned char const*,unsigned long)::{lambda(unsigned long)#1}>,bool ()(unsigned long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:489:77),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:489:77)>,bool (unsigned long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25c8f00 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIhE5bumpcEvEUliE_NS_9allocatorIS7_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1915'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<unsigned char>::bumpc(void)::{lambda(int)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<unsigned char>::bumpc(void)::{lambda(int)#1}>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:503:70),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:503:70)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25c8fa0 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIhE4getcEvEUliE_NS_9allocatorIS7_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1917'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<unsigned char>::getc(void)::{lambda(int)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<unsigned char>::getc(void)::{lambda(int)#1}>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:531:69),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:531:69)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25c9040 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIhE5nextcEvEUliE_NS_9allocatorIS7_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1919'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<unsigned char>::nextc(void)::{lambda(int)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<unsigned char>::nextc(void)::{lambda(int)#1}>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:559:70),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:559:70)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25c90e0 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIhE6ungetcEvEUliE_NS_9allocatorIS7_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1921'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<unsigned char>::ungetc(void)::{lambda(int)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<unsigned char>::ungetc(void)::{lambda(int)#1}>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:573:71),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:573:71)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25c9180 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIhE4getnEPhmEUlmE_NS_9allocatorIS8_EEFbmEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1923'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<unsigned char>::getn(unsigned char *,unsigned long)::{lambda(unsigned long)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<unsigned char>::getn(unsigned char *,unsigned long)::{lambda(unsigned long)#1}>,bool ()(unsigned long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:591:77),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:591:77)>,bool (unsigned long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25ca780 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIhE4syncEvEUlbE_NS_9allocatorIS7_EEFbbEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1925'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<unsigned char>::sync(void)::{lambda(bool)#1},std::allocator<Concurrency::streams::details::streambuf_state_manager<unsigned char>::sync(void)::{lambda(bool)#1}>,bool ()(bool)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:626:65),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:626:65)>,bool (bool)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25cb300 | Name: _ZNSt3__110__function6__funcIZN11Concurrency7streams7details23streambuf_state_managerIhE4syncEvEUlbE0_NS_9allocatorIS7_EEFvbEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1927'
+// attributes: thunk
+void __fastcall std::__function::__func<Concurrency::streams::details::streambuf_state_manager<unsigned char>::sync(void)::{lambda(bool)#2},std::allocator<Concurrency::streams::details::streambuf_state_manager<unsigned char>::sync(void)::{lambda(bool)#2}>,void ()(bool)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:628:21),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_astreambuf_h:628:21)>,void (bool)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25ccea0 | Name: _ZNSt3__120__shared_ptr_emplaceIN11Concurrency7streams7details30basic_producer_consumer_bufferIhE6_blockENS_9allocatorIS6_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1928'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_block,std::allocator<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_block>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_block,std::allocator<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_block> > *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25cf740 | Name: _ZNSt3__120__shared_ptr_emplaceIN11Concurrency7streams7details20basic_ostream_helperIhEENS_9allocatorIS5_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1929'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<Concurrency::streams::details::basic_ostream_helper<unsigned char>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<Concurrency::streams::details::basic_ostream_helper<unsigned char>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25cfa60 | Name: _ZNSt3__110__function6__funcIPFbRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEENS5_ISB_EESA_E18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1935'
+// attributes: thunk
+void __fastcall std::__function::__func<bool (*)(std::string const&),std::allocator<bool (*)(std::string const&)>,bool ()(std::string const&)>::destroy_deallocate(
+        std::__function::__func<bool (*)(const std::string &),std::allocator<bool (*)(const std::string &)>,bool (const std::string &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25d0030 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details27_Task_completion_event_implIN3web4http13http_responseEEENS_9allocatorIS7_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1936'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<web::http::http_response>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<web::http::http_response>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25d02f0 | Name: _ZNSt3__120__shared_ptr_emplaceIN3web4http7details14_http_responseENS_9allocatorIS4_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1937'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<web::http::details::_http_response>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<web::http::details::_http_response> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25db130 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details15linux_schedulerENS_9allocatorIS3_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1941'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::linux_scheduler>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::linux_scheduler> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25ddee0 | Name: _ZNSt3__110__function6__funcIZN3web3uri18encode_data_stringERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEE3$_2NS7_ISC_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1943'
+// attributes: thunk
+void __fastcall std::__function::__func<web::uri::encode_data_string(std::string const&)::$_2,std::allocator<web::uri::encode_data_string(std::string const&)::$_2>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:156:34),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:156:34)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25ddfb0 | Name: _ZNSt3__110__function6__funcIZN3web3uri10encode_uriERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS3_10components9componentEE3$_3NS7_ISE_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1945'
+// attributes: thunk
+void __fastcall std::__function::__func<web::uri::encode_uri(std::string const&,web::uri::components::component)::$_3,std::allocator<web::uri::encode_uri(std::string const&,web::uri::components::component)::$_3>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:170:38),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:170:38)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25de060 | Name: _ZNSt3__110__function6__funcIZN3web3uri10encode_uriERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS3_10components9componentEE3$_4NS7_ISE_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1947'
+// attributes: thunk
+void __fastcall std::__function::__func<web::uri::encode_uri(std::string const&,web::uri::components::component)::$_4,std::allocator<web::uri::encode_uri(std::string const&,web::uri::components::component)::$_4>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:176:38),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:176:38)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25de100 | Name: _ZNSt3__110__function6__funcIZN3web3uri10encode_uriERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS3_10components9componentEE3$_5NS7_ISE_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1949'
+// attributes: thunk
+void __fastcall std::__function::__func<web::uri::encode_uri(std::string const&,web::uri::components::component)::$_5,std::allocator<web::uri::encode_uri(std::string const&,web::uri::components::component)::$_5>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:182:38),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:182:38)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25de1b0 | Name: _ZNSt3__110__function6__funcIZN3web3uri10encode_uriERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS3_10components9componentEE3$_6NS7_ISE_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1951'
+// attributes: thunk
+void __fastcall std::__function::__func<web::uri::encode_uri(std::string const&,web::uri::components::component)::$_6,std::allocator<web::uri::encode_uri(std::string const&,web::uri::components::component)::$_6>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:188:38),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:188:38)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25de270 | Name: _ZNSt3__110__function6__funcIZN3web3uri10encode_uriERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS3_10components9componentEE3$_7NS7_ISE_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1953'
+// attributes: thunk
+void __fastcall std::__function::__func<web::uri::encode_uri(std::string const&,web::uri::components::component)::$_7,std::allocator<web::uri::encode_uri(std::string const&,web::uri::components::component)::$_7>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:194:38),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:194:38)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25de330 | Name: _ZNSt3__110__function6__funcIZN3web3uri10encode_uriERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS3_10components9componentEE3$_8NS7_ISE_EEFbiEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1955'
+// attributes: thunk
+void __fastcall std::__function::__func<web::uri::encode_uri(std::string const&,web::uri::components::component)::$_8,std::allocator<web::uri::encode_uri(std::string const&,web::uri::components::component)::$_8>,bool ()(int)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:201:38),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:201:38)>,bool (int)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25e43f0 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details27_Task_completion_event_implINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS7_ISA_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1956'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<std::string>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<std::string >> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25e6360 | Name: _ZNSt3__110__function6__funcIZN3web10websockets6client7details26websocket_client_task_impl11set_handlerEvE3$_0NS_9allocatorIS7_EEFvRKNS4_26websocket_incoming_messageEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1959'
+// attributes: thunk
+void __fastcall std::__function::__func<web::websockets::client::details::websocket_client_task_impl::set_handler(void)::$_0,std::allocator<web::websockets::client::details::websocket_client_task_impl::set_handler(void)::$_0>,void ()(web::websockets::client::websocket_incoming_message const&)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_cpp:43:44),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_cpp:43:44)>,void (const web::websockets::client::websocket_incoming_message &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25e6790 | Name: _ZNSt3__110__function6__funcIZN3web10websockets6client7details26websocket_client_task_impl11set_handlerEvE3$_1NS_9allocatorIS7_EEFvNS4_22websocket_close_statusERKNS_12basic_stringIcNS_11char_traitsIcEENS8_IcEEEERKNS_10error_codeEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1961'
+// attributes: thunk
+void __fastcall std::__function::__func<web::websockets::client::details::websocket_client_task_impl::set_handler(void)::$_1,std::allocator<web::websockets::client::details::websocket_client_task_impl::set_handler(void)::$_1>,void ()(web::websockets::client::websocket_close_status,std::string const&,std::error_code const&)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_cpp:63:42),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_cpp:63:42)>,void (web::websockets::client::websocket_close_status,const std::string &,const std::error_code &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25e7430 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details27_Task_completion_event_implIN3web10websockets6client26websocket_incoming_messageEEENS_9allocatorIS8_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1957'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<web::websockets::client::websocket_incoming_message>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_completion_event_impl<web::websockets::client::websocket_incoming_message>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25eb570 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details10_Task_implIN3web10websockets6client26websocket_incoming_messageEEENS_9allocatorIS8_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1962'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_impl<web::websockets::client::websocket_incoming_message>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_impl<web::websockets::client::websocket_incoming_message>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25eba80 | Name: _ZNSt3__110__function6__funcIZN4pplx7details10_Task_implIN3web10websockets6client26websocket_incoming_messageEE26_CancelAndRunContinuationsEbbbRKNS_10shared_ptrINS3_16_ExceptionHolderEEEEUlvE_NS_9allocatorISF_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1964'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::details::_Task_impl<web::websockets::client::websocket_incoming_message>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1},std::allocator<pplx::details::_Task_impl<web::websockets::client::websocket_incoming_message>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1}>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49)>,void ()>_6 *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25edb60 | Name: _ZNSt3__120__shared_ptr_emplaceIN3web10websockets6client7details20wspp_callback_clientENS_9allocatorIS5_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1970'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<web::websockets::client::details::wspp_callback_client>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<web::websockets::client::details::wspp_callback_client> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25f3e70 | Name: _ZNSt3__110__function6__funcIZN3web10websockets6client7details20wspp_callback_client7connectEvEUlNS_8weak_ptrIvEEE_NS_9allocatorIS9_EEFNS_10shared_ptrIN5boost4asio3ssl7contextEEES8_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1972'
+// attributes: thunk
+void __fastcall std::__function::__func<web::websockets::client::details::wspp_callback_client::connect(void)::{lambda(std::weak_ptr<void>)#1},std::allocator<web::websockets::client::details::wspp_callback_client::connect(void)::{lambda(std::weak_ptr<void>)#1}>,std::shared_ptr<boost::asio::ssl::context> ()(std::weak_ptr<void>)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:157:41),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:157:41)>,std::shared_ptr<boost::asio::ssl::context> (std::weak_ptr<void>)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25f4ec0 | Name: _ZNSt3__120__shared_ptr_pointerIPN5boost4asio3ssl7contextENS_14default_deleteIS4_EENS_9allocatorIS4_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1973'
+// attributes: thunk
+void __fastcall std::__shared_ptr_pointer<boost::asio::ssl::context  *>::__on_zero_shared_weak(
+        std::__shared_ptr_pointer<boost::asio::ssl::context  *> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25f58b0 | Name: _ZNSt3__110__function6__funcIZN3web10websockets6client7details20wspp_callback_client7connectEvEUlNS_8weak_ptrIvEERN5boost4asio3ssl6streamINSA_19basic_stream_socketINSA_2ip3tcpENSA_21stream_socket_serviceISF_EEEEEEE_NS_9allocatorISL_EEFvS8_SK_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1976'
+// attributes: thunk
+void __fastcall std::__function::__func<web::websockets::client::details::wspp_callback_client::connect(void)::{lambda(std::weak_ptr<void>,boost::asio::ssl::stream<boost::asio::basic_stream_socket<boost::asio::ip::tcp,boost::asio::stream_socket_service<boost::asio::ip::tcp>>> &)#1},std::allocator<web::websockets::client::details::wspp_callback_client::connect(void)::{lambda(std::weak_ptr<void>,boost::asio::ssl::stream<boost::asio::basic_stream_socket<boost::asio::ip::tcp,boost::asio::stream_socket_service<boost::asio::ip::tcp>>> &)#1}>,void ()(std::weak_ptr<void>,boost::asio::ssl::stream<boost::asio::basic_stream_socket<boost::asio::ip::tcp,boost::asio::stream_socket_service<boost::asio::ip::tcp>>> &)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:199:44),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:199:44)>,void (std::weak_ptr<void>,boost::asio::ssl::stream<boost::asio::basic_stream_socket<boost::asio::ip::tcp,boost::asio::stream_socket_service<boost::asio::ip::tcp> > > &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25f7a30 | Name: _ZNSt3__120__shared_ptr_emplaceIN5boost4asio21basic_socket_acceptorINS2_2ip3tcpENS2_23socket_acceptor_serviceIS5_EEEENS_9allocatorIS8_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1977'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<boost::asio::basic_socket_acceptor<boost::asio::ip::tcp,boost::asio::socket_acceptor_service<boost::asio::ip::tcp>>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<boost::asio::basic_socket_acceptor<boost::asio::ip::tcp,boost::asio::socket_acceptor_service<boost::asio::ip::tcp> >> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25f99c0 | Name: _ZNSt3__120__shared_ptr_emplaceIN5boost4asio10io_service4workENS_9allocatorIS4_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1979'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<boost::asio::io_service::work>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<boost::asio::io_service::work> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25f9bf0 | Name: _ZNSt3__110__function6__funcIZN3web10websockets6client7details20wspp_callback_client12connect_implIN11websocketpp6config15asio_tls_clientEEEN4pplx4taskIvEEvEUlNS_8weak_ptrIvEEE_NS_9allocatorISG_EEFvSF_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1981'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_tls_client>(void)::{lambda(std::weak_ptr<void>)#1},std::allocator<pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_tls_client>(void)::{lambda(std::weak_ptr<void>)#1}>,void ()(std::weak_ptr<void>)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:239:33),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:239:33)>,void (std::weak_ptr<void>)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25f9d00 | Name: _ZNSt3__110__function6__funcIZN3web10websockets6client7details20wspp_callback_client12connect_implIN11websocketpp6config15asio_tls_clientEEEN4pplx4taskIvEEvEUlNS_8weak_ptrIvEEE0_NS_9allocatorISG_EEFvSF_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1983'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_tls_client>(void)::{lambda(std::weak_ptr<void>)#2},std::allocator<pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_tls_client>(void)::{lambda(std::weak_ptr<void>)#2}>,void ()(std::weak_ptr<void>)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:246:33),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:246:33)>,void (std::weak_ptr<void>)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25fb440 | Name: _ZNSt3__110__function6__funcIZN3web10websockets6client7details20wspp_callback_client12connect_implIN11websocketpp6config15asio_tls_clientEEEN4pplx4taskIvEEvEUlNS_8weak_ptrIvEERKNS_10shared_ptrINS8_14message_buffer7messageINSH_5alloc15con_msg_managerEEEEEE_NS_9allocatorISP_EEFvSF_SM_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1985'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_tls_client>(void)::{lambda(std::weak_ptr<void>,std::shared_ptr<websocketpp::message_buffer::message<websocketpp::message_buffer::alloc::con_msg_manager>> const&)#1},std::allocator<pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_tls_client>(void)::{lambda(std::weak_ptr<void>,std::shared_ptr<websocketpp::message_buffer::message<websocketpp::message_buffer::alloc::con_msg_manager>> const&)#1}>,void ()(std::weak_ptr<void>,std::shared_ptr<websocketpp::message_buffer::message<websocketpp::message_buffer::alloc::con_msg_manager>>)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:252:36),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:252:36)>,void (std::weak_ptr<void>,std::shared_ptr<websocketpp::message_buffer::message<message_buffer::alloc::con_msg_manager> >)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25fb800 | Name: _ZNSt3__110__function6__funcIZN3web10websockets6client7details20wspp_callback_client12connect_implIN11websocketpp6config15asio_tls_clientEEEN4pplx4taskIvEEvEUlNS_8weak_ptrIvEEE1_NS_9allocatorISG_EEFvSF_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1987'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_tls_client>(void)::{lambda(std::weak_ptr<void>)#3},std::allocator<pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_tls_client>(void)::{lambda(std::weak_ptr<void>)#3}>,void ()(std::weak_ptr<void>)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:281:34),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:281:34)>,void (std::weak_ptr<void>)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25fbad0 | Name: _ZNSt3__120__shared_ptr_emplaceIN11websocketpp3uriENS_9allocatorIS2_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1988'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<websocketpp::uri>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<websocketpp::uri> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x25fdbd0 | Name: _ZNSt3__120__shared_ptr_emplaceIN11websocketpp10connectionINS1_6config15asio_tls_clientEEENS_9allocatorIS5_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1989'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<websocketpp::connection<websocketpp::config::asio_tls_client>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<websocketpp::connection<websocketpp::config::asio_tls_client>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2605590 | Name: _ZNSt3__120__shared_ptr_emplaceIN5boost4asio20basic_deadline_timerINS1_10posix_time5ptimeENS2_11time_traitsIS5_EENS2_22deadline_timer_serviceIS5_S7_EEEENS_9allocatorISA_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1990'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>>>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > >> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x260e080 | Name: _ZNSt3__120__shared_ptr_emplaceIN11websocketpp14message_buffer7messageINS2_5alloc15con_msg_managerEEENS_9allocatorIS6_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1991'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<websocketpp::message_buffer::message<websocketpp::message_buffer::alloc::con_msg_manager>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<websocketpp::message_buffer::message<message_buffer::alloc::con_msg_manager>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2617630 | Name: _ZNSt3__110__function6__funcINS_6__bindIMN11websocketpp10connectionINS3_6config15asio_tls_clientEEEFvRKNS_10error_codeEmEJPS7_RKNS_12placeholders4__phILi1EEERKNSF_ILi2EEEEEENS_9allocatorISM_EEFvSA_mEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1993'
+// attributes: thunk
+void __fastcall std::__function::__func<std::__bind<void (websocketpp::connection<websocketpp::config::asio_tls_client>::*)(std::error_code const&,unsigned long),websocketpp::connection<websocketpp::config::asio_tls_client>*,std::placeholders::__ph<1> const&,std::placeholders::__ph<2> const&>,std::allocator<std::__bind<void (websocketpp::connection<websocketpp::config::asio_tls_client>::*)(std::error_code const&,unsigned long),websocketpp::connection<websocketpp::config::asio_tls_client>*,std::placeholders::__ph<1> const&,std::placeholders::__ph<2> const&>>,void ()(std::error_code const&,unsigned long)>::destroy_deallocate(
+        std::__function::__func<std::__bind<void (websocketpp::connection<websocketpp::config::asio_tls_client>::*)(const std::error_code &,unsigned long),websocketpp::connection<websocketpp::config::asio_tls_client> *,const std::placeholders::__ph<1> &,const std::placeholders::__ph<2> &>,std::allocator<std::__bind<void (websocketpp::connection<websocketpp::config::asio_tls_client>::*)(const std::error_code &,unsigned long),websocketpp::connection<websocketpp::config::asio_tls_client> *,const std::placeholders::__ph<1> &,const std::placeholders::__ph<2> &> >,void (const std::error_code &,unsigned long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2617720 | Name: _ZNSt3__110__function6__funcINS_6__bindIMN11websocketpp10connectionINS3_6config15asio_tls_clientEEEFvRKNS_10error_codeEEJPS7_RKNS_12placeholders4__phILi1EEEEEENS_9allocatorISJ_EEFvSA_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_1995'
+// attributes: thunk
+void __fastcall std::__function::__func<std::__bind<void (websocketpp::connection<websocketpp::config::asio_tls_client>::*)(std::error_code const&),websocketpp::connection<websocketpp::config::asio_tls_client>*,std::placeholders::__ph<1> const&>,std::allocator<std::__bind<void (websocketpp::connection<websocketpp::config::asio_tls_client>::*)(std::error_code const&),websocketpp::connection<websocketpp::config::asio_tls_client>*,std::placeholders::__ph<1> const&>>,void ()(std::error_code const&)>::destroy_deallocate(
+        std::__function::__func<std::__bind<void (websocketpp::connection<websocketpp::config::asio_tls_client>::*)(const std::error_code &),websocketpp::connection<websocketpp::config::asio_tls_client> *,const std::placeholders::__ph<1> &>,std::allocator<std::__bind<void (websocketpp::connection<websocketpp::config::asio_tls_client>::*)(const std::error_code &),websocketpp::connection<websocketpp::config::asio_tls_client> *,const std::placeholders::__ph<1> &> >,void (const std::error_code &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x26177f0 | Name: _ZNSt3__120__shared_ptr_pointerIPN11websocketpp14message_buffer5alloc15con_msg_managerINS2_7messageIS4_EEEENS_14default_deleteIS7_EENS_9allocatorIS7_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1996'
+// attributes: thunk
+void __fastcall std::__shared_ptr_pointer<websocketpp::message_buffer::alloc::con_msg_manager<websocketpp::message_buffer::message<websocketpp::message_buffer::alloc::con_msg_manager>> *>::__on_zero_shared_weak(
+        std::__shared_ptr_pointer<websocketpp::message_buffer::alloc::con_msg_manager<websocketpp::message_buffer::message<message_buffer::alloc::con_msg_manager> > *> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2617870 | Name: _ZNSt3__120__shared_ptr_emplaceINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1997'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<std::string>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<std::string> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2619040 | Name: _ZNSt3__120__shared_ptr_emplaceIN5boost4asio10io_service6strandENS_9allocatorIS4_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1998'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<boost::asio::io_service::strand>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<boost::asio::io_service::strand> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x261a240 | Name: _ZNSt3__120__shared_ptr_emplaceIN5boost4asio3ssl6streamINS2_19basic_stream_socketINS2_2ip3tcpENS2_21stream_socket_serviceIS7_EEEEEENS_9allocatorISB_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_1999'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<boost::asio::ssl::stream<boost::asio::basic_stream_socket<boost::asio::ip::tcp,boost::asio::stream_socket_service<boost::asio::ip::tcp>>>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<boost::asio::ssl::stream<boost::asio::basic_stream_socket<boost::asio::ip::tcp,boost::asio::stream_socket_service<boost::asio::ip::tcp> > >> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x261af80 | Name: _ZNSt3__120__shared_ptr_emplaceIN11websocketpp9transport4asio10connectionINS1_6config15asio_tls_client16transport_configEE10proxy_dataENS_9allocatorIS9_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2001'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config>::proxy_data,std::allocator<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config>::proxy_data>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config>::proxy_data,std::allocator<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config>::proxy_data> > *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x261e2b0 | Name: _ZNSt3__120__shared_ptr_emplaceIN5boost4asio2ip14basic_resolverINS3_3tcpENS3_16resolver_serviceIS5_EEEENS_9allocatorIS8_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2002'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<boost::asio::ip::basic_resolver<boost::asio::ip::tcp,boost::asio::ip::resolver_service<boost::asio::ip::tcp>>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<boost::asio::ip::basic_resolver<boost::asio::ip::tcp,boost::asio::ip::resolver_service<boost::asio::ip::tcp> >> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x261f750 | Name: _ZNSt3__120__shared_ptr_pointerIPvN5boost4asio6detail10socket_ops12noop_deleterENS_9allocatorIvEEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2004'
+// attributes: thunk
+void __fastcall std::__shared_ptr_pointer<void *,boost::asio::detail::socket_ops::noop_deleter,std::allocator<void>>::__on_zero_shared_weak(
+        std::__shared_ptr_pointer<void *,boost::asio::detail::socket_ops::noop_deleter,std::allocator<void> > *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2621060 | Name: _ZNSt3__120__shared_ptr_pointerIPNS_6vectorIN5boost4asio2ip20basic_resolver_entryINS4_3tcpEEENS_9allocatorIS7_EEEENS_14default_deleteISA_EENS8_ISA_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2005'
+// attributes: thunk
+void __fastcall std::__shared_ptr_pointer<std::vector<boost::asio::ip::basic_resolver_entry<boost::asio::ip::tcp>> *>::__on_zero_shared_weak(
+        std::__shared_ptr_pointer<std::vector<boost::asio::ip::basic_resolver_entry<boost::asio::ip::tcp>> *> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2641430 | Name: _ZNSt3__120__shared_ptr_emplaceIN11websocketpp9processor6hybi00INS1_6config15asio_tls_clientEEENS_9allocatorIS6_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2006'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<websocketpp::processor::hybi00<websocketpp::config::asio_tls_client>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<websocketpp::processor::hybi00<websocketpp::config::asio_tls_client>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x26449b0 | Name: _ZNSt3__120__shared_ptr_emplaceIN11websocketpp9processor6hybi07INS1_6config15asio_tls_clientEEENS_9allocatorIS6_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2007'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<websocketpp::processor::hybi07<websocketpp::config::asio_tls_client>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<websocketpp::processor::hybi07<websocketpp::config::asio_tls_client>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x264af70 | Name: _ZNSt3__120__shared_ptr_emplaceIN11websocketpp9processor6hybi08INS1_6config15asio_tls_clientEEENS_9allocatorIS6_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2008'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<websocketpp::processor::hybi08<websocketpp::config::asio_tls_client>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<websocketpp::processor::hybi08<websocketpp::config::asio_tls_client>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x264b110 | Name: _ZNSt3__120__shared_ptr_emplaceIN11websocketpp9processor6hybi13INS1_6config15asio_tls_clientEEENS_9allocatorIS6_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2009'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<websocketpp::processor::hybi13<websocketpp::config::asio_tls_client>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<websocketpp::processor::hybi13<websocketpp::config::asio_tls_client>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x264dd00 | Name: _ZNSt3__110__function6__funcIZN3web10websockets6client7details20wspp_callback_client12connect_implIN11websocketpp6config11asio_clientEEEN4pplx4taskIvEEvEUlNS_8weak_ptrIvEEE_NS_9allocatorISG_EEFvSF_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_2011'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_client>(void)::{lambda(std::weak_ptr<void>)#1},std::allocator<pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_client>(void)::{lambda(std::weak_ptr<void>)#1}>,void ()(std::weak_ptr<void>)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:239:33),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:239:33)>,void (std::weak_ptr<void>)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x264de10 | Name: _ZNSt3__110__function6__funcIZN3web10websockets6client7details20wspp_callback_client12connect_implIN11websocketpp6config11asio_clientEEEN4pplx4taskIvEEvEUlNS_8weak_ptrIvEEE0_NS_9allocatorISG_EEFvSF_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_2013'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_client>(void)::{lambda(std::weak_ptr<void>)#2},std::allocator<pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_client>(void)::{lambda(std::weak_ptr<void>)#2}>,void ()(std::weak_ptr<void>)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:246:33),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:246:33)>,void (std::weak_ptr<void>)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x264f2f0 | Name: _ZNSt3__110__function6__funcIZN3web10websockets6client7details20wspp_callback_client12connect_implIN11websocketpp6config11asio_clientEEEN4pplx4taskIvEEvEUlNS_8weak_ptrIvEERKNS_10shared_ptrINS8_14message_buffer7messageINSH_5alloc15con_msg_managerEEEEEE_NS_9allocatorISP_EEFvSF_SM_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_2015'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_client>(void)::{lambda(std::weak_ptr<void>,std::shared_ptr<websocketpp::message_buffer::message<websocketpp::message_buffer::alloc::con_msg_manager>> const&)#1},std::allocator<pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_client>(void)::{lambda(std::weak_ptr<void>,std::shared_ptr<websocketpp::message_buffer::message<websocketpp::message_buffer::alloc::con_msg_manager>> const&)#1}>,void ()(std::weak_ptr<void>,std::shared_ptr<websocketpp::message_buffer::message<websocketpp::message_buffer::alloc::con_msg_manager>>)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:252:36),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:252:36)>,void (std::weak_ptr<void>,std::shared_ptr<websocketpp::message_buffer::message<message_buffer::alloc::con_msg_manager> >)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x264f6a0 | Name: _ZNSt3__110__function6__funcIZN3web10websockets6client7details20wspp_callback_client12connect_implIN11websocketpp6config11asio_clientEEEN4pplx4taskIvEEvEUlNS_8weak_ptrIvEEE1_NS_9allocatorISG_EEFvSF_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_2017'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_client>(void)::{lambda(std::weak_ptr<void>)#3},std::allocator<pplx::task<void> web::websockets::client::details::wspp_callback_client::connect_impl<websocketpp::config::asio_client>(void)::{lambda(std::weak_ptr<void>)#3}>,void ()(std::weak_ptr<void>)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:281:34),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:281:34)>,void (std::weak_ptr<void>)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2650e30 | Name: _ZNSt3__120__shared_ptr_emplaceIN11websocketpp10connectionINS1_6config11asio_clientEEENS_9allocatorIS5_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2018'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<websocketpp::connection<websocketpp::config::asio_client>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<websocketpp::connection<websocketpp::config::asio_client>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x265e2f0 | Name: _ZNSt3__110__function6__funcINS_6__bindIMN11websocketpp10connectionINS3_6config11asio_clientEEEFvRKNS_10error_codeEmEJPS7_RKNS_12placeholders4__phILi1EEERKNSF_ILi2EEEEEENS_9allocatorISM_EEFvSA_mEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_2020'
+// attributes: thunk
+void __fastcall std::__function::__func<std::__bind<void (websocketpp::connection<websocketpp::config::asio_client>::*)(std::error_code const&,unsigned long),websocketpp::connection<websocketpp::config::asio_client>*,std::placeholders::__ph<1> const&,std::placeholders::__ph<2> const&>,std::allocator<std::__bind<void (websocketpp::connection<websocketpp::config::asio_client>::*)(std::error_code const&,unsigned long),websocketpp::connection<websocketpp::config::asio_client>*,std::placeholders::__ph<1> const&,std::placeholders::__ph<2> const&>>,void ()(std::error_code const&,unsigned long)>::destroy_deallocate(
+        std::__function::__func<std::__bind<void (websocketpp::connection<websocketpp::config::asio_client>::*)(const std::error_code &,unsigned long),websocketpp::connection<websocketpp::config::asio_client> *,const std::placeholders::__ph<1> &,const std::placeholders::__ph<2> &>,std::allocator<std::__bind<void (websocketpp::connection<websocketpp::config::asio_client>::*)(const std::error_code &,unsigned long),websocketpp::connection<websocketpp::config::asio_client> *,const std::placeholders::__ph<1> &,const std::placeholders::__ph<2> &> >,void (const std::error_code &,unsigned long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x265e3d0 | Name: _ZNSt3__110__function6__funcINS_6__bindIMN11websocketpp10connectionINS3_6config11asio_clientEEEFvRKNS_10error_codeEEJPS7_RKNS_12placeholders4__phILi1EEEEEENS_9allocatorISJ_EEFvSA_EE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_2022'
+// attributes: thunk
+void __fastcall std::__function::__func<std::__bind<void (websocketpp::connection<websocketpp::config::asio_client>::*)(std::error_code const&),websocketpp::connection<websocketpp::config::asio_client>*,std::placeholders::__ph<1> const&>,std::allocator<std::__bind<void (websocketpp::connection<websocketpp::config::asio_client>::*)(std::error_code const&),websocketpp::connection<websocketpp::config::asio_client>*,std::placeholders::__ph<1> const&>>,void ()(std::error_code const&)>::destroy_deallocate(
+        std::__function::__func<std::__bind<void (websocketpp::connection<websocketpp::config::asio_client>::*)(const std::error_code &),websocketpp::connection<websocketpp::config::asio_client> *,const std::placeholders::__ph<1> &>,std::allocator<std::__bind<void (websocketpp::connection<websocketpp::config::asio_client>::*)(const std::error_code &),websocketpp::connection<websocketpp::config::asio_client> *,const std::placeholders::__ph<1> &> >,void (const std::error_code &)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x265feb0 | Name: _ZNSt3__120__shared_ptr_emplaceIN5boost4asio19basic_stream_socketINS2_2ip3tcpENS2_21stream_socket_serviceIS5_EEEENS_9allocatorIS8_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2023'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<boost::asio::basic_stream_socket<boost::asio::ip::tcp,boost::asio::stream_socket_service<boost::asio::ip::tcp>>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<boost::asio::basic_stream_socket<boost::asio::ip::tcp,boost::asio::stream_socket_service<boost::asio::ip::tcp> >> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x265ff20 | Name: _ZNSt3__120__shared_ptr_emplaceIN11websocketpp9transport4asio10connectionINS1_6config11asio_client16transport_configEE10proxy_dataENS_9allocatorIS9_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2024'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config>::proxy_data,std::allocator<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config>::proxy_data>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config>::proxy_data,std::allocator<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config>::proxy_data> > *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2676a80 | Name: _ZNSt3__120__shared_ptr_emplaceIN11websocketpp9processor6hybi00INS1_6config11asio_clientEEENS_9allocatorIS6_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2025'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<websocketpp::processor::hybi00<websocketpp::config::asio_client>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<websocketpp::processor::hybi00<websocketpp::config::asio_client>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2678f20 | Name: _ZNSt3__120__shared_ptr_emplaceIN11websocketpp9processor6hybi07INS1_6config11asio_clientEEENS_9allocatorIS6_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2026'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<websocketpp::processor::hybi07<websocketpp::config::asio_client>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<websocketpp::processor::hybi07<websocketpp::config::asio_client>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x267d550 | Name: _ZNSt3__120__shared_ptr_emplaceIN11websocketpp9processor6hybi08INS1_6config11asio_clientEEENS_9allocatorIS6_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2027'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<websocketpp::processor::hybi08<websocketpp::config::asio_client>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<websocketpp::processor::hybi08<websocketpp::config::asio_client>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x267d6f0 | Name: _ZNSt3__120__shared_ptr_emplaceIN11websocketpp9processor6hybi13INS1_6config11asio_clientEEENS_9allocatorIS6_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2028'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<websocketpp::processor::hybi13<websocketpp::config::asio_client>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<websocketpp::processor::hybi13<websocketpp::config::asio_client>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2681c00 | Name: _ZNSt3__120__shared_ptr_pointerIPN11Concurrency7streams7details22basic_container_bufferINS_6vectorIhNS_9allocatorIhEEEEEENS_14default_deleteIS9_EENS6_IS9_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2029'
+// attributes: thunk
+void __fastcall std::__shared_ptr_pointer<Concurrency::streams::details::basic_container_buffer<std::vector<unsigned char>> *>::__on_zero_shared_weak(
+        std::__shared_ptr_pointer<Concurrency::streams::details::basic_container_buffer<std::vector<unsigned char> > *> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x26825d0 | Name: _ZNSt3__120__shared_ptr_emplaceIN11Concurrency7streams13basic_istreamIhE12_read_helperENS_9allocatorIS5_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2030'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<Concurrency::streams::basic_istream<unsigned char>::_read_helper,std::allocator<Concurrency::streams::basic_istream<unsigned char>::_read_helper>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<Concurrency::streams::basic_istream<unsigned char>::_read_helper,std::allocator<Concurrency::streams::basic_istream<unsigned char>::_read_helper> > *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2687460 | Name: _ZNSt3__110__function6__funcIZZZZNK11Concurrency7streams13basic_istreamIhE11read_to_endENS3_9streambufIhEEENUlvE_clEvENUlmE_clEmENUlmE_clEmEUlvE_NS_9allocatorISB_EEFbvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_2032'
+// attributes: thunk
+void __fastcall ZNSt3__110__function6__funcIZZZZNK11Concurrency7streams13basic_istreamIhE11read_to_endENS3_9streambufIhEEENUlvE_clEvENUlmE_clEmENUlmE_clEmEUlvE_NS_9allocatorISB_EEFbvEE18destroy_deallocateEv(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_streams_h:972:51),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_cpprest_streams_h:972:51)>,bool ()> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x26894b0 | Name: _ZNSt3__120__shared_ptr_pointerIPhZN3web10websockets6client7details20wspp_callback_client8send_msgERNS4_26websocket_outgoing_messageEEUlS1_E_NS_9allocatorIhEEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2033'
+// attributes: thunk
+void __fastcall std::__shared_ptr_pointer<unsigned char *,web::websockets::client::details::wspp_callback_client::send_msg(web::websockets::client::websocket_outgoing_message &)::{lambda(unsigned char *)#1},std::allocator<unsigned char>>::__on_zero_shared_weak(
+        std::__shared_ptr_pointer<unsigned char *,(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:472:53),std::allocator<unsigned char> > *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x268a380 | Name: _ZNSt3__110__function6__funcIZN3web10websockets6client7details20wspp_callback_client8send_msgERNS4_26websocket_outgoing_messageEEUlmE_NS_9allocatorIS9_EEFvmEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_2035'
+// attributes: thunk
+void __fastcall std::__function::__func<web::websockets::client::details::wspp_callback_client::send_msg(web::websockets::client::websocket_outgoing_message &)::{lambda(unsigned long)#1},std::allocator<web::websockets::client::details::wspp_callback_client::send_msg(web::websockets::client::websocket_outgoing_message &)::{lambda(unsigned long)#1}>,void ()(unsigned long)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:474:70),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:474:70)>,void (unsigned long)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x268a520 | Name: _ZNSt3__120__shared_ptr_pointerIPhZN3web10websockets6client7details20wspp_callback_client8send_msgERNS4_26websocket_outgoing_messageEEUlS1_E0_NS_9allocatorIhEEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2036'
+// attributes: thunk
+void __fastcall std::__shared_ptr_pointer<unsigned char *,web::websockets::client::details::wspp_callback_client::send_msg(web::websockets::client::websocket_outgoing_message &)::{lambda(unsigned char *)#2},std::allocator<unsigned char>>::__on_zero_shared_weak(
+        std::__shared_ptr_pointer<unsigned char *,(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:486:37),std::allocator<unsigned char> > *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x268afd0 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details10_Task_implINS_10error_codeEEENS_9allocatorIS5_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2037'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_impl<std::error_code>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_impl<std::error_code>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x268b4e0 | Name: _ZNSt3__110__function6__funcIZN4pplx7details10_Task_implINS_10error_codeEE26_CancelAndRunContinuationsEbbbRKNS_10shared_ptrINS3_16_ExceptionHolderEEEEUlvE_NS_9allocatorISC_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_2039'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::details::_Task_impl<std::error_code>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1},std::allocator<pplx::details::_Task_impl<std::error_code>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1}>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49)>,void ()>_5 *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x26959d0 | Name: _ZNSt3__120__shared_ptr_pointerIPN3web4http13http_pipelineENS_14default_deleteIS3_EENS_9allocatorIS3_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2040'
+// attributes: thunk
+void __fastcall std::__shared_ptr_pointer<web::http::http_pipeline  *>::__on_zero_shared_weak(
+        std::__shared_ptr_pointer<web::http::http_pipeline  *> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x26960e0 | Name: _ZNSt3__120__shared_ptr_emplaceIN3web4http6client7details15asio_connectionENS_9allocatorIS5_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2041'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<web::http::client::details::asio_connection>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<web::http::client::details::asio_connection> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x2696880 | Name: _ZNSt3__120__shared_ptr_emplaceIN3web4http6client7details12asio_contextENS_9allocatorIS5_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2042'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<web::http::client::details::asio_context>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<web::http::client::details::asio_context> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x269dfe0 | Name: _ZNSt3__120__shared_ptr_emplaceIN3web4http6client7details12asio_context16ssl_proxy_tunnelENS_9allocatorIS6_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2043'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<web::http::client::details::asio_context::ssl_proxy_tunnel>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<web::http::client::details::asio_context::ssl_proxy_tunnel> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x26bd6d0 | Name: _ZNSt3__120__shared_ptr_emplaceIN3web4http6client7details20http_network_handlerENS_9allocatorIS5_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2044'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<web::http::client::details::http_network_handler>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<web::http::client::details::http_network_handler> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x26bd980 | Name: _ZNSt3__120__shared_ptr_emplaceIN3web4http6oauth17details14oauth1_handlerENS_9allocatorIS5_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2045'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<web::http::oauth1::details::oauth1_handler>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<web::http::oauth1::details::oauth1_handler> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x26bdeb0 | Name: _ZNSt3__120__shared_ptr_emplaceIN3web4http6oauth27details14oauth2_handlerENS_9allocatorIS5_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2046'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<web::http::oauth2::details::oauth2_handler>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<web::http::oauth2::details::oauth2_handler> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x26bea10 | Name: _ZNSt3__120__shared_ptr_emplaceIN3web4http6client7details11asio_clientENS_9allocatorIS5_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2047'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<web::http::client::details::asio_client>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<web::http::client::details::asio_client> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x26bf8f0 | Name: _ZNSt3__120__shared_ptr_emplaceIN4pplx7details10_Task_implIN3web4http13http_responseEEENS_9allocatorIS7_EEE21__on_zero_shared_weakEv
+// Alternative name is 'j__ZdlPv_2048'
+// attributes: thunk
+void __fastcall std::__shared_ptr_emplace<pplx::details::_Task_impl<web::http::http_response>>::__on_zero_shared_weak(
+        std::__shared_ptr_emplace<pplx::details::_Task_impl<web::http::http_response>> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x26bfe80 | Name: _ZNSt3__110__function6__funcIZN4pplx7details10_Task_implIN3web4http13http_responseEE26_CancelAndRunContinuationsEbbbRKNS_10shared_ptrINS3_16_ExceptionHolderEEEEUlvE_NS_9allocatorISE_EEFvvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_2050'
+// attributes: thunk
+void __fastcall std::__function::__func<pplx::details::_Task_impl<web::http::http_response>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1},std::allocator<pplx::details::_Task_impl<web::http::http_response>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<pplx::details::_ExceptionHolder> const&)::{lambda(void)#1}>,void ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_include_pplx_pplxtasks_h:2511:49)>,void ()>_4 *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x26c7e50 | Name: _ZNSt3__110__function6__funcIZN3web4http6oauth112experimental13oauth1_config14_request_tokenENS4_7details12oauth1_stateEbE3$_0NS_9allocatorIS9_EEFN4pplx4taskINS_12basic_stringIcNS_11char_traitsIcEENSA_IcEEEEEENS3_13http_responseEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_2052'
+// attributes: thunk
+void __fastcall std::__function::__func<web::http::oauth1::experimental::oauth1_config::_request_token(web::http::oauth1::details::oauth1_state,bool)::$_0,std::allocator<web::http::oauth1::experimental::oauth1_config::_request_token(web::http::oauth1::details::oauth1_state,bool)::$_0>,pplx::task<std::string> ()(web::http::http_response)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_http_oauth_oauth1_cpp:230:11),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_http_oauth_oauth1_cpp:230:11)>,pplx::task<std::string > (web::http::http_response)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x26c84a0 | Name: _ZNSt3__110__function6__funcIZN3web4http6oauth112experimental13oauth1_config14_request_tokenENS4_7details12oauth1_stateEbE3$_1NS_9allocatorIS9_EEFvNS_12basic_stringIcNS_11char_traitsIcEENSA_IcEEEEEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_2054'
+// attributes: thunk
+void __fastcall std::__function::__func<web::http::oauth1::experimental::oauth1_config::_request_token(web::http::oauth1::details::oauth1_state,bool)::$_1,std::allocator<web::http::oauth1::experimental::oauth1_config::_request_token(web::http::oauth1::details::oauth1_state,bool)::$_1>,void ()(std::string)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_http_oauth_oauth1_cpp:234:11),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_http_oauth_oauth1_cpp:234:11)>,void (std::string)> *this)
+{
+  operator delete(this);
+}
+
+
+// Address: 0x26c9290 | Name: _ZNSt3__110__function6__funcIZN3web4http6oauth112experimental13oauth1_config23build_authorization_uriEvE3$_2NS_9allocatorIS7_EEFNS_12basic_stringIcNS_11char_traitsIcEENS8_IcEEEEvEE18destroy_deallocateEv
+// Alternative name is 'j__ZdlPv_2056'
+// attributes: thunk
+void __fastcall std::__function::__func<web::http::oauth1::experimental::oauth1_config::build_authorization_uri(void)::$_2,std::allocator<web::http::oauth1::experimental::oauth1_config::build_authorization_uri(void)::$_2>,std::string ()(void)>::destroy_deallocate(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_http_oauth_oauth1_cpp:306:32),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_http_oauth_oauth1_cpp:306:32)>,std::string ()> *this)
+{
+  operator delete(this);
+}
+
+

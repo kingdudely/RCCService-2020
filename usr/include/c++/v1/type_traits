@@ -1,0 +1,401 @@
+// Address: 0xdd42e0 | Name: _ZNSt3__110__function6__funcIPFvvENS_9allocatorIS3_EES2_EclEv
+void __fastcall std::__function::__func<void (*)(void),std::allocator<void (*)(void)>,void ()(void)>::operator()(
+        std::__function::__func<void (*)(),std::allocator<void (*)()>,void ()> *this)
+{
+  this->__f_.__value_();
+}
+
+
+// Address: 0xf6a1a0 | Name: _ZNSt3__110__function6__funcIZN3RBX7Network10Replicator48schemaReadTopReplicationContainerStateFromStreamERNS3_13NetworkStreamEE3$_2NS_9allocatorIS7_EEFvRKN5boost10shared_ptrINS2_8InstanceEEERKNS3_13NetworkSchema9ClassInfoEONSB_INS3_15CachedBitstreamEEEbEEclESF_SJ_SM_Ob
+void __fastcall std::__function::__func<RBX::Network::Replicator::schemaReadTopReplicationContainerStateFromStream(RBX::Network::NetworkStream &)::$_2,std::allocator<RBX::Network::Replicator::schemaReadTopReplicationContainerStateFromStream(RBX::Network::NetworkStream &)::$_2>,void ()(boost::shared_ptr<RBX::Instance> const&,RBX::Network::NetworkSchema::ClassInfo const&,boost::shared_ptr<RBX::Network::CachedBitstream> &&,bool)>::operator()(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_Replicator_cpp:5660:9),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_Network_Replicator_cpp:5660:9)>,void (const boost::shared_ptr<RBX::Instance> &,const RBX::Network::NetworkSchema::ClassInfo &,boost::shared_ptr<RBX::Network::CachedBitstream> &&,bool)> *this,
+        const boost::shared_ptr<RBX::Instance> *__arg,
+        const RBX::Network::NetworkSchema::ClassInfo *a3,
+        boost::shared_ptr<RBX::Network::CachedBitstream> *a4,
+        bool *a5)
+{
+  RBX::Network::Replicator::JoinDataItem::addInstance(this->__f_.__value_.joinDataItem, __arg, a3, a4, *a5);
+}
+
+
+// Address: 0x10f80d0 | Name: _ZNSt3__110__function6__funcIZN3RBX19HumanoidDescription21createFromAvatarFetchERKN5boost10shared_ptrIKNS4_9unordered13unordered_mapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS2_10Reflection7VariantENS4_4hashISD_EENS_8equal_toISD_EENSB_INS_4pairIKSD_SF_EEEEEEEEE3$_0NSB_IST_EEFvlNS2_12AssetService9AssetTypeEEEclEOlOSW_
+void __fastcall std::__function::__func<RBX::HumanoidDescription::createFromAvatarFetch(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const> const&)::$_0,std::allocator<RBX::HumanoidDescription::createFromAvatarFetch(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const> const&)::$_0>,void ()(long,RBX::AssetService::AssetType)>::operator()(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:160:69),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:160:69)>,void (long,RBX::AssetService::AssetType)> *this,
+        __int64 *__arg,
+        RBX::AssetService::AssetType *a3)
+{
+  RBX::HumanoidDescription::createAssetsFromFetch(*__arg, *a3, this->__f_.__value_.newInst->px);
+}
+
+
+// Address: 0x10f81a0 | Name: _ZNSt3__110__function6__funcIZN3RBX19HumanoidDescription21createFromOutfitFetchERKN5boost10shared_ptrIKNS4_9unordered13unordered_mapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS2_10Reflection7VariantENS4_4hashISD_EENS_8equal_toISD_EENSB_INS_4pairIKSD_SF_EEEEEEEEE3$_1NSB_IST_EEFvlNS2_12AssetService9AssetTypeEEEclEOlOSW_
+void __fastcall std::__function::__func<RBX::HumanoidDescription::createFromOutfitFetch(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const> const&)::$_1,std::allocator<RBX::HumanoidDescription::createFromOutfitFetch(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const> const&)::$_1>,void ()(long,RBX::AssetService::AssetType)>::operator()(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:188:65),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:188:65)>,void (long,RBX::AssetService::AssetType)> *this,
+        __int64 *__arg,
+        RBX::AssetService::AssetType *a3)
+{
+  RBX::HumanoidDescription::createAssetsFromFetch(*__arg, *a3, this->__f_.__value_.newInst->px);
+}
+
+
+// Address: 0x10f83a0 | Name: _ZNSt3__110__function6__funcIZN3RBX19HumanoidDescription38checkCommonCostumeAssetsAreTheSameTypeERKN5boost10shared_ptrIS3_EES8_E3$_3NS_9allocatorIS9_EEFvNS2_12AssetService9AssetTypeElEEclEOSD_Ol
+void __fastcall std::__function::__func<RBX::HumanoidDescription::checkCommonCostumeAssetsAreTheSameType(boost::shared_ptr<RBX::HumanoidDescription> const&,boost::shared_ptr<RBX::HumanoidDescription> const&)::$_3,std::allocator<RBX::HumanoidDescription::checkCommonCostumeAssetsAreTheSameType(boost::shared_ptr<RBX::HumanoidDescription> const&,boost::shared_ptr<RBX::HumanoidDescription> const&)::$_3>,void ()(RBX::AssetService::AssetType,long)>::operator()(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:319:40),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_humanoid_HumanoidDescription_cpp:319:40)>,void (RBX::AssetService::AssetType,long)> *this,
+        RBX::AssetService::AssetType *__arg,
+        __int64 *a3)
+{
+  __int64 v3; // r10
+  boost::unordered::unordered_map<long,RBX::AssetService::AssetType,boost::hash<long>,std::equal_to<long>,std::allocator<std::pair<const long,RBX::AssetService::AssetType> > > *allFromAssets; // rcx
+  size_t bucket_count; // r9
+  unsigned __int64 v6; // rdx
+  _QWORD *p_next; // rax
+  __int64 *v8; // rcx
+  RBX::AssetService::AssetType v9; // esi
+
+  v3 = *a3;
+  allFromAssets = this->__f_.__value_.allFromAssets;
+  bucket_count = allFromAssets->table_.bucket_count_;
+  v6 = *a3 % bucket_count;
+  if ( allFromAssets->table_.size_ )
+  {
+    p_next = &allFromAssets->table_.buckets_[v6].next_->next_;
+    if ( p_next )
+    {
+      v8 = (__int64 *)*p_next;
+      if ( *p_next )
+      {
+        v9 = *__arg;
+        do
+        {
+          if ( v8[1] == v3 )
+          {
+            if ( v8[2] == v3 )
+            {
+              if ( *((_DWORD *)v8 + 6) != v9 )
+                *this->__f_.__value_.allGood = 0;
+              return;
+            }
+          }
+          else if ( v8[1] % bucket_count != v6 )
+          {
+            return;
+          }
+          v8 = (__int64 *)*v8;
+        }
+        while ( v8 );
+      }
+    }
+  }
+}
+
+
+// Address: 0x110f4b0 | Name: _ZNSt3__110__function6__funcIPFmPKvmmP8_IO_FILEENS_9allocatorIS7_EES6_EclEOS3_OmSC_OS5_
+unsigned __int64 __fastcall std::__function::__func<unsigned long (*)(void const*,unsigned long,unsigned long,_IO_FILE *),std::allocator<unsigned long (*)(void const*,unsigned long,unsigned long,_IO_FILE *)>,unsigned long ()(void const*,unsigned long,unsigned long,_IO_FILE *)>::operator()(
+        std::__function::__func<unsigned long (*)(const void *,unsigned long,unsigned long,_IO_FILE *),std::allocator<unsigned long (*)(const void *,unsigned long,unsigned long,_IO_FILE *)>,unsigned long (const void *,unsigned long,unsigned long,_IO_FILE *)> *this,
+        const void **__arg,
+        unsigned __int64 *a3,
+        unsigned __int64 *a4,
+        _IO_FILE **a5)
+{
+  return this->__f_.__value_(*__arg, *a3, *a4, *a5);
+}
+
+
+// Address: 0x1110d00 | Name: _ZNSt3__110__function6__funcIPFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEERS7_ENS5_ISC_EESB_EclES9_SA_
+void __fastcall std::__function::__func<void (*)(std::string const&,std::string&),std::allocator<void (*)(std::string const&,std::string&)>,void ()(std::string const&,std::string&)>::operator()(
+        std::__function::__func<void (*)(const std::string &,std::string &),std::allocator<void (*)(const std::string &,std::string &)>,void (const std::string &,std::string &)> *this,
+        const std::string *__arg,
+        std::string *a3)
+{
+  this->__f_.__value_(__arg, a3);
+}
+
+
+// Address: 0x1110ed0 | Name: _ZNSt3__110__function6__funcIPFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES9_S9_RKN5boost9unordered13unordered_mapIS7_S7_NSA_4hashIS7_EENS_8equal_toIS7_EENS5_INS_4pairIS8_S7_EEEEEEENS5_ISO_EESN_EclES9_S9_S9_SM_
+void __fastcall std::__function::__func<void (*)(std::string const&,std::string const&,std::string const&,boost::unordered::unordered_map<std::string,std::string,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,std::string>>> const&),std::allocator<void (*)(std::string const&,std::string const&,std::string const&,boost::unordered::unordered_map<std::string,std::string,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,std::string>>> const&)>,void ()(std::string const&,std::string const&,std::string const&,boost::unordered::unordered_map<std::string,std::string,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,std::string>>> const&)>::operator()(
+        std::__function::__func<void (*)(const std::string &,const std::string &,const std::string &,const boost::unordered::unordered_map<std::string,std::string,boost::hash<std::string>,std::equal_to<std::string >,std::allocator<std::pair<const std::string,std::string > > > &),std::allocator<void (*)(const std::string &,const std::string &,const std::string &,const boost::unordered::unordered_map<std::string,std::string,boost::hash<std::string>,std::equal_to<std::string >,std::allocator<std::pair<const std::string,std::string > > > &)>,void (const std::string &,const std::string &,const std::string &,const boost::unordered::unordered_map<std::string,std::string,boost::hash<std::string>,std::equal_to<std::string >,std::allocator<std::pair<const std::string,std::string > > > &)> *this,
+        const std::string *__arg,
+        const std::string *a3,
+        const std::string *a4,
+        const boost::unordered::unordered_map<std::string,std::string,boost::hash<std::string>,std::equal_to<std::string >,std::allocator<std::pair<const std::string,std::string > > > *a5)
+{
+  this->__f_.__value_(__arg, a3, a4, a5);
+}
+
+
+// Address: 0x1110fc0 | Name: _ZNSt3__110__function6__funcIPFvRKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEibENS5_ISB_EESA_EclES9_OiOb
+void __fastcall std::__function::__func<void (*)(std::string const&,int,bool),std::allocator<void (*)(std::string const&,int,bool)>,void ()(std::string const&,int,bool)>::operator()(
+        std::__function::__func<void (*)(const std::string &,int,bool),std::allocator<void (*)(const std::string &,int,bool)>,void (const std::string &,int,bool)> *this,
+        const std::string *__arg,
+        int *a3,
+        bool *a4)
+{
+  this->__f_.__value_(__arg, *a3, *a4);
+}
+
+
+// Address: 0x11f5380 | Name: _ZNSt3__110__function6__funcIZN3RBX17OutfitFetchParser15parseAnimationsERKN5boost10shared_ptrIKNS4_9unordered13unordered_mapINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS2_10Reflection7VariantENS4_4hashISD_EENS_8equal_toISD_EENSB_INS_4pairIKSD_SF_EEEEEEEERlST_ST_ST_ST_ST_ST_E3$_0NSB_ISU_EEFvlNS2_12AssetService9AssetTypeEEEclEOlOSX_
+void __fastcall std::__function::__func<RBX::OutfitFetchParser::parseAnimations(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const> const&,long &,long &,long &,long &,long &,long &,long &)::$_0,std::allocator<RBX::OutfitFetchParser::parseAnimations(boost::shared_ptr<boost::unordered::unordered_map<std::string,RBX::Reflection::Variant,boost::hash<std::string>,std::equal_to<std::string>,std::allocator<std::pair<std::string const,RBX::Reflection::Variant>>> const> const&,long &,long &,long &,long &,long &,long &,long &)::$_0>,void ()(long,RBX::AssetService::AssetType)>::operator()(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65)>,void (long,RBX::AssetService::AssetType)> *this,
+        __int64 *__arg,
+        RBX::AssetService::AssetType *a3)
+{
+  std::__compressed_pair<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65)> > *p_assetIdClimb; // rdi
+
+  switch ( *a3 )
+  {
+    case RBX::AssetService::AssetType::CLIMB_ANIMATION:
+      p_assetIdClimb = (std::__compressed_pair<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65)> > *)&this->__f_.__value_.assetIdClimb;
+      goto LABEL_9;
+    case RBX::AssetService::AssetType::FALL_ANIMATION:
+      p_assetIdClimb = (std::__compressed_pair<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65)> > *)&this->__f_.__value_.assetIdFall;
+      goto LABEL_9;
+    case RBX::AssetService::AssetType::IDLE_ANIMATION:
+      p_assetIdClimb = (std::__compressed_pair<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65)> > *)&this->__f_.__value_.assetIdIdle;
+      goto LABEL_9;
+    case RBX::AssetService::AssetType::JUMP_ANIMATION:
+      p_assetIdClimb = (std::__compressed_pair<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65)> > *)&this->__f_.__value_.assetIdJump;
+      goto LABEL_9;
+    case RBX::AssetService::AssetType::RUN_ANIMATION:
+      p_assetIdClimb = (std::__compressed_pair<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65)> > *)&this->__f_.__value_.assetIdRun;
+      goto LABEL_9;
+    case RBX::AssetService::AssetType::SWIM_ANIMATION:
+      p_assetIdClimb = (std::__compressed_pair<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_OutfitFetchParser_cpp:28:65)> > *)&this->__f_.__value_.assetIdSwim;
+      goto LABEL_9;
+    case RBX::AssetService::AssetType::WALK_ANIMATION:
+      p_assetIdClimb = &this->__f_;
+LABEL_9:
+      *p_assetIdClimb->__value_.assetIdWalk = *__arg;
+      break;
+    default:
+      return;
+  }
+}
+
+
+// Address: 0x128ea00 | Name: _ZN3RBX14HttpStatistics4swapERS0_
+void __fastcall RBX::HttpStatistics::swap(RBX::HttpStatistics *this, RBX::HttpStatistics *rhs)
+{
+  double successDelays; // rax
+  double failureDelays; // rax
+  size_t successBytes; // rax
+  std::list<RBX::Analytics::InfluxDb::Points> *p_pendingPoints; // rax
+  unsigned __int64 value; // rcx
+  std::__list_node_base<RBX::Analytics::InfluxDb::Points,void *>::__link_pointer *p_next; // rdx
+  std::list<RBX::Analytics::InfluxDb::Points> *v8; // rcx
+  std::__list_node_base<RBX::Analytics::InfluxDb::Points,void *>::__link_pointer *v9; // rax
+  double lastReportTime; // rax
+  std::__list_imp<RBX::Analytics::InfluxDb::Points>::__node_base end; // [rsp+0h] [rbp-18h]
+  RBX::HttpStatistics::CacheStatistics cacheStatistics; // [rsp+0h] [rbp-18h]
+
+  successDelays = this->successDelays;
+  this->successDelays = rhs->successDelays;
+  rhs->successDelays = successDelays;
+  failureDelays = this->failureDelays;
+  this->failureDelays = rhs->failureDelays;
+  rhs->failureDelays = failureDelays;
+  LODWORD(failureDelays) = this->numSuccesses;
+  this->numSuccesses = rhs->numSuccesses;
+  rhs->numSuccesses = LODWORD(failureDelays);
+  LODWORD(failureDelays) = this->numFailures;
+  this->numFailures = rhs->numFailures;
+  rhs->numFailures = LODWORD(failureDelays);
+  LODWORD(failureDelays) = this->numDataStoreSuccesses;
+  this->numDataStoreSuccesses = rhs->numDataStoreSuccesses;
+  rhs->numDataStoreSuccesses = LODWORD(failureDelays);
+  LODWORD(failureDelays) = this->numDataStoreFailures;
+  this->numDataStoreFailures = rhs->numDataStoreFailures;
+  rhs->numDataStoreFailures = LODWORD(failureDelays);
+  LODWORD(failureDelays) = this->numMarketPlaceSuccesses;
+  this->numMarketPlaceSuccesses = rhs->numMarketPlaceSuccesses;
+  rhs->numMarketPlaceSuccesses = LODWORD(failureDelays);
+  LODWORD(failureDelays) = this->numMarketPlaceFailures;
+  this->numMarketPlaceFailures = rhs->numMarketPlaceFailures;
+  rhs->numMarketPlaceFailures = LODWORD(failureDelays);
+  successBytes = this->successBytes;
+  this->successBytes = rhs->successBytes;
+  rhs->successBytes = successBytes;
+  p_pendingPoints = &this->pendingPoints;
+  value = this->pendingPoints.__size_alloc_.__value_;
+  this->pendingPoints.__size_alloc_.__value_ = rhs->pendingPoints.__size_alloc_.__value_;
+  rhs->pendingPoints.__size_alloc_.__value_ = value;
+  end = this->pendingPoints.__end_;
+  this->pendingPoints.__end_ = rhs->pendingPoints.__end_;
+  rhs->pendingPoints.__end_ = end;
+  if ( this->pendingPoints.__size_alloc_.__value_ )
+  {
+    this->pendingPoints.__end_.__next_->__prev_ = &p_pendingPoints->__end_;
+    p_next = &this->pendingPoints.__end_.__prev_->__next_;
+  }
+  else
+  {
+    this->pendingPoints.__end_.__prev_ = &p_pendingPoints->__end_;
+    p_next = &this->pendingPoints.__end_.__next_;
+  }
+  v8 = &rhs->pendingPoints;
+  *p_next = &p_pendingPoints->__end_;
+  if ( rhs->pendingPoints.__size_alloc_.__value_ )
+  {
+    rhs->pendingPoints.__end_.__next_->__prev_ = &v8->__end_;
+    v9 = &rhs->pendingPoints.__end_.__prev_->__next_;
+  }
+  else
+  {
+    rhs->pendingPoints.__end_.__prev_ = &v8->__end_;
+    v9 = &rhs->pendingPoints.__end_.__next_;
+  }
+  *v9 = &v8->__end_;
+  lastReportTime = this->lastReportTime;
+  this->lastReportTime = rhs->lastReportTime;
+  rhs->lastReportTime = lastReportTime;
+  cacheStatistics = this->cacheStatistics;
+  this->cacheStatistics = rhs->cacheStatistics;
+  rhs->cacheStatistics = cacheStatistics;
+}
+
+
+// Address: 0x129e920 | Name: _ZNSt3__110__function6__funcIZN3RBX9HttpRetryC1ERKNS_6vectorIdNS_9allocatorIdEEEERKNS4_IiNS5_IiEEEEE3$_1NS5_ISE_EEFdRNS2_12HttpResponseEjEEclESH_Oj
+double __fastcall std::__function::__func<RBX::HttpRetry::HttpRetry(std::vector<double> const&,std::vector<int> const&)::$_1,std::allocator<RBX::HttpRetry::HttpRetry(std::vector<double> const&,std::vector<int> const&)::$_1>,double ()(RBX::HttpResponse &,unsigned int)>::operator()(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_HttpRequest_cpp:680:17),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_HttpRequest_cpp:680:17)>,double (RBX::HttpResponse &,unsigned int)> *this,
+        RBX::HttpResponse *__arg,
+        unsigned int *a3)
+{
+  unsigned __int64 v3; // rax
+  __int64 v4; // rcx
+  double result; // xmm0_8
+  int v6; // edx
+  _DWORD *v7; // rsi
+  _DWORD *v8; // rdi
+
+  v3 = *a3;
+  v4 = *((_QWORD *)this + 1);
+  result = -1.0;
+  if ( (*((_QWORD *)this + 2) - v4) >> 3 > v3 )
+  {
+    if ( *((_DWORD *)__arg + 32) )
+      return *(double *)(v4 + 8 * v3);
+    v6 = *((_DWORD *)__arg + 6);
+    if ( v6 > 499 || v6 == 408 )
+      return *(double *)(v4 + 8 * v3);
+    v7 = (_DWORD *)*((_QWORD *)this + 4);
+    v8 = (_DWORD *)*((_QWORD *)this + 5);
+    if ( v7 != v8 )
+    {
+      while ( *v7 != v6 )
+      {
+        if ( v8 == ++v7 )
+          return result;
+      }
+    }
+    if ( v7 != v8 )
+      return *(double *)(v4 + 8 * v3);
+  }
+  return result;
+}
+
+
+// Address: 0x161fdb0 | Name: _ZNSt3__110__function6__funcIPFvN3RBX13HttpErrorCodeERNS2_12HttpResponseEENS_9allocatorIS7_EES6_EclEOS3_S5_
+void __fastcall std::__function::__func<void (*)(RBX::HttpErrorCode,RBX::HttpResponse &),std::allocator<void (*)(RBX::HttpErrorCode,RBX::HttpResponse &)>,void ()(RBX::HttpErrorCode,RBX::HttpResponse &)>::operator()(
+        std::__function::__func<void (*)(RBX::HttpErrorCode,RBX::HttpResponse &),std::allocator<void (*)(RBX::HttpErrorCode,RBX::HttpResponse &)>,void (RBX::HttpErrorCode,RBX::HttpResponse &)> *this,
+        RBX::HttpErrorCode *__arg,
+        RBX::HttpResponse *a3)
+{
+  this->__f_.__value_(*__arg, a3);
+}
+
+
+// Address: 0x22abe90 | Name: _ZN4webm10WebmParser4SwapEPS0_
+void __fastcall webm::WebmParser::Swap(webm::WebmParser *this, webm::WebmParser *other)
+{
+  webm::WebmParser::DocumentParser *value; // rax
+
+  value = this->parser_.__ptr_.__value_;
+  this->parser_.__ptr_.__value_ = other->parser_.__ptr_.__value_;
+  other->parser_.__ptr_.__value_ = value;
+  LODWORD(value) = this->parsing_status_.code;
+  this->parsing_status_.code = other->parsing_status_.code;
+  other->parsing_status_.code = (int)value;
+}
+
+
+// Address: 0x22abeb0 | Name: _ZN4webm4swapERNS_10WebmParserES1_
+void __fastcall webm::swap(webm::WebmParser *left, webm::WebmParser *right)
+{
+  webm::WebmParser::DocumentParser *value; // rax
+
+  value = left->parser_.__ptr_.__value_;
+  left->parser_.__ptr_.__value_ = right->parser_.__ptr_.__value_;
+  right->parser_.__ptr_.__value_ = value;
+  LODWORD(value) = left->parsing_status_.code;
+  left->parsing_status_.code = right->parsing_status_.code;
+  right->parsing_status_.code = (int)value;
+}
+
+
+// Address: 0x25ddef0 | Name: _ZNSt3__110__function6__funcIZN3web3uri18encode_data_stringERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEE3$_2NS7_ISC_EEFbiEEclEOi
+bool __fastcall std::__function::__func<web::uri::encode_data_string(std::string const&)::$_2,std::allocator<web::uri::encode_data_string(std::string const&)::$_2>,bool ()(int)>::operator()(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:156:34),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:156:34)>,bool (int)> *this,
+        int *__arg)
+{
+  int v2; // ecx
+  bool result; // al
+
+  v2 = *__arg;
+  result = 0;
+  if ( (unsigned __int8)(*__arg - 48) >= 0xAu && (unsigned __int8)((v2 & 0xDF) - 65) >= 0x1Au )
+  {
+    result = 0;
+    if ( (unsigned int)(v2 - 45) >= 2 && v2 != 95 )
+      return v2 != 126;
+  }
+  return result;
+}
+
+
+// Address: 0x25de340 | Name: _ZNSt3__110__function6__funcIZN3web3uri10encode_uriERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS3_10components9componentEE3$_8NS7_ISE_EEFbiEEclEOi
+bool __fastcall std::__function::__func<web::uri::encode_uri(std::string const&,web::uri::components::component)::$_8,std::allocator<web::uri::encode_uri(std::string const&,web::uri::components::component)::$_8>,bool ()(int)>::operator()(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:201:38),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_uri_uri_cpp:201:38)>,bool (int)> *this,
+        int *__arg)
+{
+  int v2; // ecx
+  bool result; // al
+
+  v2 = *__arg;
+  result = 0;
+  if ( (unsigned __int8)(*__arg - 48) >= 0xAu && (unsigned __int8)((v2 & 0xDF) - 65) >= 0x1Au )
+  {
+    result = 0;
+    switch ( v2 )
+    {
+      case '!':
+      case '#':
+      case '$':
+      case '&':
+      case '\'':
+      case '(':
+      case ')':
+      case '*':
+      case '+':
+      case ',':
+      case '-':
+      case '.':
+      case '/':
+      case ':':
+      case ';':
+      case '=':
+      case '?':
+      case '@':
+      case '[':
+      case ']':
+      case '_':
+      case '~':
+        return result;
+      default:
+        result = 1;
+        break;
+    }
+  }
+  return result;
+}
+
+

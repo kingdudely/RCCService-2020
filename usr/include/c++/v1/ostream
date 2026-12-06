@@ -1,0 +1,47 @@
+// Address: 0xd9db70 | Name: _ZNSt3__124__put_character_sequenceIcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m
+std::ostream *__fastcall std::__put_character_sequence<char,std::char_traits<char>>(
+        std::ostream *__os,
+        const char *__str,
+        size_t __len)
+{
+  char *v4; // r12
+  std::ostreambuf_iterator<char> v5; // r13
+  int v6; // ebp
+  int v7; // eax
+  __int64 v8; // rax
+  const char *v9; // r14
+  const char *v10; // rdx
+  char v12; // [rsp+Fh] [rbp-49h]
+  std::locale v13; // [rsp+10h] [rbp-48h] BYREF
+  _BYTE v14[64]; // [rsp+18h] [rbp-40h] BYREF
+
+  std::ostream::sentry::sentry(v14, __os);
+  if ( v14[0] )
+  {
+    v4 = (char *)__os + *(_QWORD *)(*(_QWORD *)__os - 24LL);
+    v5.__sbuf_ = (std::ostreambuf_iterator<char>::streambuf_type *)*((_QWORD *)v4 + 5);
+    v6 = *((_DWORD *)v4 + 2);
+    v7 = *((_DWORD *)v4 + 36);
+    if ( v7 == -1 )
+    {
+      std::ios_base::getloc((std::ios_base *)&v13);
+      v8 = std::locale::use_facet(&v13, &std::ctype<char>::id);
+      v12 = (*(__int64 (__fastcall **)(__int64, __int64))(*(_QWORD *)v8 + 56LL))(v8, 32);
+      std::locale::~locale(&v13);
+      LOBYTE(v7) = v12;
+      *((_DWORD *)v4 + 36) = v12;
+    }
+    v9 = &__str[__len];
+    v10 = __str;
+    if ( (v6 & 0xB0) == 0x20 )
+      v10 = v9;
+    if ( !std::__pad_and_output<char,std::char_traits<char>>(v5, __str, v10, v9, (std::ios_base *)v4, v7).__sbuf_ )
+      std::ios_base::clear(
+        (std::ostream *)((char *)__os + *(_QWORD *)(*(_QWORD *)__os - 24LL)),
+        *(_DWORD *)((char *)__os + *(_QWORD *)(*(_QWORD *)__os - 24LL) + 32) | 5);
+  }
+  std::ostream::sentry::~sentry(v14);
+  return __os;
+}
+
+

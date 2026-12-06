@@ -1,0 +1,67 @@
+// Address: 0x1652120 | Name: _ZN3RBX11CommonVerbsD2Ev
+void __fastcall RBX::CommonVerbs::~CommonVerbs(RBX::CommonVerbs *this)
+{
+  RBX::RunStateVerb::~RunStateVerb(&this->hammerToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->cloneToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->grabToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->gameToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->dropperToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->materialToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->fillToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->lockToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->anchorToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->smoothNoOutlinesToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->oscillateMotorToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->leftMotorToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->rightMotorToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->hingeToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->universalToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->inletToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->studsToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->weldToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->glueToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->flatToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->resizeToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->advScaleToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->advArrowToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->advRotateToolVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->advMoveToolVerb);
+  RBX::Verb::~Verb(&this->setGridSizeToSixteenVerb);
+  RBX::Verb::~Verb(&this->setGridSizeToFourVerb);
+  RBX::Verb::~Verb(&this->setGridSizeToTwoVerb);
+  RBX::Verb::~Verb(&this->setDragGridToOffVerb);
+  RBX::Verb::~Verb(&this->setDragGridToOneFifthVerb);
+  RBX::Verb::~Verb(&this->setDragGridToOneVerb);
+  RBX::Verb::~Verb(&this->turnOnManualJointCreationVerb);
+  RBX::Verb::~Verb(&this->joinCommand);
+  RBX::Verb::~Verb(&this->summaryStatsCommand);
+  RBX::Verb::~Verb(&this->physicsStatsCommand);
+  RBX::Verb::~Verb(&this->networkStatsCommand);
+  RBX::Verb::~Verb(&this->engineStatsCommand);
+  RBX::Verb::~Verb(&this->renderStatsCommand);
+  RBX::Verb::~Verb(&this->statsCommand);
+  RBX::Verb::~Verb(&this->firstPersonCommand);
+  RBX::RunStateVerb::~RunStateVerb(&this->resetCommand);
+  RBX::RunStateVerb::~RunStateVerb(&this->stopCommand);
+  RBX::RunStateVerb::~RunStateVerb(&this->runCommand);
+  RBX::EditSelectionVerb::~EditSelectionVerb(&this->tiltSelectionVerb);
+  RBX::EditSelectionVerb::~EditSelectionVerb(&this->rotateSelectionVerb);
+  RBX::EditSelectionVerb::~EditSelectionVerb(&this->moveDownSelectionVerb);
+  RBX::EditSelectionVerb::~EditSelectionVerb(&this->moveUpBrickVerb);
+  RBX::EditSelectionVerb::~EditSelectionVerb(&this->moveUpPlateVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->allCanSelectCommand);
+  RBX::EditSelectionVerb::~EditSelectionVerb(&this->canNotSelectCommand);
+  RBX::EditSelectionVerb::~EditSelectionVerb(&this->canCollideVerb);
+  RBX::EditSelectionVerb::~EditSelectionVerb(&this->translucentVerb);
+  RBX::EditSelectionVerb::~EditSelectionVerb(&this->anchorVerb);
+  RBX::EditSelectionVerb::~EditSelectionVerb(&this->materialVerb);
+  RBX::EditSelectionVerb::~EditSelectionVerb(&this->colorVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->unlockAllVerb);
+  RBX::EditSelectionVerb::~EditSelectionVerb(&this->snapSelectionVerb);
+  RBX::EditSelectionVerb::~EditSelectionVerb(&this->selectChildrenVerb);
+  RBX::RunStateVerb::~RunStateVerb(&this->selectAllCommand);
+  RBX::EditSelectionVerb::~EditSelectionVerb(&this->deleteSelectionVerb);
+  RBX::EditSelectionVerb::~EditSelectionVerb(&this->playDeleteSelectionVerb);
+}
+
+

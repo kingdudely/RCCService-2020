@@ -1,0 +1,63 @@
+// Address: 0x15cf140 | Name: _ZNSt3__117__call_once_proxyINS_5tupleIJOZN3RBX10AppStorage11getInstanceEvE3$_0EEEEEvPv
+void __fastcall std::__call_once_proxy<std::tuple<RBX::AppStorage::getInstance(void)::$_0 &&>>(void *__vp)
+{
+  boost::shared_ptr<RBX::AppStorage> v1; // xmm0
+  boost::detail::sp_counted_base *pi; // rbx
+  volatile signed __int32 *v3; // rbx
+  RBX::AppStorage::SecretParam args; // [rsp+8h] [rbp-30h] BYREF
+  RBX::LocalStorage *v5[2]; // [rsp+10h] [rbp-28h]
+
+  boost::make_shared<RBX::AppStorage,RBX::AppStorage::SecretParam>(&args);
+  RBX::LocalStorage::load(v5[0]);
+  v1 = *(boost::shared_ptr<RBX::AppStorage> *)v5;
+  *(_OWORD *)v5 = 0;
+  pi = stru_2A30A70.pn.pi_;
+  stru_2A30A70 = v1;
+  if ( pi )
+  {
+    if ( !_InterlockedSub(&pi->use_count_, 1u) )
+    {
+      (*((void (__fastcall **)(boost::detail::sp_counted_base *))pi->_vptr$sp_counted_base + 2))(pi);
+      if ( !_InterlockedSub(&pi->weak_count_, 1u) )
+        (*((void (__fastcall **)(boost::detail::sp_counted_base *))pi->_vptr$sp_counted_base + 3))(pi);
+    }
+  }
+  v3 = (volatile signed __int32 *)v5[1];
+  if ( v5[1] && !_InterlockedSub((volatile signed __int32 *)v5[1] + 2, 1u) )
+  {
+    (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v3 + 16LL))(v3);
+    if ( !_InterlockedSub(v3 + 3, 1u) )
+      (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v3 + 24LL))(v3);
+  }
+}
+
+
+// Address: 0x25e27e0 | Name: _ZNSt3__117__call_once_proxyINS_5tupleIJOZN7utility7details22scoped_c_thread_locale8c_localeEvE3$_1EEEEEvPv
+void __fastcall std::__call_once_proxy<std::tuple<utility::details::scoped_c_thread_locale::c_locale(void)::$_1 &&>>(
+        void *__vp)
+{
+  _QWORD *v1; // rbx
+  __locale_t v2; // rax
+  __int64 v3; // rdi
+  std::runtime_error *exception; // rbx
+
+  v1 = operator new(8u);
+  v2 = newlocale(6, "C", 0);
+  *v1 = v2;
+  if ( !v2 )
+  {
+    exception = (std::runtime_error *)__cxa_allocate_exception(0x10u);
+    std::runtime_error::runtime_error(exception, "Unable to create 'C' locale.");
+    __cxa_throw(
+      exception,
+      (struct type_info *)&`typeinfo for'std::runtime_error,
+      (void (*)(void *))&std::runtime_error::~runtime_error);
+  }
+  v3 = xmmword_2B12760;
+  *(_QWORD *)&xmmword_2B12760 = v1;
+  if ( v3 )
+    (*((void (__fastcall **)(__int64))&xmmword_2B12760 + 1))(v3);
+  *((_QWORD *)&xmmword_2B12760 + 1) = utility::details::scoped_c_thread_locale::c_locale(void)::$_1::operator() const(void)::{lambda(__locale_struct **)#1}::__invoke;
+}
+
+

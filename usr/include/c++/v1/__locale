@@ -1,0 +1,42 @@
+// Address: 0xe5b4d0 | Name: _ZNKSt3__17codecvtIwc11__mbstate_tE2inERS1_PKcS5_RS5_PwS7_RS7_
+std::codecvt_base::result __fastcall std::codecvt<wchar_t,char,__mbstate_t>::in(
+        const std::codecvt<wchar_t,char,__mbstate_t> *this,
+        std::codecvt<wchar_t,char,__mbstate_t>::state_type *__st,
+        const std::codecvt<wchar_t,char,__mbstate_t>::extern_type *__frm,
+        const std::codecvt<wchar_t,char,__mbstate_t>::extern_type *__frm_end,
+        const std::codecvt<wchar_t,char,__mbstate_t>::extern_type **__frm_nxt,
+        std::codecvt<wchar_t,char,__mbstate_t>::intern_type *__to,
+        std::codecvt<wchar_t,char,__mbstate_t>::intern_type *__to_end,
+        std::codecvt<wchar_t,char,__mbstate_t>::intern_type **__to_nxt)
+{
+  return (*(std::codecvt_base::result (__fastcall **)(const std::codecvt<wchar_t,char,__mbstate_t> *, std::codecvt<wchar_t,char,__mbstate_t>::state_type *, const std::codecvt<wchar_t,char,__mbstate_t>::extern_type *, const std::codecvt<wchar_t,char,__mbstate_t>::extern_type *, const std::codecvt<wchar_t,char,__mbstate_t>::extern_type **, std::codecvt<wchar_t,char,__mbstate_t>::intern_type *))(*(_QWORD *)this + 32LL))(
+           this,
+           __st,
+           __frm,
+           __frm_end,
+           __frm_nxt,
+           __to);
+}
+
+
+// Address: 0xe5b670 | Name: _ZNKSt3__17codecvtIwc11__mbstate_tE3outERS1_PKwS5_RS5_PcS7_RS7_
+std::codecvt_base::result __fastcall std::codecvt<wchar_t,char,__mbstate_t>::out(
+        const std::codecvt<wchar_t,char,__mbstate_t> *this,
+        std::codecvt<wchar_t,char,__mbstate_t>::state_type *__st,
+        const std::codecvt<wchar_t,char,__mbstate_t>::intern_type *__frm,
+        const std::codecvt<wchar_t,char,__mbstate_t>::intern_type *__frm_end,
+        const std::codecvt<wchar_t,char,__mbstate_t>::intern_type **__frm_nxt,
+        std::codecvt<wchar_t,char,__mbstate_t>::extern_type *__to,
+        std::codecvt<wchar_t,char,__mbstate_t>::extern_type *__to_end,
+        std::codecvt<wchar_t,char,__mbstate_t>::extern_type **__to_nxt)
+{
+  return (*(std::codecvt_base::result (__fastcall **)(const std::codecvt<wchar_t,char,__mbstate_t> *, std::codecvt<wchar_t,char,__mbstate_t>::state_type *, const std::codecvt<wchar_t,char,__mbstate_t>::intern_type *, const std::codecvt<wchar_t,char,__mbstate_t>::intern_type *, const std::codecvt<wchar_t,char,__mbstate_t>::intern_type **, std::codecvt<wchar_t,char,__mbstate_t>::extern_type *))(*(_QWORD *)this + 24LL))(
+           this,
+           __st,
+           __frm,
+           __frm_end,
+           __frm_nxt,
+           __to);
+}
+
+

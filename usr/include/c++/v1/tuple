@@ -1,0 +1,289 @@
+// Address: 0x1b6f0e0 | Name: _ZNSt3__112__tuple_implINS_15__tuple_indicesIJLm0ELm1ELm2ELm3EEEEJN5boost10shared_ptrIN3RBX8InstanceEEENS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS5_10Reflection7VariantES7_EED2Ev
+void __fastcall std::__tuple_impl<std::__tuple_indices<0ul,1ul,2ul,3ul>,boost::shared_ptr<RBX::Instance>,std::string,RBX::Reflection::Variant,boost::shared_ptr<RBX::Instance>>::~__tuple_impl(
+        std::__tuple_impl<std::__tuple_indices<0,1,2,3>,boost::shared_ptr<RBX::Instance>,std::string,RBX::Reflection::Variant,boost::shared_ptr<RBX::Instance> > *this)
+{
+  volatile signed __int32 *v1; // rbx
+  __int64 v2; // rax
+  volatile signed __int32 *v3; // rbx
+
+  v1 = (volatile signed __int32 *)*((_QWORD *)this + 20);
+  if ( v1 )
+  {
+    if ( !_InterlockedSub(v1 + 2, 1u) )
+    {
+      (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v1 + 16LL))(v1);
+      if ( !_InterlockedSub(v1 + 3, 1u) )
+        (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v1 + 24LL))(v1);
+    }
+  }
+  v2 = *((_QWORD *)this + 6);
+  if ( v2 )
+    (*(void (__fastcall **)(char *))(v2 + 16))((char *)this + 56);
+  if ( (*((_BYTE *)this + 16) & 1) != 0 )
+    operator delete(*((void **)this + 4));
+  v3 = (volatile signed __int32 *)*((_QWORD *)this + 1);
+  if ( v3 && !_InterlockedSub(v3 + 2, 1u) )
+  {
+    (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v3 + 16LL))(v3);
+    if ( !_InterlockedSub(v3 + 3, 1u) )
+      (*(void (__fastcall **)(volatile signed __int32 *))(*(_QWORD *)v3 + 24LL))(v3);
+  }
+}
+
+
+// Address: 0x2608020 | Name: _ZNSt3__112__tuple_implINS_15__tuple_indicesIJLm0ELm1ELm2ELm3EEEEJNS_10shared_ptrIN11websocketpp9transport4asio10connectionINS4_6config15asio_tls_client16transport_configEEEEENS3_IN5boost4asio20basic_deadline_timerINSD_10posix_time5ptimeENSE_11time_traitsISH_EENSE_22deadline_timer_serviceISH_SJ_EEEEEENS_8functionIFvRKNS_10error_codeEEEENS_12placeholders4__phILi1EEEEEC2ERKSX_
+void __fastcall std::__tuple_impl<std::__tuple_indices<0ul,1ul,2ul,3ul>,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config>>,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>>>>,std::function<void ()(std::error_code const&)>,std::placeholders::__ph<1>>::__tuple_impl(
+        std::__tuple_impl<std::__tuple_indices<0,1,2,3>,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,std::function<void (const std::error_code &)>,std::placeholders::__ph<1> > *this,
+        const std::__tuple_impl<std::__tuple_indices<0,1,2,3>,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,std::function<void (const std::error_code &)>,std::placeholders::__ph<1> > *a2)
+{
+  volatile signed __int64 *cntrl; // rax
+  volatile signed __int64 *v4; // rax
+  std::function<void (const std::error_code &)>::__base *f; // rdi
+
+  this->std::__1::__tuple_leaf<0,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,false>::__value_.__ptr_ = a2->std::__1::__tuple_leaf<0,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,false>::__value_.__ptr_;
+  cntrl = (volatile signed __int64 *)a2->std::__1::__tuple_leaf<0,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,false>::__value_.__cntrl_;
+  this->std::__1::__tuple_leaf<0,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,false>::__value_.__cntrl_ = (std::__shared_weak_count *)cntrl;
+  if ( cntrl )
+    _InterlockedAdd64(cntrl + 1, 1u);
+  this->std::__1::__tuple_leaf<1,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__ptr_ = a2->std::__1::__tuple_leaf<1,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__ptr_;
+  v4 = (volatile signed __int64 *)a2->std::__1::__tuple_leaf<1,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__cntrl_;
+  this->std::__1::__tuple_leaf<1,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__cntrl_ = (std::__shared_weak_count *)v4;
+  if ( v4 )
+    _InterlockedAdd64(v4 + 1, 1u);
+  f = a2->std::__1::__tuple_leaf<2,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_;
+  if ( f )
+  {
+    if ( &a2->std::__tuple_leaf<2,std::function<void (const std::error_code &)>,false> == (std::__tuple_leaf<2,std::function<void (const std::error_code &)>,false> *)f )
+    {
+      this->std::__1::__tuple_leaf<2,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = (std::function<void (const std::error_code &)>::__base *)&this->std::__tuple_leaf<2,std::function<void (const std::error_code &)>,false>;
+      (*((void (__fastcall **)(std::function<void (const std::error_code &)>::__base *, std::__tuple_leaf<2,std::function<void (const std::error_code &)>,false> *))a2->std::__1::__tuple_leaf<2,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_->_vptr$__base
+       + 3))(
+        a2->std::__1::__tuple_leaf<2,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_,
+        &this->std::__tuple_leaf<2,std::function<void (const std::error_code &)>,false>);
+    }
+    else
+    {
+      this->std::__1::__tuple_leaf<2,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = (std::function<void (const std::error_code &)>::__base *)(*((__int64 (__fastcall **)(std::function<void (const std::error_code &)>::__base *))f->_vptr$__base + 2))(f);
+    }
+  }
+  else
+  {
+    this->std::__1::__tuple_leaf<2,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = 0;
+  }
+}
+
+
+// Address: 0x2622c10 | Name: _ZNSt3__112__tuple_implINS_15__tuple_indicesIJLm0ELm1ELm2ELm3ELm4ELm5EEEEJPN11websocketpp9transport4asio8endpointINS3_6config15asio_tls_client16transport_configEEENS_10shared_ptrINS5_10connectionIS9_EEEENSC_IN5boost4asio20basic_deadline_timerINSG_10posix_time5ptimeENSH_11time_traitsISK_EENSH_22deadline_timer_serviceISK_SM_EEEEEENS_8functionIFvRKNS_10error_codeEEEENS_12placeholders4__phILi1EEENSY_ILi2EEEEEC2ERKS11_
+void __fastcall std::__tuple_impl<std::__tuple_indices<0ul,1ul,2ul,3ul,4ul,5ul>,websocketpp::transport::asio::endpoint<websocketpp::config::asio_tls_client::transport_config> *,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config>>,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>>>>,std::function<void ()(std::error_code const&)>,std::placeholders::__ph<1>,std::placeholders::__ph<2>>::__tuple_impl(
+        std::__tuple_impl<std::__tuple_indices<0,1,2,3,4,5>,websocketpp::transport::asio::endpoint<websocketpp::config::asio_tls_client::transport_config> *,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,std::function<void (const std::error_code &)>,std::placeholders::__ph<1>,std::placeholders::__ph<2> > *this,
+        const std::__tuple_impl<std::__tuple_indices<0,1,2,3,4,5>,websocketpp::transport::asio::endpoint<websocketpp::config::asio_tls_client::transport_config> *,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,std::function<void (const std::error_code &)>,std::placeholders::__ph<1>,std::placeholders::__ph<2> > *a2)
+{
+  volatile signed __int64 *cntrl; // rax
+  volatile signed __int64 *v4; // rax
+  std::function<void (const std::error_code &)>::__base *f; // rdi
+
+  this->std::__1::__tuple_leaf<0,websocketpp::transport::asio::endpoint<websocketpp::config::asio_tls_client::transport_config> *,false>::__value_ = a2->std::__1::__tuple_leaf<0,websocketpp::transport::asio::endpoint<websocketpp::config::asio_tls_client::transport_config> *,false>::__value_;
+  this->std::__1::__tuple_leaf<1,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,false>::__value_.__ptr_ = a2->std::__1::__tuple_leaf<1,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,false>::__value_.__ptr_;
+  cntrl = (volatile signed __int64 *)a2->std::__1::__tuple_leaf<1,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,false>::__value_.__cntrl_;
+  this->std::__1::__tuple_leaf<1,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,false>::__value_.__cntrl_ = (std::__shared_weak_count *)cntrl;
+  if ( cntrl )
+    _InterlockedAdd64(cntrl + 1, 1u);
+  this->std::__1::__tuple_leaf<2,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__ptr_ = a2->std::__1::__tuple_leaf<2,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__ptr_;
+  v4 = (volatile signed __int64 *)a2->std::__1::__tuple_leaf<2,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__cntrl_;
+  this->std::__1::__tuple_leaf<2,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__cntrl_ = (std::__shared_weak_count *)v4;
+  if ( v4 )
+    _InterlockedAdd64(v4 + 1, 1u);
+  f = a2->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_;
+  if ( f )
+  {
+    if ( &a2->std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false> == (std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false> *)f )
+    {
+      this->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = (std::function<void (const std::error_code &)>::__base *)&this->std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false>;
+      (*((void (__fastcall **)(std::function<void (const std::error_code &)>::__base *, std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false> *))a2->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_->_vptr$__base
+       + 3))(
+        a2->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_,
+        &this->std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false>);
+    }
+    else
+    {
+      this->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = (std::function<void (const std::error_code &)>::__base *)(*((__int64 (__fastcall **)(std::function<void (const std::error_code &)>::__base *))f->_vptr$__base + 2))(f);
+    }
+  }
+  else
+  {
+    this->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = 0;
+  }
+}
+
+
+// Address: 0x2623cb0 | Name: _ZNSt3__112__tuple_implINS_15__tuple_indicesIJLm0ELm1ELm2ELm3ELm4EEEEJPN11websocketpp9transport4asio8endpointINS3_6config15asio_tls_client16transport_configEEENS_10shared_ptrINS5_10connectionIS9_EEEENSC_IN5boost4asio20basic_deadline_timerINSG_10posix_time5ptimeENSH_11time_traitsISK_EENSH_22deadline_timer_serviceISK_SM_EEEEEENS_8functionIFvRKNS_10error_codeEEEENS_12placeholders4__phILi1EEEEEC2ERKS10_
+void __fastcall std::__tuple_impl<std::__tuple_indices<0ul,1ul,2ul,3ul,4ul>,websocketpp::transport::asio::endpoint<websocketpp::config::asio_tls_client::transport_config> *,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config>>,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>>>>,std::function<void ()(std::error_code const&)>,std::placeholders::__ph<1>>::__tuple_impl(
+        std::__tuple_impl<std::__tuple_indices<0,1,2,3,4>,websocketpp::transport::asio::endpoint<websocketpp::config::asio_tls_client::transport_config> *,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,std::function<void (const std::error_code &)>,std::placeholders::__ph<1> > *this,
+        const std::__tuple_impl<std::__tuple_indices<0,1,2,3,4>,websocketpp::transport::asio::endpoint<websocketpp::config::asio_tls_client::transport_config> *,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,std::function<void (const std::error_code &)>,std::placeholders::__ph<1> > *a2)
+{
+  volatile signed __int64 *cntrl; // rax
+  volatile signed __int64 *v4; // rax
+  std::function<void (const std::error_code &)>::__base *f; // rdi
+
+  this->std::__1::__tuple_leaf<0,websocketpp::transport::asio::endpoint<websocketpp::config::asio_tls_client::transport_config> *,false>::__value_ = a2->std::__1::__tuple_leaf<0,websocketpp::transport::asio::endpoint<websocketpp::config::asio_tls_client::transport_config> *,false>::__value_;
+  this->std::__1::__tuple_leaf<1,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,false>::__value_.__ptr_ = a2->std::__1::__tuple_leaf<1,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,false>::__value_.__ptr_;
+  cntrl = (volatile signed __int64 *)a2->std::__1::__tuple_leaf<1,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,false>::__value_.__cntrl_;
+  this->std::__1::__tuple_leaf<1,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_tls_client::transport_config> >,false>::__value_.__cntrl_ = (std::__shared_weak_count *)cntrl;
+  if ( cntrl )
+    _InterlockedAdd64(cntrl + 1, 1u);
+  this->std::__1::__tuple_leaf<2,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__ptr_ = a2->std::__1::__tuple_leaf<2,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__ptr_;
+  v4 = (volatile signed __int64 *)a2->std::__1::__tuple_leaf<2,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__cntrl_;
+  this->std::__1::__tuple_leaf<2,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__cntrl_ = (std::__shared_weak_count *)v4;
+  if ( v4 )
+    _InterlockedAdd64(v4 + 1, 1u);
+  f = a2->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_;
+  if ( f )
+  {
+    if ( &a2->std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false> == (std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false> *)f )
+    {
+      this->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = (std::function<void (const std::error_code &)>::__base *)&this->std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false>;
+      (*((void (__fastcall **)(std::function<void (const std::error_code &)>::__base *, std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false> *))a2->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_->_vptr$__base
+       + 3))(
+        a2->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_,
+        &this->std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false>);
+    }
+    else
+    {
+      this->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = (std::function<void (const std::error_code &)>::__base *)(*((__int64 (__fastcall **)(std::function<void (const std::error_code &)>::__base *))f->_vptr$__base + 2))(f);
+    }
+  }
+  else
+  {
+    this->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = 0;
+  }
+}
+
+
+// Address: 0x2658280 | Name: _ZNSt3__112__tuple_implINS_15__tuple_indicesIJLm0ELm1ELm2ELm3EEEEJNS_10shared_ptrIN11websocketpp9transport4asio10connectionINS4_6config11asio_client16transport_configEEEEENS3_IN5boost4asio20basic_deadline_timerINSD_10posix_time5ptimeENSE_11time_traitsISH_EENSE_22deadline_timer_serviceISH_SJ_EEEEEENS_8functionIFvRKNS_10error_codeEEEENS_12placeholders4__phILi1EEEEEC2ERKSX_
+void __fastcall std::__tuple_impl<std::__tuple_indices<0ul,1ul,2ul,3ul>,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config>>,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>>>>,std::function<void ()(std::error_code const&)>,std::placeholders::__ph<1>>::__tuple_impl(
+        std::__tuple_impl<std::__tuple_indices<0,1,2,3>,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,std::function<void (const std::error_code &)>,std::placeholders::__ph<1> > *this,
+        const std::__tuple_impl<std::__tuple_indices<0,1,2,3>,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,std::function<void (const std::error_code &)>,std::placeholders::__ph<1> > *a2)
+{
+  volatile signed __int64 *cntrl; // rax
+  volatile signed __int64 *v4; // rax
+  std::function<void (const std::error_code &)>::__base *f; // rdi
+
+  this->std::__1::__tuple_leaf<0,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,false>::__value_.__ptr_ = a2->std::__1::__tuple_leaf<0,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,false>::__value_.__ptr_;
+  cntrl = (volatile signed __int64 *)a2->std::__1::__tuple_leaf<0,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,false>::__value_.__cntrl_;
+  this->std::__1::__tuple_leaf<0,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,false>::__value_.__cntrl_ = (std::__shared_weak_count *)cntrl;
+  if ( cntrl )
+    _InterlockedAdd64(cntrl + 1, 1u);
+  this->std::__1::__tuple_leaf<1,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__ptr_ = a2->std::__1::__tuple_leaf<1,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__ptr_;
+  v4 = (volatile signed __int64 *)a2->std::__1::__tuple_leaf<1,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__cntrl_;
+  this->std::__1::__tuple_leaf<1,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__cntrl_ = (std::__shared_weak_count *)v4;
+  if ( v4 )
+    _InterlockedAdd64(v4 + 1, 1u);
+  f = a2->std::__1::__tuple_leaf<2,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_;
+  if ( f )
+  {
+    if ( &a2->std::__tuple_leaf<2,std::function<void (const std::error_code &)>,false> == (std::__tuple_leaf<2,std::function<void (const std::error_code &)>,false> *)f )
+    {
+      this->std::__1::__tuple_leaf<2,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = (std::function<void (const std::error_code &)>::__base *)&this->std::__tuple_leaf<2,std::function<void (const std::error_code &)>,false>;
+      (*((void (__fastcall **)(std::function<void (const std::error_code &)>::__base *, std::__tuple_leaf<2,std::function<void (const std::error_code &)>,false> *))a2->std::__1::__tuple_leaf<2,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_->_vptr$__base
+       + 3))(
+        a2->std::__1::__tuple_leaf<2,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_,
+        &this->std::__tuple_leaf<2,std::function<void (const std::error_code &)>,false>);
+    }
+    else
+    {
+      this->std::__1::__tuple_leaf<2,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = (std::function<void (const std::error_code &)>::__base *)(*((__int64 (__fastcall **)(std::function<void (const std::error_code &)>::__base *))f->_vptr$__base + 2))(f);
+    }
+  }
+  else
+  {
+    this->std::__1::__tuple_leaf<2,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = 0;
+  }
+}
+
+
+// Address: 0x26650c0 | Name: _ZNSt3__112__tuple_implINS_15__tuple_indicesIJLm0ELm1ELm2ELm3ELm4ELm5EEEEJPN11websocketpp9transport4asio8endpointINS3_6config11asio_client16transport_configEEENS_10shared_ptrINS5_10connectionIS9_EEEENSC_IN5boost4asio20basic_deadline_timerINSG_10posix_time5ptimeENSH_11time_traitsISK_EENSH_22deadline_timer_serviceISK_SM_EEEEEENS_8functionIFvRKNS_10error_codeEEEENS_12placeholders4__phILi1EEENSY_ILi2EEEEEC2ERKS11_
+void __fastcall std::__tuple_impl<std::__tuple_indices<0ul,1ul,2ul,3ul,4ul,5ul>,websocketpp::transport::asio::endpoint<websocketpp::config::asio_client::transport_config> *,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config>>,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>>>>,std::function<void ()(std::error_code const&)>,std::placeholders::__ph<1>,std::placeholders::__ph<2>>::__tuple_impl(
+        std::__tuple_impl<std::__tuple_indices<0,1,2,3,4,5>,websocketpp::transport::asio::endpoint<websocketpp::config::asio_client::transport_config> *,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,std::function<void (const std::error_code &)>,std::placeholders::__ph<1>,std::placeholders::__ph<2> > *this,
+        const std::__tuple_impl<std::__tuple_indices<0,1,2,3,4,5>,websocketpp::transport::asio::endpoint<websocketpp::config::asio_client::transport_config> *,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,std::function<void (const std::error_code &)>,std::placeholders::__ph<1>,std::placeholders::__ph<2> > *a2)
+{
+  volatile signed __int64 *cntrl; // rax
+  volatile signed __int64 *v4; // rax
+  std::function<void (const std::error_code &)>::__base *f; // rdi
+
+  this->std::__1::__tuple_leaf<0,websocketpp::transport::asio::endpoint<websocketpp::config::asio_client::transport_config> *,false>::__value_ = a2->std::__1::__tuple_leaf<0,websocketpp::transport::asio::endpoint<websocketpp::config::asio_client::transport_config> *,false>::__value_;
+  this->std::__1::__tuple_leaf<1,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,false>::__value_.__ptr_ = a2->std::__1::__tuple_leaf<1,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,false>::__value_.__ptr_;
+  cntrl = (volatile signed __int64 *)a2->std::__1::__tuple_leaf<1,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,false>::__value_.__cntrl_;
+  this->std::__1::__tuple_leaf<1,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,false>::__value_.__cntrl_ = (std::__shared_weak_count *)cntrl;
+  if ( cntrl )
+    _InterlockedAdd64(cntrl + 1, 1u);
+  this->std::__1::__tuple_leaf<2,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__ptr_ = a2->std::__1::__tuple_leaf<2,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__ptr_;
+  v4 = (volatile signed __int64 *)a2->std::__1::__tuple_leaf<2,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__cntrl_;
+  this->std::__1::__tuple_leaf<2,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__cntrl_ = (std::__shared_weak_count *)v4;
+  if ( v4 )
+    _InterlockedAdd64(v4 + 1, 1u);
+  f = a2->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_;
+  if ( f )
+  {
+    if ( &a2->std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false> == (std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false> *)f )
+    {
+      this->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = (std::function<void (const std::error_code &)>::__base *)&this->std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false>;
+      (*((void (__fastcall **)(std::function<void (const std::error_code &)>::__base *, std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false> *))a2->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_->_vptr$__base
+       + 3))(
+        a2->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_,
+        &this->std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false>);
+    }
+    else
+    {
+      this->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = (std::function<void (const std::error_code &)>::__base *)(*((__int64 (__fastcall **)(std::function<void (const std::error_code &)>::__base *))f->_vptr$__base + 2))(f);
+    }
+  }
+  else
+  {
+    this->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = 0;
+  }
+}
+
+
+// Address: 0x2666020 | Name: _ZNSt3__112__tuple_implINS_15__tuple_indicesIJLm0ELm1ELm2ELm3ELm4EEEEJPN11websocketpp9transport4asio8endpointINS3_6config11asio_client16transport_configEEENS_10shared_ptrINS5_10connectionIS9_EEEENSC_IN5boost4asio20basic_deadline_timerINSG_10posix_time5ptimeENSH_11time_traitsISK_EENSH_22deadline_timer_serviceISK_SM_EEEEEENS_8functionIFvRKNS_10error_codeEEEENS_12placeholders4__phILi1EEEEEC2ERKS10_
+void __fastcall std::__tuple_impl<std::__tuple_indices<0ul,1ul,2ul,3ul,4ul>,websocketpp::transport::asio::endpoint<websocketpp::config::asio_client::transport_config> *,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config>>,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>>>>,std::function<void ()(std::error_code const&)>,std::placeholders::__ph<1>>::__tuple_impl(
+        std::__tuple_impl<std::__tuple_indices<0,1,2,3,4>,websocketpp::transport::asio::endpoint<websocketpp::config::asio_client::transport_config> *,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,std::function<void (const std::error_code &)>,std::placeholders::__ph<1> > *this,
+        const std::__tuple_impl<std::__tuple_indices<0,1,2,3,4>,websocketpp::transport::asio::endpoint<websocketpp::config::asio_client::transport_config> *,std::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,std::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,std::function<void (const std::error_code &)>,std::placeholders::__ph<1> > *a2)
+{
+  volatile signed __int64 *cntrl; // rax
+  volatile signed __int64 *v4; // rax
+  std::function<void (const std::error_code &)>::__base *f; // rdi
+
+  this->std::__1::__tuple_leaf<0,websocketpp::transport::asio::endpoint<websocketpp::config::asio_client::transport_config> *,false>::__value_ = a2->std::__1::__tuple_leaf<0,websocketpp::transport::asio::endpoint<websocketpp::config::asio_client::transport_config> *,false>::__value_;
+  this->std::__1::__tuple_leaf<1,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,false>::__value_.__ptr_ = a2->std::__1::__tuple_leaf<1,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,false>::__value_.__ptr_;
+  cntrl = (volatile signed __int64 *)a2->std::__1::__tuple_leaf<1,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,false>::__value_.__cntrl_;
+  this->std::__1::__tuple_leaf<1,std::__1::shared_ptr<websocketpp::transport::asio::connection<websocketpp::config::asio_client::transport_config> >,false>::__value_.__cntrl_ = (std::__shared_weak_count *)cntrl;
+  if ( cntrl )
+    _InterlockedAdd64(cntrl + 1, 1u);
+  this->std::__1::__tuple_leaf<2,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__ptr_ = a2->std::__1::__tuple_leaf<2,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__ptr_;
+  v4 = (volatile signed __int64 *)a2->std::__1::__tuple_leaf<2,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__cntrl_;
+  this->std::__1::__tuple_leaf<2,std::__1::shared_ptr<boost::asio::basic_deadline_timer<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime>,boost::asio::deadline_timer_service<boost::posix_time::ptime,boost::asio::time_traits<boost::posix_time::ptime> > > >,false>::__value_.__cntrl_ = (std::__shared_weak_count *)v4;
+  if ( v4 )
+    _InterlockedAdd64(v4 + 1, 1u);
+  f = a2->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_;
+  if ( f )
+  {
+    if ( &a2->std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false> == (std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false> *)f )
+    {
+      this->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = (std::function<void (const std::error_code &)>::__base *)&this->std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false>;
+      (*((void (__fastcall **)(std::function<void (const std::error_code &)>::__base *, std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false> *))a2->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_->_vptr$__base
+       + 3))(
+        a2->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_,
+        &this->std::__tuple_leaf<3,std::function<void (const std::error_code &)>,false>);
+    }
+    else
+    {
+      this->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = (std::function<void (const std::error_code &)>::__base *)(*((__int64 (__fastcall **)(std::function<void (const std::error_code &)>::__base *))f->_vptr$__base + 2))(f);
+    }
+  }
+  else
+  {
+    this->std::__1::__tuple_leaf<3,std::__1::function<void (const std::__1::error_code &)>,false>::__value_.__f_ = 0;
+  }
+}
+
+

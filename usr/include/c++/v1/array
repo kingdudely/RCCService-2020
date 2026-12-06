@@ -1,0 +1,268 @@
+// Address: 0x2002ea0 | Name: _ZNK3RBX8Graphics7Shadows23ShadowObjectDirectional20getSubFrustumByIndexEmm
+const RBX::Graphics::Shadows::Frustum *__fastcall RBX::Graphics::Shadows::ShadowObjectDirectional::getSubFrustumByIndex(
+        const RBX::Graphics::Shadows::ShadowObjectDirectional *this,
+        size_t frustumIndex,
+        size_t subFrustumIndex)
+{
+  return (const RBX::Graphics::Shadows::Frustum *)((char *)this + 71776 * frustumIndex + 560 * subFrustumIndex + 36424);
+}
+
+
+// Address: 0x2007ea0 | Name: _ZNSt3__15arrayIN3RBX8Graphics7Shadows23ShadowObjectDirectional7CascadeELm4EEC2Ev
+void __fastcall std::array<RBX::Graphics::Shadows::ShadowObjectDirectional::Cascade,4ul>::array(
+        std::array<RBX::Graphics::Shadows::ShadowObjectDirectional::Cascade,4> *this)
+{
+  *(_OWORD *)((char *)this + 4) = 0;
+  std::array<RBX::Graphics::Shadows::Frustum,64ul>::array((std::array<RBX::Graphics::Shadows::Frustum,64> *)((char *)this + 24));
+  std::array<RBX::Graphics::Shadows::Frustum,64ul>::array((std::array<RBX::Graphics::Shadows::Frustum,64> *)((char *)this + 35864));
+  *(_OWORD *)((char *)this + 71752) = 0;
+  *(_OWORD *)((char *)&stru_11838.r_offset + (_QWORD)this) = 0;
+  *(_OWORD *)((char *)this + 71720) = 0;
+  *(_OWORD *)((char *)this + 71704) = 0;
+  *((_DWORD *)this + 17942) = 0;
+  *(_OWORD *)((char *)this + 71780) = 0;
+  std::array<RBX::Graphics::Shadows::Frustum,64ul>::array((std::array<RBX::Graphics::Shadows::Frustum,64> *)((char *)this + 71800));
+  std::array<RBX::Graphics::Shadows::Frustum,64ul>::array((std::array<RBX::Graphics::Shadows::Frustum,64> *)((char *)&stru_1A478 + (_QWORD)this));
+  *(_OWORD *)((char *)this + 143528) = 0;
+  *(_OWORD *)((char *)this + 143512) = 0;
+  *(_OWORD *)((char *)&stru_23088.r_offset + (_QWORD)this) = 0;
+  *(_OWORD *)((char *)this + 143480) = 0;
+  *(_DWORD *)((char *)&stru_230B8.r_offset + (_QWORD)this) = 0;
+  *(_OWORD *)((char *)this + 143556) = 0;
+  std::array<RBX::Graphics::Shadows::Frustum,64ul>::array((std::array<RBX::Graphics::Shadows::Frustum,64> *)((char *)this + 143576));
+  std::array<RBX::Graphics::Shadows::Frustum,64ul>::array((std::array<RBX::Graphics::Shadows::Frustum,64> *)((char *)this + 179416));
+  *(_OWORD *)((char *)&stru_34908.r_offset + (_QWORD)this) = 0;
+  *(_OWORD *)((char *)this + 215288) = 0;
+  *(_OWORD *)((char *)this + 215272) = 0;
+  *(_OWORD *)((char *)&stru_348D8.r_offset + (_QWORD)this) = 0;
+  *((_DWORD *)this + 53830) = 0;
+  *(_OWORD *)((char *)this + 215332) = 0;
+  std::array<RBX::Graphics::Shadows::Frustum,64ul>::array((std::array<RBX::Graphics::Shadows::Frustum,64> *)((char *)&stru_34938 + (_QWORD)this));
+  std::array<RBX::Graphics::Shadows::Frustum,64ul>::array((std::array<RBX::Graphics::Shadows::Frustum,64> *)((char *)this + 251192));
+  *(_OWORD *)((char *)this + 287080) = 0;
+  *(_OWORD *)((char *)&stru_46158.r_offset + (_QWORD)this) = 0;
+  *(_OWORD *)((char *)this + 287048) = 0;
+  *(_OWORD *)((char *)this + 287032) = 0;
+  *((_DWORD *)this + 71774) = 0;
+}
+
+
+// Address: 0x20084e0 | Name: _ZNSt3__15arrayIN3RBX8Graphics7Shadows7FrustumELm64EEC2Ev
+void __fastcall std::array<RBX::Graphics::Shadows::Frustum,64ul>::array(
+        std::array<RBX::Graphics::Shadows::Frustum,64> *this)
+{
+  RBX::Graphics::Shadows::Frustum::Frustum(this->__elems_);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[1]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[2]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[3]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[4]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[5]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[6]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[7]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[8]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[9]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[10]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[11]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[12]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[13]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[14]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[15]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[16]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[17]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[18]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[19]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[20]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[21]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[22]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[23]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[24]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[25]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[26]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[27]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[28]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[29]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[30]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[31]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[32]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[33]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[34]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[35]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[36]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[37]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[38]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[39]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[40]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[41]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[42]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[43]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[44]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[45]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[46]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[47]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[48]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[49]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[50]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[51]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[52]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[53]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[54]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[55]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[56]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[57]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[58]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[59]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[60]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[61]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[62]);
+  RBX::Graphics::Shadows::Frustum::Frustum(&this->__elems_[63]);
+}
+
+
+// Address: 0x2098e30 | Name: _ZNSt3__15arrayIN3RBX8Graphics18RenderMaterialDescELm24EEC2Ev
+void __fastcall std::array<RBX::Graphics::RenderMaterialDesc,24ul>::array(
+        std::array<RBX::Graphics::RenderMaterialDesc,24> *this)
+{
+  __int64 i; // rax
+
+  for ( i = 168; i != 6504; i += 264 )
+  {
+    *(RBX::Vector4 *)((char *)this + i - 164) = stru_3E5460;
+    *(_OWORD *)((char *)this + i - 148) = xmmword_3EAE60;
+    *(RBX::Vector4 *)((char *)this + i - 132) = stru_3E5460;
+    *(_OWORD *)((char *)this + i - 116) = 0;
+    *(RBX::Vector4 *)((char *)this + i - 100) = stru_3E5460;
+    *(RBX::Vector4 *)((char *)this + i - 84) = stru_3E5460;
+    *(_OWORD *)((char *)this + i - 68) = xmmword_3EAE60;
+    *(RBX::Vector4 *)((char *)this + i - 52) = stru_3E5460;
+    *(_OWORD *)((char *)this + i - 36) = 0;
+    *(RBX::Vector4 *)((char *)this + i - 20) = stru_3E5460;
+    *(_OWORD *)((char *)this + i + 80) = 0;
+    *(_OWORD *)((char *)this + i + 64) = 0;
+    *(_OWORD *)((char *)this + i + 48) = 0;
+    *(_OWORD *)((char *)this + i + 32) = 0;
+    *(_OWORD *)((char *)this + i + 16) = 0;
+    *(_OWORD *)((char *)this + i) = 0;
+  }
+}
+
+
+// Address: 0x20db7a0 | Name: _ZNSt3__15arrayIN3RBX8Graphics13TextureRegionELm16EEC2Ev
+void __fastcall std::array<RBX::Graphics::TextureRegion,16ul>::array(std::array<RBX::Graphics::TextureRegion,16> *this)
+{
+  RBX::Graphics::TextureRegion::TextureRegion(this->__elems_);
+  RBX::Graphics::TextureRegion::TextureRegion(&this->__elems_[1]);
+  RBX::Graphics::TextureRegion::TextureRegion(&this->__elems_[2]);
+  RBX::Graphics::TextureRegion::TextureRegion(&this->__elems_[3]);
+  RBX::Graphics::TextureRegion::TextureRegion(&this->__elems_[4]);
+  RBX::Graphics::TextureRegion::TextureRegion(&this->__elems_[5]);
+  RBX::Graphics::TextureRegion::TextureRegion(&this->__elems_[6]);
+  RBX::Graphics::TextureRegion::TextureRegion(&this->__elems_[7]);
+  RBX::Graphics::TextureRegion::TextureRegion(&this->__elems_[8]);
+  RBX::Graphics::TextureRegion::TextureRegion(&this->__elems_[9]);
+  RBX::Graphics::TextureRegion::TextureRegion(&this->__elems_[10]);
+  RBX::Graphics::TextureRegion::TextureRegion(&this->__elems_[11]);
+  RBX::Graphics::TextureRegion::TextureRegion(&this->__elems_[12]);
+  RBX::Graphics::TextureRegion::TextureRegion(&this->__elems_[13]);
+  RBX::Graphics::TextureRegion::TextureRegion(&this->__elems_[14]);
+  RBX::Graphics::TextureRegion::TextureRegion(&this->__elems_[15]);
+}
+
+
+// Address: 0x20db860 | Name: _ZNSt3__15arrayIN5boost10shared_ptrIN3RBX8Graphics8GeometryEEELm4EED2Ev
+void __fastcall std::array<boost::shared_ptr<RBX::Graphics::Geometry>,4ul>::~array(
+        std::array<boost::shared_ptr<RBX::Graphics::Geometry>,4> *this)
+{
+  boost::detail::sp_counted_base *pi; // rbx
+  boost::detail::sp_counted_base *v2; // rbx
+  boost::detail::sp_counted_base *v3; // rbx
+  boost::detail::sp_counted_base *v4; // rbx
+
+  pi = this->__elems_[3].pn.pi_;
+  if ( pi )
+  {
+    if ( !_InterlockedSub(&pi->use_count_, 1u) )
+    {
+      (*((void (__fastcall **)(boost::detail::sp_counted_base *))pi->_vptr$sp_counted_base + 2))(pi);
+      if ( !_InterlockedSub(&pi->weak_count_, 1u) )
+        (*((void (__fastcall **)(boost::detail::sp_counted_base *))pi->_vptr$sp_counted_base + 3))(pi);
+    }
+  }
+  v2 = this->__elems_[2].pn.pi_;
+  if ( v2 )
+  {
+    if ( !_InterlockedSub(&v2->use_count_, 1u) )
+    {
+      (*((void (__fastcall **)(boost::detail::sp_counted_base *))v2->_vptr$sp_counted_base + 2))(v2);
+      if ( !_InterlockedSub(&v2->weak_count_, 1u) )
+        (*((void (__fastcall **)(boost::detail::sp_counted_base *))v2->_vptr$sp_counted_base + 3))(v2);
+    }
+  }
+  v3 = this->__elems_[1].pn.pi_;
+  if ( v3 )
+  {
+    if ( !_InterlockedSub(&v3->use_count_, 1u) )
+    {
+      (*((void (__fastcall **)(boost::detail::sp_counted_base *))v3->_vptr$sp_counted_base + 2))(v3);
+      if ( !_InterlockedSub(&v3->weak_count_, 1u) )
+        (*((void (__fastcall **)(boost::detail::sp_counted_base *))v3->_vptr$sp_counted_base + 3))(v3);
+    }
+  }
+  v4 = this->__elems_[0].pn.pi_;
+  if ( v4 && !_InterlockedSub(&v4->use_count_, 1u) )
+  {
+    (*((void (__fastcall **)(boost::detail::sp_counted_base *))v4->_vptr$sp_counted_base + 2))(v4);
+    if ( !_InterlockedSub(&v4->weak_count_, 1u) )
+      (*((void (__fastcall **)(boost::detail::sp_counted_base *))v4->_vptr$sp_counted_base + 3))(v4);
+  }
+}
+
+
+// Address: 0x20db920 | Name: _ZNSt3__15arrayIN5boost10shared_ptrIN3RBX8Graphics6BufferEEELm4EED2Ev
+void __fastcall std::array<boost::shared_ptr<RBX::Graphics::Buffer>,4ul>::~array(
+        std::array<boost::shared_ptr<RBX::Graphics::Buffer>,4> *this)
+{
+  boost::detail::sp_counted_base *pi; // rbx
+  boost::detail::sp_counted_base *v2; // rbx
+  boost::detail::sp_counted_base *v3; // rbx
+  boost::detail::sp_counted_base *v4; // rbx
+
+  pi = this->__elems_[3].pn.pi_;
+  if ( pi )
+  {
+    if ( !_InterlockedSub(&pi->use_count_, 1u) )
+    {
+      (*((void (__fastcall **)(boost::detail::sp_counted_base *))pi->_vptr$sp_counted_base + 2))(pi);
+      if ( !_InterlockedSub(&pi->weak_count_, 1u) )
+        (*((void (__fastcall **)(boost::detail::sp_counted_base *))pi->_vptr$sp_counted_base + 3))(pi);
+    }
+  }
+  v2 = this->__elems_[2].pn.pi_;
+  if ( v2 )
+  {
+    if ( !_InterlockedSub(&v2->use_count_, 1u) )
+    {
+      (*((void (__fastcall **)(boost::detail::sp_counted_base *))v2->_vptr$sp_counted_base + 2))(v2);
+      if ( !_InterlockedSub(&v2->weak_count_, 1u) )
+        (*((void (__fastcall **)(boost::detail::sp_counted_base *))v2->_vptr$sp_counted_base + 3))(v2);
+    }
+  }
+  v3 = this->__elems_[1].pn.pi_;
+  if ( v3 )
+  {
+    if ( !_InterlockedSub(&v3->use_count_, 1u) )
+    {
+      (*((void (__fastcall **)(boost::detail::sp_counted_base *))v3->_vptr$sp_counted_base + 2))(v3);
+      if ( !_InterlockedSub(&v3->weak_count_, 1u) )
+        (*((void (__fastcall **)(boost::detail::sp_counted_base *))v3->_vptr$sp_counted_base + 3))(v3);
+    }
+  }
+  v4 = this->__elems_[0].pn.pi_;
+  if ( v4 && !_InterlockedSub(&v4->use_count_, 1u) )
+  {
+    (*((void (__fastcall **)(boost::detail::sp_counted_base *))v4->_vptr$sp_counted_base + 2))(v4);
+    if ( !_InterlockedSub(&v4->weak_count_, 1u) )
+      (*((void (__fastcall **)(boost::detail::sp_counted_base *))v4->_vptr$sp_counted_base + 3))(v4);
+  }
+}
+
+

@@ -1,0 +1,67 @@
+// Address: 0x1e14e90 | Name: _ZN3RBX26InterpolationSpinlockGuard11tryLockWaitEPNS_26RecursiveInterpolationDataE
+bool __fastcall RBX::InterpolationSpinlockGuard::tryLockWait(
+        RBX::InterpolationSpinlockGuard *this,
+        RBX::RecursiveInterpolationData *data)
+{
+  RBX::RecursiveInterpolationData *v2; // rax
+
+  while ( 1 )
+  {
+    v2 = (RBX::RecursiveInterpolationData *)_InterlockedCompareExchange64(
+                                              (volatile signed __int64 *)this,
+                                              (signed __int64)data,
+                                              0);
+    if ( !v2 )
+      break;
+    if ( v2 == data )
+      return 0;
+  }
+  return 1;
+}
+
+
+// Address: 0x255e4e0 | Name: _ZNK7signalr15connection_impl20get_connection_stateEv
+signalr::connection_state __fastcall signalr::connection_impl::get_connection_state(
+        const signalr::connection_impl *this)
+{
+  return *((_DWORD *)this + 54);
+}
+
+
+// Address: 0x27a2950 | Name: _Z22MicroProfileCounterAddml
+void __fastcall MicroProfileCounterAdd(MicroProfileToken nToken, int64_t nCount)
+{
+  _InterlockedAdd64(&g_MicroProfile.Counters[nToken].__a_, nCount);
+}
+
+
+// Address: 0x27a2970 | Name: _Z22MicroProfileCounterSetml
+void __fastcall MicroProfileCounterSet(MicroProfileToken nToken, int64_t nCount)
+{
+  _InterlockedExchange64(&g_MicroProfile.Counters[nToken].__a_, nCount);
+}
+
+
+// Address: 0x27be630 | Name: _ZNK3RBX9TaskQueue20availableConcurrencyEv
+int __fastcall RBX::TaskQueue::availableConcurrency(const RBX::TaskQueue *this)
+{
+  int maxParallelTasks; // edx
+  int result; // eax
+
+  maxParallelTasks = this->settings.maxParallelTasks;
+  result = this->queueSize.__a_;
+  if ( maxParallelTasks <= result )
+    result = this->settings.maxParallelTasks;
+  if ( maxParallelTasks <= 0 )
+    return this->queueSize.__a_;
+  return result;
+}
+
+
+// Address: 0x27beab0 | Name: _ZNK3RBX9TaskQueue7isEmptyEv
+bool __fastcall RBX::TaskQueue::isEmpty(const RBX::TaskQueue *this)
+{
+  return this->queueSize.__a_ == 0;
+}
+
+

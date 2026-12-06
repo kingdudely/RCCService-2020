@@ -1,0 +1,166 @@
+// Address: 0x10cdf30 | Name: _ZNSt3__17getlineIcNS_11char_traitsIcEENS_9allocatorIcEEEERNS_13basic_istreamIT_T0_EES9_RNS_12basic_stringIS6_S7_T1_EES6_
+std::istream *__fastcall std::getline<char,std::char_traits<char>,std::allocator<char>>(
+        std::istream *__is,
+        std::string *__str,
+        char __dlm)
+{
+  __int64 v3; // rax
+  __int64 v6; // rbx
+  _QWORD *v7; // rdi
+  char *v8; // rax
+  char v9; // cl
+  int v10; // eax
+  int v11; // esi
+  _QWORD v13[5]; // [rsp+0h] [rbp-28h] BYREF
+
+  v13[0] = v3;
+  std::istream::sentry::sentry(v13, __is, 1);
+  if ( !LOBYTE(v13[0]) )
+    return __is;
+  if ( (*(_BYTE *)__str & 1) != 0 )
+  {
+    **((_BYTE **)__str + 2) = 0;
+    *((_QWORD *)__str + 1) = 0;
+  }
+  else
+  {
+    *(_WORD *)__str = 0;
+  }
+  v6 = 0;
+  while ( 1 )
+  {
+    v7 = *(_QWORD **)((char *)__is + *(_QWORD *)(*(_QWORD *)__is - 24LL) + 40);
+    v8 = (char *)v7[3];
+    if ( v8 != (char *)v7[4] )
+    {
+      v7[3] = v8 + 1;
+      v9 = *v8;
+      if ( *v8 == __dlm )
+        goto LABEL_14;
+      goto LABEL_11;
+    }
+    v10 = (*(__int64 (__fastcall **)(_QWORD *))(*v7 + 80LL))(v7);
+    v9 = v10;
+    if ( v10 == -1 )
+      break;
+    if ( (_BYTE)v10 == __dlm )
+    {
+LABEL_14:
+      v11 = 0;
+      goto LABEL_16;
+    }
+LABEL_11:
+    std::string::push_back(__str, (unsigned int)v9);
+    --v6;
+    if ( (*(_BYTE *)__str & 1) != 0 && *((_QWORD *)__str + 1) == -17 )
+    {
+      v11 = 4;
+      goto LABEL_16;
+    }
+  }
+  v11 = 4 * (v6 == 0) + 2;
+LABEL_16:
+  std::ios_base::clear(
+    (std::istream *)((char *)__is + *(_QWORD *)(*(_QWORD *)__is - 24LL)),
+    *(_DWORD *)((char *)__is + *(_QWORD *)(*(_QWORD *)__is - 24LL) + 32) | v11);
+  return __is;
+}
+
+
+// Address: 0x1a25980 | Name: _ZNSt3__1rsIcNS_11char_traitsIcEENS_9allocatorIcEEEERNS_13basic_istreamIT_T0_EES9_RNS_12basic_stringIS6_S7_T1_EE
+std::istream *__fastcall std::operator>><char>(std::istream *__is, std::string *__str)
+{
+  char *v4; // rsi
+  __int64 v5; // r12
+  __int64 v6; // r15
+  __int64 v7; // rbx
+  _QWORD *v8; // rdi
+  _BYTE *v9; // rax
+  _QWORD *v10; // rdi
+  __int64 v11; // rax
+  int v12; // eax
+  __int64 v13; // rcx
+  int v14; // esi
+  _BYTE v16[8]; // [rsp+0h] [rbp-38h] BYREF
+  std::locale v17; // [rsp+8h] [rbp-30h] BYREF
+
+  std::istream::sentry::sentry(v16, __is, 0);
+  if ( !v16[0] )
+  {
+    std::ios_base::clear(
+      (std::istream *)((char *)__is + *(_QWORD *)(*(_QWORD *)__is - 24LL)),
+      *(_DWORD *)((char *)__is + *(_QWORD *)(*(_QWORD *)__is - 24LL) + 32) | 4);
+    return __is;
+  }
+  if ( (*(_BYTE *)__str & 1) != 0 )
+  {
+    **((_BYTE **)__str + 2) = 0;
+    *((_QWORD *)__str + 1) = 0;
+  }
+  else
+  {
+    *(_WORD *)__str = 0;
+  }
+  v4 = (char *)__is + *(_QWORD *)(*(_QWORD *)__is - 24LL);
+  v5 = 0x7FFFFFFFFFFFFFFFLL;
+  if ( *((__int64 *)v4 + 3) > 0 )
+    v5 = *((_QWORD *)v4 + 3);
+  std::ios_base::getloc((std::ios_base *)&v17);
+  v6 = std::locale::use_facet(&v17, &std::ctype<char>::id);
+  std::locale::~locale(&v17);
+  v7 = 0;
+  if ( v5 <= 0 )
+  {
+LABEL_20:
+    v12 = 0;
+    goto LABEL_21;
+  }
+  while ( 1 )
+  {
+    v8 = *(_QWORD **)((char *)__is + *(_QWORD *)(*(_QWORD *)__is - 24LL) + 40);
+    v9 = (_BYTE *)v8[3];
+    if ( v9 != (_BYTE *)v8[4] )
+    {
+      LOBYTE(v9) = *v9;
+      if ( (char)v9 >= 0 )
+        goto LABEL_14;
+      goto LABEL_15;
+    }
+    LODWORD(v9) = (*(__int64 (__fastcall **)(_QWORD *))(*v8 + 72LL))(v8);
+    if ( (_DWORD)v9 == -1 )
+      break;
+    if ( (char)v9 >= 0 )
+    {
+LABEL_14:
+      if ( (*(_BYTE *)(*(_QWORD *)(v6 + 16) + 2LL * (char)v9 + 1) & 0x20) != 0 )
+        goto LABEL_20;
+    }
+LABEL_15:
+    std::string::push_back(__str, (unsigned int)(char)v9);
+    v10 = *(_QWORD **)((char *)__is + *(_QWORD *)(*(_QWORD *)__is - 24LL) + 40);
+    v11 = v10[3];
+    if ( v11 == v10[4] )
+      (*(void (__fastcall **)(_QWORD *))(*v10 + 80LL))(v10);
+    else
+      v10[3] = v11 + 1;
+    if ( ++v7 >= v5 )
+    {
+      v12 = 0;
+      v7 = 1;
+      goto LABEL_21;
+    }
+  }
+  v12 = 2;
+LABEL_21:
+  v13 = *(_QWORD *)__is;
+  *(_QWORD *)((char *)__is + *(_QWORD *)(*(_QWORD *)__is - 24LL) + 24) = 0;
+  v14 = v12 + 4;
+  if ( v7 )
+    v14 = v12;
+  std::ios_base::clear(
+    (std::istream *)((char *)__is + *(_QWORD *)(v13 - 24)),
+    *(_DWORD *)((char *)__is + *(_QWORD *)(v13 - 24) + 32) | v14);
+  return __is;
+}
+
+

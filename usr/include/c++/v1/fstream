@@ -1,0 +1,1006 @@
+// Address: 0xdd0710 | Name: _ZNSt3__113basic_filebufIcNS_11char_traitsIcEEEC2Ev
+void __fastcall std::filebuf::basic_filebuf(std::filebuf *this)
+{
+  char has_facet; // bp
+  std::locale v2; // [rsp+8h] [rbp-20h] BYREF
+
+  std::streambuf::basic_streambuf(this);
+  *(_QWORD *)this = &off_28791D8;
+  *((_OWORD *)this + 4) = 0;
+  *((_QWORD *)this + 10) = 0;
+  *((_OWORD *)this + 9) = 0;
+  *((_OWORD *)this + 8) = 0;
+  *((_OWORD *)this + 7) = 0;
+  *((_OWORD *)this + 6) = 0;
+  *((_BYTE *)this + 162) = 0;
+  *((_WORD *)this + 80) = 0;
+  std::locale::locale(&v2, (const std::locale *)this + 1);
+  has_facet = std::locale::has_facet(&v2, &std::codecvt<char,char,__mbstate_t>::id);
+  std::locale::~locale(&v2);
+  if ( has_facet )
+  {
+    std::locale::locale(&v2, (const std::locale *)this + 1);
+    *((_QWORD *)this + 16) = std::locale::use_facet(&v2, &std::codecvt<char,char,__mbstate_t>::id);
+    std::locale::~locale(&v2);
+    *((_BYTE *)this + 162) = (*(__int64 (__fastcall **)(_QWORD))(**((_QWORD **)this + 16) + 56LL))(*((_QWORD *)this + 16));
+  }
+  (*(void (__fastcall **)(std::filebuf *, _QWORD, __int64))(*(_QWORD *)this + 24LL))(this, 0, 4096);
+}
+
+
+// Address: 0xdd0820 | Name: _ZNSt3__113basic_filebufIcNS_11char_traitsIcEEED2Ev
+void __fastcall std::filebuf::~filebuf(std::filebuf *this)
+{
+  FILE *v2; // r14
+  void *v3; // rdi
+  void *v4; // rdi
+
+  *(_QWORD *)this = &off_28791D8;
+  v2 = (FILE *)*((_QWORD *)this + 15);
+  if ( v2 )
+  {
+    std::filebuf::sync(this);
+    if ( !fclose(v2) )
+      *((_QWORD *)this + 15) = 0;
+  }
+  if ( *((_BYTE *)this + 160) )
+  {
+    v3 = (void *)*((_QWORD *)this + 8);
+    if ( v3 )
+      operator delete[](v3);
+  }
+  if ( *((_BYTE *)this + 161) )
+  {
+    v4 = (void *)*((_QWORD *)this + 13);
+    if ( v4 )
+      operator delete[](v4);
+  }
+  std::streambuf::~streambuf(this);
+}
+
+
+// Address: 0xdd09f0 | Name: _ZNSt3__113basic_filebufIcNS_11char_traitsIcEEED0Ev
+void __fastcall std::filebuf::~filebuf(std::filebuf *this)
+{
+  std::filebuf::~filebuf(this);
+  operator delete(this);
+}
+
+
+// Address: 0xdd0a10 | Name: _ZNSt3__113basic_filebufIcNS_11char_traitsIcEEE5imbueERKNS_6localeE
+void __fastcall std::filebuf::imbue(std::filebuf *this, const std::locale *__loc)
+{
+  __int64 v3; // rax
+  int v4; // ebp
+  unsigned __int8 v5; // al
+  char v6; // cl
+  void *v7; // rdi
+  __int64 v8; // rax
+  size_t v9; // rdi
+  std::filebuf *v10; // rax
+  size_t v11; // rdi
+
+  (*(void (__fastcall **)(std::filebuf *))(*(_QWORD *)this + 48LL))(this);
+  v3 = std::locale::use_facet((std::locale *)__loc, &std::codecvt<char,char,__mbstate_t>::id);
+  *((_QWORD *)this + 16) = v3;
+  v4 = *((unsigned __int8 *)this + 162);
+  v5 = (*(__int64 (__fastcall **)(__int64))(*(_QWORD *)v3 + 56LL))(v3);
+  *((_BYTE *)this + 162) = v5;
+  if ( v4 != v5 )
+  {
+    *((_OWORD *)this + 3) = 0;
+    *((_OWORD *)this + 2) = 0;
+    *((_OWORD *)this + 1) = 0;
+    v6 = *((_BYTE *)this + 160);
+    if ( v5 )
+    {
+      if ( v6 )
+      {
+        v7 = (void *)*((_QWORD *)this + 8);
+        if ( v7 )
+          operator delete[](v7);
+      }
+      *((_BYTE *)this + 160) = *((_BYTE *)this + 161);
+      v8 = *((_QWORD *)this + 13);
+      *((_QWORD *)this + 12) = *((_QWORD *)this + 14);
+      *((_QWORD *)this + 8) = v8;
+      *((_BYTE *)this + 161) = 0;
+      *(_OWORD *)((char *)this + 104) = 0;
+    }
+    else if ( v6 || (v10 = (std::filebuf *)*((_QWORD *)this + 8), v10 == (std::filebuf *)((char *)this + 88)) )
+    {
+      v9 = *((_QWORD *)this + 12);
+      *((_QWORD *)this + 14) = v9;
+      *((_QWORD *)this + 13) = operator new[](v9);
+      *((_BYTE *)this + 161) = 1;
+    }
+    else
+    {
+      v11 = *((_QWORD *)this + 12);
+      *((_QWORD *)this + 14) = v11;
+      *((_QWORD *)this + 13) = v10;
+      *((_BYTE *)this + 161) = 0;
+      *((_QWORD *)this + 8) = operator new[](v11);
+      *((_BYTE *)this + 160) = 1;
+    }
+  }
+}
+
+
+// Address: 0xdd0b10 | Name: _ZNSt3__113basic_filebufIcNS_11char_traitsIcEEE6setbufEPcl
+std::streambuf *__fastcall std::filebuf::setbuf(std::filebuf *this, std::filebuf::char_type *__s, std::streamsize __n)
+{
+  void *v5; // rdi
+  void *v6; // rdi
+  char v7; // bp
+  std::streamsize v9; // rdi
+
+  *((_OWORD *)this + 3) = 0;
+  *((_OWORD *)this + 2) = 0;
+  *((_OWORD *)this + 1) = 0;
+  if ( *((_BYTE *)this + 160) )
+  {
+    v5 = (void *)*((_QWORD *)this + 8);
+    if ( v5 )
+      operator delete[](v5);
+  }
+  if ( *((_BYTE *)this + 161) )
+  {
+    v6 = (void *)*((_QWORD *)this + 13);
+    if ( v6 )
+      operator delete[](v6);
+  }
+  *((_QWORD *)this + 12) = __n;
+  if ( (unsigned __int64)__n < 9 )
+  {
+    *((_QWORD *)this + 8) = (char *)this + 88;
+    *((_QWORD *)this + 12) = 8;
+    *((_BYTE *)this + 160) = 0;
+    if ( *((_BYTE *)this + 162) )
+      goto LABEL_12;
+  }
+  else
+  {
+    v7 = *((_BYTE *)this + 162);
+    if ( __s && v7 )
+    {
+      *((_QWORD *)this + 8) = __s;
+      *((_BYTE *)this + 160) = 0;
+LABEL_12:
+      *((_BYTE *)this + 161) = 0;
+      *(_OWORD *)((char *)this + 104) = 0;
+      return this;
+    }
+    *((_QWORD *)this + 8) = operator new[](__n);
+    *((_BYTE *)this + 160) = 1;
+    if ( v7 )
+      goto LABEL_12;
+  }
+  v9 = 8;
+  if ( __n > 7 )
+    v9 = __n;
+  *((_QWORD *)this + 14) = v9;
+  if ( __s )
+  {
+    *((_QWORD *)this + 13) = __s;
+    *((_BYTE *)this + 161) = 0;
+  }
+  else
+  {
+    *((_QWORD *)this + 13) = operator new[](v9);
+    *((_BYTE *)this + 161) = 1;
+  }
+  return this;
+}
+
+
+// Address: 0xdd0c20 | Name: _ZNSt3__113basic_filebufIcNS_11char_traitsIcEEE7seekoffExNS_8ios_base7seekdirEj
+std::filebuf::pos_type __fastcall std::filebuf::seekoff(
+        std::filebuf *this,
+        std::filebuf::off_type a2,
+        std::ios_base::seekdir __way,
+        std::ios_base::openmode a4)
+{
+  __int64 v5; // rdi
+  int v7; // eax
+  std::streamoff v8; // r14
+  int v9; // r13d
+  __mbstate_t v10; // rbp
+  __off_t v12; // r12
+  std::bad_cast *exception; // rbx
+  std::filebuf::pos_type result; // 0:rax.16
+
+  v5 = *((_QWORD *)this + 16);
+  if ( !v5 )
+  {
+    exception = (std::bad_cast *)__cxa_allocate_exception(8u);
+    std::bad_cast::bad_cast(exception);
+    __cxa_throw(
+      exception,
+      (struct type_info *)&`typeinfo for'std::bad_cast,
+      (void (*)(void *))&std::bad_cast::~bad_cast);
+  }
+  v7 = (*(__int64 (__fastcall **)(__int64, std::filebuf::off_type, std::ios_base::seekdir, std::ios_base::openmode))(*(_QWORD *)v5 + 48LL))(
+         v5,
+         a2,
+         __way,
+         a4);
+  v8 = -1;
+  if ( *((_QWORD *)this + 15) && ((v9 = v7, !a2) || v7 > 0) )
+  {
+    v10 = 0;
+    if ( !(*(unsigned int (__fastcall **)(std::filebuf *))(*(_QWORD *)this + 48LL))(this)
+      && (unsigned int)__way <= std::__1::ios_base::seekdir::end )
+    {
+      v12 = v9 * a2;
+      v10 = 0;
+      if ( v9 <= 0 )
+        v12 = 0;
+      if ( !fseeko(*((FILE **)this + 15), v12, __way) )
+      {
+        v8 = ftello(*((FILE **)this + 15));
+        v10 = (__mbstate_t)*((_QWORD *)this + 17);
+      }
+    }
+  }
+  else
+  {
+    v10 = 0;
+  }
+  result.__st_ = v10;
+  result.__off_ = v8;
+  return result;
+}
+
+
+// Address: 0xdd0d00 | Name: _ZNSt3__113basic_filebufIcNS_11char_traitsIcEEE7seekposENS_4fposI11__mbstate_tEEj
+__mbstate_t __fastcall std::filebuf::seekpos(std::filebuf *this, std::filebuf::pos_type __sp)
+{
+  std::streamoff off; // r15
+  __mbstate_t st; // r12
+
+  if ( !*((_QWORD *)this + 15) )
+    return 0;
+  off = __sp.__off_;
+  st = __sp.__st_;
+  if ( (*(unsigned int (__fastcall **)(std::filebuf *))(*(_QWORD *)this + 48LL))(this)
+    || fseeko(*((FILE **)this + 15), off, 0) )
+  {
+    return 0;
+  }
+  *((_QWORD *)this + 17) = __sp.__st_;
+  return st;
+}
+
+
+// Address: 0xdd0d60 | Name: _ZNSt3__113basic_filebufIcNS_11char_traitsIcEEE4syncEv
+int __fastcall std::filebuf::sync(std::filebuf *this)
+{
+  __int64 v1; // rax
+  int v2; // r13d
+  __int64 v4; // rdi
+  int v5; // eax
+  __int64 v6; // r14
+  int v7; // ebx
+  const void *v8; // rdi
+  __int64 v9; // rbp
+  int v10; // eax
+  __int64 v11; // rcx
+  char v12; // bl
+  __int64 v13; // rax
+  __int64 v15; // r8
+  std::bad_cast *exception; // rbx
+  _QWORD v17[7]; // [rsp+0h] [rbp-38h] BYREF
+
+  v17[0] = v1;
+  v2 = 0;
+  if ( *((_QWORD *)this + 15) )
+  {
+    v4 = *((_QWORD *)this + 16);
+    if ( !v4 )
+    {
+      exception = (std::bad_cast *)__cxa_allocate_exception(8u);
+      std::bad_cast::bad_cast(exception);
+      __cxa_throw(
+        exception,
+        (struct type_info *)&`typeinfo for'std::bad_cast,
+        (void (*)(void *))&std::bad_cast::~bad_cast);
+    }
+    v5 = *((_DWORD *)this + 39);
+    if ( (v5 & 0x10) == 0 )
+    {
+      if ( (v5 & 8) == 0 )
+        return 0;
+      v17[0] = *((_QWORD *)this + 18);
+      if ( *((_BYTE *)this + 162) )
+      {
+        v6 = *((_QWORD *)this + 4) - *((_QWORD *)this + 3);
+      }
+      else
+      {
+        v10 = (*(__int64 (__fastcall **)(__int64))(*(_QWORD *)v4 + 48LL))(v4);
+        v11 = *((_QWORD *)this + 9);
+        v6 = *((_QWORD *)this + 10) - v11;
+        if ( v10 <= 0 )
+        {
+          v15 = *((_QWORD *)this + 3);
+          if ( v15 != *((_QWORD *)this + 4) )
+          {
+            v6 = *((_QWORD *)this + 9)
+               + v6
+               - (*(int (__fastcall **)(_QWORD, _QWORD *, _QWORD, __int64, __int64))(**((_QWORD **)this + 16) + 64LL))(
+                   *((_QWORD *)this + 16),
+                   v17,
+                   *((_QWORD *)this + 8),
+                   v11,
+                   v15 - *((_QWORD *)this + 2))
+               - *((_QWORD *)this + 8);
+            v12 = 1;
+            goto LABEL_17;
+          }
+        }
+        else
+        {
+          v6 += v10 * (*((_QWORD *)this + 4) - *((_QWORD *)this + 3));
+        }
+      }
+      v12 = 0;
+LABEL_17:
+      if ( fseeko(*((FILE **)this + 15), -v6, 1) )
+        return -1;
+      if ( v12 )
+        *((_QWORD *)this + 17) = v17[0];
+      v13 = *((_QWORD *)this + 8);
+      *((_QWORD *)this + 10) = v13;
+      *((_QWORD *)this + 9) = v13;
+      *((_DWORD *)this + 39) = 0;
+      *((_OWORD *)this + 1) = 0;
+      *((_QWORD *)this + 4) = 0;
+      return 0;
+    }
+    if ( *((_QWORD *)this + 6) == *((_QWORD *)this + 5)
+      || (v2 = -1,
+          (*(unsigned int (__fastcall **)(std::filebuf *, __int64))(*(_QWORD *)this + 104LL))(this, 0xFFFFFFFFLL) != -1) )
+    {
+      while ( 1 )
+      {
+        v7 = (*(__int64 (__fastcall **)(_QWORD, char *, _QWORD, _QWORD, _QWORD *))(**((_QWORD **)this + 16) + 40LL))(
+               *((_QWORD *)this + 16),
+               (char *)this + 136,
+               *((_QWORD *)this + 8),
+               *((_QWORD *)this + 8) + *((_QWORD *)this + 12),
+               v17);
+        v8 = (const void *)*((_QWORD *)this + 8);
+        v9 = v17[0] - (_QWORD)v8;
+        v2 = -1;
+        if ( fwrite(v8, 1u, v17[0] - (_QWORD)v8, *((FILE **)this + 15)) != v9 )
+          break;
+        if ( v7 != 1 )
+        {
+          if ( v7 == 2 || fflush(*((FILE **)this + 15)) )
+            return v2;
+          return 0;
+        }
+      }
+    }
+  }
+  return v2;
+}
+
+
+// Address: 0xdd0f90 | Name: _ZNSt3__113basic_filebufIcNS_11char_traitsIcEEE9underflowEv
+std::filebuf::int_type __fastcall std::filebuf::underflow(std::filebuf *this)
+{
+  __int64 v2; // rdx
+  __int64 v3; // rcx
+  unsigned __int8 *v4; // rsi
+  char v5; // al
+  size_t v6; // r14
+  std::filebuf::int_type result; // eax
+  char **v8; // r15
+  size_t v9; // rax
+  unsigned __int8 *v10; // rdx
+  const void *v11; // rsi
+  __int64 v12; // rdi
+  size_t v13; // rdx
+  std::filebuf *v14; // rdx
+  char *v15; // rdi
+  __int64 v16; // rax
+  char *v17; // rdx
+  FILE *v18; // rcx
+  size_t v19; // rdx
+  size_t v20; // rax
+  __int64 v21; // rdi
+  size_t v22; // rax
+  unsigned __int8 *v23; // r14
+  __int64 v24; // rax
+  std::bad_cast *exception; // rbx
+  char v26; // [rsp+Fh] [rbp-29h] BYREF
+  _QWORD v27[5]; // [rsp+10h] [rbp-28h] BYREF
+
+  if ( !*((_QWORD *)this + 15) )
+    return -1;
+  if ( (*((_BYTE *)this + 156) & 8) != 0 )
+  {
+    v4 = (unsigned __int8 *)*((_QWORD *)this + 3);
+    v5 = 0;
+    if ( v4 )
+      goto LABEL_6;
+  }
+  else
+  {
+    *(_OWORD *)((char *)this + 40) = 0;
+    *((_QWORD *)this + 7) = 0;
+    v2 = 64;
+    if ( !*((_BYTE *)this + 162) )
+      v2 = 104;
+    v3 = *(_QWORD *)((char *)this + v2);
+    v4 = (unsigned __int8 *)(v3 + *((_QWORD *)this + 2 * (*((_BYTE *)this + 162) == 0) + 12));
+    *((_QWORD *)this + 2) = v3;
+    *((_QWORD *)this + 3) = v4;
+    *((_QWORD *)this + 4) = v4;
+    *((_DWORD *)this + 39) = 8;
+    v5 = 1;
+    if ( v4 )
+    {
+LABEL_6:
+      if ( v5 )
+        goto LABEL_7;
+LABEL_12:
+      v6 = 4;
+      if ( (unsigned __int64)((*((_QWORD *)this + 4) - *((_QWORD *)this + 2)) / 2LL) < 4 )
+        v6 = (*((_QWORD *)this + 4) - *((_QWORD *)this + 2)) / 2LL;
+      if ( v4 != *((unsigned __int8 **)this + 4) )
+        goto LABEL_8;
+      goto LABEL_15;
+    }
+  }
+  v4 = (unsigned __int8 *)v27;
+  *((_QWORD *)this + 2) = &v26;
+  *((_QWORD *)this + 3) = v27;
+  *((_QWORD *)this + 4) = v27;
+  if ( !v5 )
+    goto LABEL_12;
+LABEL_7:
+  v6 = 0;
+  if ( v4 != *((unsigned __int8 **)this + 4) )
+  {
+LABEL_8:
+    result = *v4;
+    v8 = (char **)((char *)this + 16);
+    goto LABEL_32;
+  }
+LABEL_15:
+  v8 = (char **)((char *)this + 16);
+  memmove(*((void **)this + 2), &v4[-v6], v6);
+  if ( *((_BYTE *)this + 162) )
+  {
+    v9 = fread(
+           (void *)(v6 + *((_QWORD *)this + 2)),
+           1u,
+           *((_QWORD *)this + 4) - v6 - *((_QWORD *)this + 2),
+           *((FILE **)this + 15));
+    if ( v9 )
+    {
+      v10 = (unsigned __int8 *)(*((_QWORD *)this + 2) + v6);
+      *((_QWORD *)this + 3) = v10;
+      *((_QWORD *)this + 4) = &v10[v9];
+      result = *v10;
+      goto LABEL_32;
+    }
+    goto LABEL_31;
+  }
+  v11 = (const void *)*((_QWORD *)this + 9);
+  v12 = *((_QWORD *)this + 10);
+  v13 = *((_QWORD *)this + 10) - (_QWORD)v11;
+  if ( v13 )
+  {
+    memmove(*((void **)this + 8), v11, v13);
+    v11 = (const void *)*((_QWORD *)this + 9);
+    v12 = *((_QWORD *)this + 10);
+  }
+  v14 = (std::filebuf *)*((_QWORD *)this + 8);
+  v15 = (char *)v14 + v12 - (_QWORD)v11;
+  *((_QWORD *)this + 9) = v15;
+  if ( v14 == (std::filebuf *)((char *)this + 88) )
+    v16 = 8;
+  else
+    v16 = *((_QWORD *)this + 12);
+  v17 = (char *)v14 + v16;
+  *((_QWORD *)this + 10) = v17;
+  v18 = (FILE *)*((_QWORD *)this + 15);
+  v19 = v17 - v15;
+  if ( v19 >= *((_QWORD *)this + 14) - v6 )
+    v19 = *((_QWORD *)this + 14) - v6;
+  *((_QWORD *)this + 18) = *((_QWORD *)this + 17);
+  v20 = fread(v15, 1u, v19, v18);
+  if ( v20 )
+  {
+    v21 = *((_QWORD *)this + 16);
+    if ( !v21 )
+    {
+      exception = (std::bad_cast *)__cxa_allocate_exception(8u);
+      std::bad_cast::bad_cast(exception);
+      __cxa_throw(
+        exception,
+        (struct type_info *)&`typeinfo for'std::bad_cast,
+        (void (*)(void *))&std::bad_cast::~bad_cast);
+    }
+    v22 = *((_QWORD *)this + 9) + v20;
+    *((_QWORD *)this + 10) = v22;
+    if ( (*(unsigned int (__fastcall **)(__int64, char *, _QWORD, size_t, char *, size_t, _QWORD, _QWORD *))(*(_QWORD *)v21 + 32LL))(
+           v21,
+           (char *)this + 136,
+           *((_QWORD *)this + 8),
+           v22,
+           (char *)this + 72,
+           *((_QWORD *)this + 2) + v6,
+           *((_QWORD *)this + 14) + *((_QWORD *)this + 2),
+           v27) == 3 )
+    {
+      v23 = (unsigned __int8 *)*((_QWORD *)this + 8);
+      v24 = *((_QWORD *)this + 10);
+      *((_QWORD *)this + 2) = v23;
+LABEL_30:
+      *((_QWORD *)this + 3) = v23;
+      *((_QWORD *)this + 4) = v24;
+      result = *v23;
+      goto LABEL_32;
+    }
+    v24 = v27[0];
+    v23 = (unsigned __int8 *)&(*v8)[v6];
+    if ( (unsigned __int8 *)v27[0] != v23 )
+      goto LABEL_30;
+  }
+LABEL_31:
+  result = -1;
+LABEL_32:
+  if ( *v8 == &v26 )
+  {
+    *((_OWORD *)this + 1) = 0;
+    *((_QWORD *)this + 4) = 0;
+  }
+  return result;
+}
+
+
+// Address: 0xdd1230 | Name: _ZNSt3__113basic_filebufIcNS_11char_traitsIcEEE9pbackfailEi
+std::filebuf::int_type __fastcall std::filebuf::pbackfail(std::filebuf *this, std::filebuf::int_type __c)
+{
+  std::filebuf::int_type result; // eax
+  unsigned __int64 v3; // rcx
+  _BYTE *v4; // rcx
+
+  result = -1;
+  if ( *((_QWORD *)this + 15) )
+  {
+    v3 = *((_QWORD *)this + 3);
+    if ( *((_QWORD *)this + 2) < v3 )
+    {
+      if ( __c == -1 )
+      {
+        *((_QWORD *)this + 3) = v3 - 1;
+        return 0;
+      }
+      else if ( (*((_BYTE *)this + 152) & 0x10) != 0 || *(_BYTE *)(v3 - 1) == (_BYTE)__c )
+      {
+        v4 = (_BYTE *)(v3 - 1);
+        *((_QWORD *)this + 3) = v4;
+        *v4 = __c;
+        return __c;
+      }
+    }
+  }
+  return result;
+}
+
+
+// Address: 0xdd1280 | Name: _ZNSt3__113basic_filebufIcNS_11char_traitsIcEEE8overflowEi
+std::filebuf::int_type __fastcall std::filebuf::overflow(std::filebuf *this, std::filebuf::int_type __c)
+{
+  unsigned __int64 v3; // rcx
+  _BYTE *v4; // rax
+  _QWORD *v5; // r14
+  __int64 v6; // rbx
+  __int64 *v7; // r15
+  _BYTE *v8; // rdx
+  char *v9; // rcx
+  size_t v10; // rbp
+  size_t v11; // rcx
+  std::filebuf::int_type result; // eax
+  _BYTE *v13; // rax
+  __int64 v14; // r9
+  __int64 v15; // rdi
+  unsigned int v16; // eax
+  const void *v17; // rdi
+  unsigned int v18; // ebp
+  const void *v19; // rdi
+  __int64 v20; // rbx
+  const void *v21; // rdx
+  __int64 v22; // rcx
+  __int64 v23; // rdi
+  size_t v24; // rbp
+  std::bad_cast *exception; // rbx
+  char v26; // [rsp+Fh] [rbp-59h] BYREF
+  const void *v27; // [rsp+10h] [rbp-58h] BYREF
+  _QWORD *v28; // [rsp+18h] [rbp-50h]
+  __int64 v29; // [rsp+20h] [rbp-48h] BYREF
+  __int64 v30; // [rsp+28h] [rbp-40h]
+  _BYTE *v31; // [rsp+30h] [rbp-38h]
+
+  if ( !*((_QWORD *)this + 15) )
+    return -1;
+  if ( (*((_BYTE *)this + 156) & 0x10) != 0 )
+  {
+    v5 = (_QWORD *)((char *)this + 40);
+    v4 = (_BYTE *)*((_QWORD *)this + 5);
+    v6 = *((_QWORD *)this + 7);
+    v7 = (__int64 *)((char *)this + 56);
+    v8 = v4;
+  }
+  else
+  {
+    *((_OWORD *)this + 1) = 0;
+    *((_QWORD *)this + 4) = 0;
+    v3 = *((_QWORD *)this + 12);
+    if ( v3 < 9 )
+    {
+      v5 = (_QWORD *)((char *)this + 40);
+      *(_OWORD *)((char *)this + 40) = 0;
+      *((_QWORD *)this + 7) = 0;
+      v7 = (__int64 *)((char *)this + 56);
+      v4 = 0;
+      v6 = 0;
+      v8 = 0;
+    }
+    else
+    {
+      if ( *((_BYTE *)this + 162) )
+      {
+        v4 = (_BYTE *)*((_QWORD *)this + 8);
+      }
+      else
+      {
+        v4 = (_BYTE *)*((_QWORD *)this + 13);
+        v3 = *((_QWORD *)this + 14);
+      }
+      v6 = (__int64)&v4[v3 - 1];
+      *((_QWORD *)this + 6) = v4;
+      v5 = (_QWORD *)((char *)this + 40);
+      *((_QWORD *)this + 5) = v4;
+      v7 = (__int64 *)((char *)this + 56);
+      *((_QWORD *)this + 7) = v6;
+      v8 = v4;
+    }
+    *((_DWORD *)this + 39) = 16;
+  }
+  v9 = (char *)*((_QWORD *)this + 6);
+  if ( __c != -1 )
+  {
+    if ( !v9 )
+    {
+      v9 = &v26;
+      *((_QWORD *)this + 6) = &v26;
+      *((_QWORD *)this + 5) = &v26;
+      *((_QWORD *)this + 7) = &v27;
+    }
+    *v9 = __c;
+    v4 = (_BYTE *)*((_QWORD *)this + 5);
+    v9 = (char *)(*((_QWORD *)this + 6) + 1LL);
+    *((_QWORD *)this + 6) = v9;
+  }
+  v10 = v9 - v4;
+  if ( v9 == v4 )
+    goto LABEL_19;
+  v31 = v8;
+  if ( *((_BYTE *)this + 162) )
+  {
+    v11 = fwrite(v4, 1u, v10, *((FILE **)this + 15));
+    result = -1;
+    if ( v11 != v10 )
+      return result;
+    goto LABEL_18;
+  }
+  v30 = v6;
+  v28 = v5;
+  v14 = *((_QWORD *)this + 8);
+  v29 = v14;
+  v15 = *((_QWORD *)this + 16);
+  if ( !v15 )
+  {
+LABEL_36:
+    exception = (std::bad_cast *)__cxa_allocate_exception(8u);
+    std::bad_cast::bad_cast(exception);
+    __cxa_throw(
+      exception,
+      (struct type_info *)&`typeinfo for'std::bad_cast,
+      (void (*)(void *))&std::bad_cast::~bad_cast);
+  }
+  v16 = (*(__int64 (__fastcall **)(__int64, char *, _BYTE *, char *, const void **, __int64, __int64, __int64 *))(*(_QWORD *)v15 + 24LL))(
+          v15,
+          (char *)this + 136,
+          v4,
+          v9,
+          &v27,
+          v14,
+          v14 + *((_QWORD *)this + 12),
+          &v29);
+  v17 = (const void *)*((_QWORD *)this + 5);
+  if ( v27 == v17 )
+    return -1;
+  v18 = v16;
+  while ( v18 != 3 )
+  {
+    if ( v18 > 1 )
+      return -1;
+    v19 = (const void *)*((_QWORD *)this + 8);
+    v20 = v29 - (_QWORD)v19;
+    if ( fwrite(v19, 1u, v29 - (_QWORD)v19, *((FILE **)this + 15)) != v20 )
+      return -1;
+    if ( v18 != 1 )
+      goto LABEL_33;
+    v21 = v27;
+    v22 = *((_QWORD *)this + 6);
+    *v28 = v27;
+    *v7 = v22;
+    *((_QWORD *)this + 6) = v22;
+    v23 = *((_QWORD *)this + 16);
+    if ( !v23 )
+      goto LABEL_36;
+    v18 = (*(__int64 (__fastcall **)(__int64, char *, const void *, __int64, const void **, _QWORD, _QWORD, __int64 *))(*(_QWORD *)v23 + 24LL))(
+            v23,
+            (char *)this + 136,
+            v21,
+            v22,
+            &v27,
+            *((_QWORD *)this + 8),
+            *((_QWORD *)this + 8) + *((_QWORD *)this + 12),
+            &v29);
+    v17 = (const void *)*((_QWORD *)this + 5);
+    if ( v27 == v17 )
+      return -1;
+  }
+  v24 = *((_QWORD *)this + 6) - (_QWORD)v17;
+  if ( fwrite(v17, 1u, v24, *((FILE **)this + 15)) != v24 )
+    return -1;
+LABEL_33:
+  v5 = v28;
+  v6 = v30;
+LABEL_18:
+  v13 = v31;
+  *((_QWORD *)this + 6) = v31;
+  *v5 = v13;
+  *v7 = v6;
+LABEL_19:
+  result = 0;
+  if ( __c != -1 )
+    return __c;
+  return result;
+}
+
+
+// Address: 0xf9ad30 | Name: _ZNSt3__113basic_filebufIcNS_11char_traitsIcEEE4openEPKcj
+std::filebuf *__fastcall std::filebuf::open(std::filebuf *this, const char *__s, std::ios_base::openmode __mode)
+{
+  std::filebuf *result; // rax
+  const char *v5; // rcx
+  FILE *v6; // rax
+
+  if ( *((_QWORD *)this + 15) )
+    return 0;
+  result = 0;
+  v5 = "w";
+  switch ( __mode & 0xFFFFFFFD )
+  {
+    case 1u:
+    case 0x11u:
+      v5 = "a";
+      goto LABEL_16;
+    case 5u:
+    case 0x15u:
+      v5 = "ab";
+      goto LABEL_16;
+    case 8u:
+      v5 = "r";
+      goto LABEL_16;
+    case 9u:
+    case 0x19u:
+      v5 = "a+";
+      goto LABEL_16;
+    case 0xCu:
+      v5 = "rb";
+      goto LABEL_16;
+    case 0xDu:
+    case 0x1Du:
+      v5 = "a+b";
+      goto LABEL_16;
+    case 0x10u:
+    case 0x30u:
+      goto LABEL_16;
+    case 0x14u:
+    case 0x34u:
+      v5 = "wb";
+      goto LABEL_16;
+    case 0x18u:
+      v5 = "r+";
+      goto LABEL_16;
+    case 0x1Cu:
+      v5 = "r+b";
+      goto LABEL_16;
+    case 0x38u:
+      v5 = "w+";
+      goto LABEL_16;
+    case 0x3Cu:
+      v5 = "w+b";
+LABEL_16:
+      v6 = fopen(__s, v5);
+      *((_QWORD *)this + 15) = v6;
+      if ( !v6 )
+        return 0;
+      *((_DWORD *)this + 38) = __mode;
+      if ( (__mode & 2) != 0 && fseek(v6, 0, 2) )
+      {
+        fclose(*((FILE **)this + 15));
+        *((_QWORD *)this + 15) = 0;
+        return 0;
+      }
+      result = this;
+      break;
+    default:
+      return result;
+  }
+  return result;
+}
+
+
+// Address: 0x27bcca0 | Name: _ZNSt3__113basic_filebufIcNS_11char_traitsIcEEE4swapERS3_
+void __fastcall std::filebuf::swap(std::filebuf *this, std::filebuf *__rhs)
+{
+  std::filebuf *v4; // rdx
+  char *v5; // r9
+  char *v6; // rcx
+  char *v7; // r8
+  __int64 v8; // rax
+  __int64 v9; // rax
+  __int64 v10; // rdi
+  __int64 v11; // r10
+  __int64 v12; // rsi
+  __int64 v13; // rax
+  char *v14; // r11
+  __int128 v15; // xmm0
+  __int128 v16; // xmm0
+  __int64 v17; // rax
+  __int64 v18; // rax
+  __int64 v19; // rax
+  __int64 v20; // rax
+  char *v21; // rcx
+  char *v22; // rax
+  char *v23; // rcx
+  char *v24; // rax
+  char *v25; // rcx
+  __int64 v26; // rax
+  char *v27; // rcx
+
+  std::streambuf::swap(this);
+  v4 = (std::filebuf *)*((_QWORD *)this + 8);
+  v5 = (char *)this + 88;
+  v6 = (char *)*((_QWORD *)__rhs + 8);
+  v7 = (char *)__rhs + 88;
+  if ( v4 == (std::filebuf *)((char *)this + 88) || v6 == v7 )
+  {
+    v10 = *((_QWORD *)this + 9) - (_QWORD)v4;
+    v11 = *((_QWORD *)this + 10) - (_QWORD)v4;
+    v12 = *((_QWORD *)__rhs + 9) - (_QWORD)v6;
+    v13 = *((_QWORD *)__rhs + 10) - (_QWORD)v6;
+    if ( v4 == (std::filebuf *)v5 )
+    {
+      v14 = (char *)__rhs + 88;
+      if ( v6 != v7 )
+      {
+        *((_QWORD *)this + 8) = v6;
+        *((_QWORD *)__rhs + 8) = v7;
+        v4 = (std::filebuf *)*((_QWORD *)this + 8);
+        v14 = (char *)__rhs + 88;
+      }
+    }
+    else if ( v6 == v7 )
+    {
+      *((_QWORD *)__rhs + 8) = v4;
+      *((_QWORD *)this + 8) = v5;
+      v14 = (char *)*((_QWORD *)__rhs + 8);
+      v4 = (std::filebuf *)((char *)this + 88);
+    }
+    else
+    {
+      v14 = (char *)*((_QWORD *)__rhs + 8);
+    }
+    *((_QWORD *)this + 9) = (char *)v4 + v12;
+    *((_QWORD *)this + 10) = (char *)v4 + v13;
+    *((_QWORD *)__rhs + 9) = &v14[v10];
+    *((_QWORD *)__rhs + 10) = &v14[v11];
+  }
+  else
+  {
+    *((_QWORD *)this + 8) = v6;
+    *((_QWORD *)__rhs + 8) = v4;
+    v8 = *((_QWORD *)this + 9);
+    *((_QWORD *)this + 9) = *((_QWORD *)__rhs + 9);
+    *((_QWORD *)__rhs + 9) = v8;
+    v9 = *((_QWORD *)this + 10);
+    *((_QWORD *)this + 10) = *((_QWORD *)__rhs + 10);
+    *((_QWORD *)__rhs + 10) = v9;
+  }
+  v15 = *((_OWORD *)this + 6);
+  *((_OWORD *)this + 6) = *((_OWORD *)__rhs + 6);
+  *((_OWORD *)__rhs + 6) = v15;
+  v16 = *((_OWORD *)this + 7);
+  *((_OWORD *)this + 7) = *((_OWORD *)__rhs + 7);
+  *((_OWORD *)__rhs + 7) = v16;
+  v17 = *((_QWORD *)this + 16);
+  *((_QWORD *)this + 16) = *((_QWORD *)__rhs + 16);
+  *((_QWORD *)__rhs + 16) = v17;
+  v18 = *((_QWORD *)this + 17);
+  *((_QWORD *)this + 17) = *((_QWORD *)__rhs + 17);
+  *((_QWORD *)__rhs + 17) = v18;
+  v19 = *((_QWORD *)this + 18);
+  *((_QWORD *)this + 18) = *((_QWORD *)__rhs + 18);
+  *((_QWORD *)__rhs + 18) = v19;
+  LODWORD(v19) = *((_DWORD *)this + 38);
+  *((_DWORD *)this + 38) = *((_DWORD *)__rhs + 38);
+  *((_DWORD *)__rhs + 38) = v19;
+  LODWORD(v19) = *((_DWORD *)this + 39);
+  *((_DWORD *)this + 39) = *((_DWORD *)__rhs + 39);
+  *((_DWORD *)__rhs + 39) = v19;
+  LOBYTE(v19) = *((_BYTE *)this + 160);
+  *((_BYTE *)this + 160) = *((_BYTE *)__rhs + 160);
+  *((_BYTE *)__rhs + 160) = v19;
+  LOBYTE(v19) = *((_BYTE *)this + 161);
+  *((_BYTE *)this + 161) = *((_BYTE *)__rhs + 161);
+  *((_BYTE *)__rhs + 161) = v19;
+  LOBYTE(v19) = *((_BYTE *)this + 162);
+  *((_BYTE *)this + 162) = *((_BYTE *)__rhs + 162);
+  *((_BYTE *)__rhs + 162) = v19;
+  if ( *((char **)this + 2) == v7 )
+  {
+    v22 = (char *)this + *((_QWORD *)this + 3) - (_QWORD)__rhs;
+    v23 = (char *)this + *((_QWORD *)this + 4) - (_QWORD)__rhs;
+    *((_QWORD *)this + 2) = v5;
+    *((_QWORD *)this + 3) = v22;
+    *((_QWORD *)this + 4) = v23;
+    if ( *((char **)__rhs + 2) == v5 )
+      goto LABEL_17;
+  }
+  else
+  {
+    if ( *((char **)this + 5) != v7 )
+    {
+      if ( *((char **)__rhs + 2) != v5 )
+        goto LABEL_14;
+LABEL_17:
+      v24 = (char *)__rhs + *((_QWORD *)__rhs + 3) - (_QWORD)this;
+      v25 = (char *)__rhs + *((_QWORD *)__rhs + 4) - (_QWORD)v5;
+      *((_QWORD *)__rhs + 2) = v7;
+      *((_QWORD *)__rhs + 3) = v24;
+      *((_QWORD *)__rhs + 4) = v25 + 88;
+      return;
+    }
+    v26 = *((_QWORD *)this + 6) - (_QWORD)v7;
+    v27 = (char *)this + *((_QWORD *)this + 7) - (_QWORD)__rhs;
+    *((_QWORD *)this + 5) = v5;
+    *((_QWORD *)this + 7) = v27;
+    *((_QWORD *)this + 6) = (char *)this + v26 + 88;
+    if ( *((char **)__rhs + 2) == v5 )
+      goto LABEL_17;
+  }
+LABEL_14:
+  if ( *((char **)__rhs + 5) == v5 )
+  {
+    v20 = *((_QWORD *)__rhs + 6) - (_QWORD)v5;
+    v21 = (char *)__rhs + *((_QWORD *)__rhs + 7) - (_QWORD)this;
+    *((_QWORD *)__rhs + 5) = v7;
+    *((_QWORD *)__rhs + 7) = v21;
+    *((_QWORD *)__rhs + 6) = (char *)__rhs + v20 + 88;
+  }
+}
+
+

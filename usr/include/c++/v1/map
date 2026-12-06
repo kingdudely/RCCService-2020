@@ -1,0 +1,232 @@
+// Address: 0xf97480 | Name: _ZNK3RBX7Network17StreamedInRegions26getFurthestPlaneFromRegionERKNS_12StreamRegion2IdERS3_S6_
+int __fastcall RBX::Network::StreamedInRegions::getFurthestPlaneFromRegion(
+        const RBX::Network::StreamedInRegions *this,
+        const RBX::StreamRegion::Id *fromRegion,
+        RBX::StreamRegion::Id *minExtent,
+        RBX::StreamRegion::Id *maxExtent)
+{
+  std::__tree_end_node<std::__tree_node_base<void *> *>::pointer left; // rbp
+  unsigned int left_high; // r8d
+  unsigned int v6; // r9d
+  int v7; // r10d
+  std::__compressed_pair<std::__tree_end_node<std::__tree_node_base<void *> *>> *p_pair1; // rax
+  int result; // eax
+  std::__tree_node_base<void *> *v10; // rbp
+  unsigned int v11; // r11d
+  std::__tree_end_node<std::__tree_node_base<void *> *>::pointer v12; // rbx
+  std::__compressed_pair<std::__tree_end_node<std::__tree_node_base<void *> *>> *v13; // rax
+  std::__tree_node_base<void *> *v14; // rbx
+  unsigned int v15; // r14d
+  std::__tree_end_node<std::__tree_node_base<void *> *>::pointer v16; // rax
+  std::__compressed_pair<std::__tree_end_node<std::__tree_node_base<void *> *>> *v17; // rdi
+  std::__tree_node_base<void *> *v18; // rax
+  int v19; // edi
+  int v20; // esi
+  int v21; // ebp
+  int v22; // esi
+  unsigned int v23; // esi
+  int v24; // ebp
+  int v25; // esi
+  unsigned int v26; // eax
+  int v27; // ebp
+  int v28; // esi
+  RBX::StreamRegion::Id v29; // [rsp+0h] [rbp-48h]
+  RBX::StreamRegion::Id v30; // [rsp+10h] [rbp-38h]
+  RBX::StreamRegion::Id v31; // [rsp+20h] [rbp-28h]
+
+  if ( this->xA.__tree_.__pair3_.__value_ && this->yA.__tree_.__pair3_.__value_ && this->zA.__tree_.__pair3_.__value_ )
+  {
+    left = this->xA.__tree_.__pair1_.__value_.__left_;
+    left_high = HIDWORD(this->xA.__tree_.__begin_node_[3].__left_);
+    v6 = HIDWORD(this->yA.__tree_.__begin_node_[3].__left_);
+    v7 = HIDWORD(this->zA.__tree_.__begin_node_[3].__left_);
+    if ( left )
+    {
+      do
+      {
+        p_pair1 = (std::__compressed_pair<std::__tree_end_node<std::__tree_node_base<void *> *>> *)left;
+        left = left->__right_;
+      }
+      while ( left );
+    }
+    else
+    {
+      p_pair1 = &this->xA.__tree_.__pair1_;
+      do
+      {
+        v10 = (std::__tree_node_base<void *> *)p_pair1;
+        p_pair1 = (std::__compressed_pair<std::__tree_end_node<std::__tree_node_base<void *> *>> *)p_pair1[2].__value_.__left_;
+      }
+      while ( p_pair1->__value_.__left_ == v10 );
+    }
+    v11 = HIDWORD(p_pair1[3].__value_.__left_);
+    v12 = this->yA.__tree_.__pair1_.__value_.__left_;
+    if ( v12 )
+    {
+      do
+      {
+        v13 = (std::__compressed_pair<std::__tree_end_node<std::__tree_node_base<void *> *>> *)v12;
+        v12 = v12->__right_;
+      }
+      while ( v12 );
+    }
+    else
+    {
+      v13 = &this->yA.__tree_.__pair1_;
+      do
+      {
+        v14 = (std::__tree_node_base<void *> *)v13;
+        v13 = (std::__compressed_pair<std::__tree_end_node<std::__tree_node_base<void *> *>> *)v13[2].__value_.__left_;
+      }
+      while ( v13->__value_.__left_ == v14 );
+    }
+    v15 = HIDWORD(v13[3].__value_.__left_);
+    v16 = this->zA.__tree_.__pair1_.__value_.__left_;
+    if ( v16 )
+    {
+      do
+      {
+        v17 = (std::__compressed_pair<std::__tree_end_node<std::__tree_node_base<void *> *>> *)v16;
+        v16 = v16->__right_;
+      }
+      while ( v16 );
+    }
+    else
+    {
+      v17 = &this->zA.__tree_.__pair1_;
+      do
+      {
+        v18 = (std::__tree_node_base<void *> *)v17;
+        v17 = (std::__compressed_pair<std::__tree_end_node<std::__tree_node_base<void *> *>> *)v17[2].__value_.__left_;
+      }
+      while ( v17->__value_.__left_ == v18 );
+    }
+    v19 = HIDWORD(v17[3].__value_.__left_);
+    v31 = *fromRegion;
+    v20 = *(_QWORD *)&fromRegion->internalValue.x;
+    v21 = left_high - v31.internalValue.x;
+    if ( (int)(left_high - v31.internalValue.x) < 1 )
+      v21 = v31.internalValue.x - left_high;
+    v22 = v20 - v11;
+    result = -v22;
+    if ( -v22 < 1 )
+      result = v22;
+    v23 = v11;
+    if ( v21 > result )
+      v23 = left_high;
+    if ( v21 >= result )
+      result = v21;
+    *(_QWORD *)&v30.internalValue.x = __PAIR64__(v15, v23);
+    *(_QWORD *)&v29.internalValue.x = __PAIR64__(v6, v23);
+    v29.internalValue.z = v7;
+    v30.internalValue.z = v19;
+    v24 = v6 - v31.internalValue.y;
+    if ( (int)(v6 - v31.internalValue.y) < 1 )
+      v24 = v31.internalValue.y - v6;
+    v25 = v15 - v31.internalValue.y;
+    if ( (int)(v15 - v31.internalValue.y) < 1 )
+      v25 = v31.internalValue.y - v15;
+    if ( v24 > result || v25 > result )
+    {
+      v26 = v15;
+      if ( v24 > v25 )
+        v26 = v6;
+      if ( v24 >= v25 )
+        v25 = v24;
+      v29.internalValue.z = v7;
+      v30.internalValue.z = v19;
+      *(_QWORD *)&v29.internalValue.x = __PAIR64__(v26, left_high);
+      *(_QWORD *)&v30.internalValue.x = __PAIR64__(v26, v11);
+      result = v25;
+    }
+    v27 = v7 - v31.internalValue.z;
+    if ( v7 - v31.internalValue.z < 1 )
+      v27 = v31.internalValue.z - v7;
+    v28 = v19 - v31.internalValue.z;
+    if ( v19 - v31.internalValue.z < 1 )
+      v28 = v31.internalValue.z - v19;
+    if ( v27 > result || v28 > result )
+    {
+      if ( v27 > v28 )
+        v19 = v7;
+      if ( v27 >= v28 )
+        v28 = v27;
+      v30.internalValue.z = v19;
+      v29.internalValue.z = v19;
+      *(_QWORD *)&v29.internalValue.x = __PAIR64__(v6, left_high);
+      *(_QWORD *)&v30.internalValue.x = __PAIR64__(v15, v11);
+      result = v28;
+    }
+    *minExtent = v29;
+    *maxExtent = v30;
+  }
+  else
+  {
+    *minExtent = *fromRegion;
+    *maxExtent = *fromRegion;
+    return 0;
+  }
+  return result;
+}
+
+
+// Address: 0x15ea5f0 | Name: _ZN3RBX9DataStore18getUpdateCacheSizeEv
+unsigned int __fastcall RBX::DataStore::getUpdateCacheSize(RBX::DataStore *this)
+{
+  return *((_DWORD *)this + 38);
+}
+
+
+// Address: 0x1a1e400 | Name: _ZNSt3__13mapIN5boost10filesystem4pathENS1_10shared_ptrIN3RBX8InstanceEEENS_4lessIS3_EENS_9allocatorINS_4pairIKS3_S7_EEEEE2atERSC_
+std::map<boost::filesystem::path,boost::shared_ptr<RBX::Instance>>::mapped_type *__fastcall std::map<boost::filesystem::path,boost::shared_ptr<RBX::Instance>>::at(
+        std::map<boost::filesystem::path,boost::shared_ptr<RBX::Instance>> *this,
+        const std::map<boost::filesystem::path,boost::shared_ptr<RBX::Instance>>::key_type *__k)
+{
+  std::__tree_end_node<std::__tree_node_base<void *> *>::pointer left; // r12
+  std::__compressed_pair<std::__tree_end_node<std::__tree_node_base<void *> *>> *p_pair1; // r14
+  std::__tree_node_base<void *> *right; // rax
+  std::logic_error *exception; // rbx
+
+  left = this->__tree_.__pair1_.__value_.__left_;
+  if ( !left )
+    goto LABEL_9;
+  p_pair1 = &this->__tree_.__pair1_;
+  while ( boost::filesystem::path::compare(__k, (const boost::filesystem::path *)&left[1]) < 0 )
+  {
+    right = left->__left_;
+    if ( !left->__left_ )
+      goto LABEL_9;
+LABEL_3:
+    p_pair1 = (std::__compressed_pair<std::__tree_end_node<std::__tree_node_base<void *> *>> *)left;
+    left = right;
+  }
+  if ( boost::filesystem::path::compare((const boost::filesystem::path *)&left[1], __k) < 0 )
+  {
+    right = left->__right_;
+    if ( !right )
+      goto LABEL_9;
+    left = (std::__tree_end_node<std::__tree_node_base<void *> *>::pointer)((char *)left + 8);
+    goto LABEL_3;
+  }
+  if ( !p_pair1->__value_.__left_ )
+  {
+LABEL_9:
+    exception = (std::logic_error *)__cxa_allocate_exception(0x10u);
+    std::logic_error::logic_error(exception, "map::at:  key not found");
+    *(_QWORD *)exception = (char *)&`vtable for'std::out_of_range + 16;
+    __cxa_throw(
+      exception,
+      (struct type_info *)&`typeinfo for'std::out_of_range,
+      (void (*)(void *))&std::out_of_range::~out_of_range);
+  }
+  return (std::map<boost::filesystem::path,boost::shared_ptr<RBX::Instance>>::mapped_type *)&p_pair1->__value_.__left_[1].__is_black_;
+}
+
+
+// Address: 0x1fdc890 | Name: _ZN3RBX8Graphics12SceneUpdater24arePartsWaitingForAssetsEv
+bool __fastcall RBX::Graphics::SceneUpdater::arePartsWaitingForAssets(RBX::Graphics::SceneUpdater *this)
+{
+  return *((_QWORD *)this + 78) != 0;
+}
+
+

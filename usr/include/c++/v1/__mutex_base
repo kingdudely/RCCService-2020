@@ -1,0 +1,40 @@
+// Address: 0x11edd60 | Name: _ZN3RBX24ClientFuzzySecurityTokenC2Ey
+void __fastcall RBX::ClientFuzzySecurityToken::ClientFuzzySecurityToken(
+        RBX::ClientFuzzySecurityToken *this,
+        unsigned __int64 inTag)
+{
+  *((_OWORD *)&this->tokenMutex.__m_.__align + 1) = 0;
+  *(_OWORD *)&this->tokenMutex.__m_.__data.__lock = 0;
+  this->tokenMutex.__m_.__data.__list.__next = 0;
+  this->tag.asFull = inTag;
+}
+
+
+// Address: 0x2570190 | Name: _ZNSt3__118condition_variable10wait_untilINS_6chrono12steady_clockENS2_8durationIxNS_5ratioILl1ELl1000000000EEEEEEENS_9cv_statusERNS_11unique_lockINS_5mutexEEERKNS2_10time_pointIT_T0_EE
+std::cv_status __fastcall std::condition_variable::wait_until<std::chrono::steady_clock,std::chrono::duration<long long,std::ratio<1l,1000000000l>>>(
+        std::condition_variable *this,
+        std::unique_lock<std::mutex> *__lk,
+        const std::chrono::time_point<std::chrono::steady_clock,std::chrono::duration<long long,std::ratio<1,1000000000> > > *__t)
+{
+  __int64 v4; // rax
+  __int64 v5; // rbx
+  __int64 v6; // rax
+  __int64 v7; // rdx
+
+  v4 = std::chrono::steady_clock::now((std::chrono::steady_clock *)this);
+  v5 = __t->__d_.__rep_ - v4;
+  if ( __t->__d_.__rep_ > v4 )
+  {
+    std::chrono::steady_clock::now((std::chrono::steady_clock *)this);
+    v6 = std::chrono::system_clock::now((std::chrono::system_clock *)this);
+    if ( 9.223372036854775807e18 - (long double)v5 <= (long double)v6 * 1000.0 )
+      v7 = 0x7FFFFFFFFFFFFFFFLL;
+    else
+      v7 = v5 + 1000 * v6;
+    std::condition_variable::__do_timed_wait(this, __lk, v7);
+    std::chrono::steady_clock::now((std::chrono::steady_clock *)this);
+  }
+  return std::chrono::steady_clock::now((std::chrono::steady_clock *)this) >= __t->__d_.__rep_;
+}
+
+

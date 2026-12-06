@@ -1,0 +1,30 @@
+// Address: 0x13709d0 | Name: _ZN5boost6detail8function21function_obj_invoker2INS_9algorithm6detail13token_finderFIZN3RBX18BatchAssetApiState17setDisabledParamsERKNSt3__112basic_stringIcNS8_11char_traitsIcEENS8_9allocatorIcEEEEE3$_2EENS_14iterator_rangeINS8_11__wrap_iterIPKcEEEESN_SN_E6invokeERNS1_15function_bufferESN_SN_
+std::__wrap_iter<const char *>::iterator_type __fastcall boost::detail::function::function_obj_invoker2<boost::algorithm::detail::token_finderF<RBX::BatchAssetApiState::setDisabledParams(std::string const&)::$_2>,boost::iterator_range<std::__wrap_iter<char const*>>,std::__wrap_iter<char const*>,std::__wrap_iter<char const*>>::invoke(
+        boost::detail::function::function_buffer *function_obj_ptr,
+        std::__wrap_iter<const char *> a0,
+        std::__wrap_iter<const char *> a1)
+{
+  std::__wrap_iter<const char *>::iterator_type i; // rax
+
+  if ( a0.__i != a1.__i )
+  {
+    while ( *a0.__i != 44 )
+    {
+      if ( a1.__i == ++a0.__i )
+        return a1.__i;
+    }
+  }
+  if ( a0.__i == a1.__i )
+    return a1.__i;
+  if ( HIDWORD(function_obj_ptr->bound_memfunc_ptr.memfunc_ptr) )
+    return a0.__i;
+  i = a0.__i;
+  while ( *i == 44 )
+  {
+    if ( a1.__i == ++i )
+      return a0.__i;
+  }
+  return a0.__i;
+}
+
+

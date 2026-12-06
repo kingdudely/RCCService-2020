@@ -1,0 +1,5488 @@
+// Address: 0xda2480 | Name: _ZN11CWebService39getSettingsApplicationNameWithoutSecretEv
+const char *__fastcall CWebService::getSettingsApplicationNameWithoutSecret(CWebService *this)
+{
+  unsigned __int64 v1; // rax
+  bool v4; // zf
+  const char *v5; // rdi
+
+  v1 = *((unsigned __int8 *)this + 592);
+  if ( (v1 & 1) != 0 )
+  {
+    if ( *((_QWORD *)this + 75) )
+      goto LABEL_3;
+  }
+  else if ( v1 >> 1 )
+  {
+LABEL_3:
+    if ( (v1 & 1) != 0 )
+      return (const char *)*((_QWORD *)this + 76);
+    else
+      return (char *)this + 593;
+  }
+  v4 = *((_BYTE *)this + 432) == 0;
+  v5 = "RCCServiceLinuxThumbnail";
+  if ( v4 )
+    return "RCCServiceLinux";
+  return v5;
+}
+
+
+// Address: 0xdb3ce0 | Name: _ZNK3RBX4Verb7getTextEv
+RBX::Verb *__fastcall RBX::Verb::getText(RBX::Verb *this)
+{
+  *(_OWORD *)&this->_vptr$Verb = 0;
+  this->container = 0;
+  return this;
+}
+
+
+// Address: 0xdd03d0 | Name: _ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EERKS9_PKS6_
+__int64 __fastcall std::operator+<char>(__int64 a1, unsigned __int8 *a2, const char *a3)
+{
+  unsigned __int64 v4; // rbx
+  size_t v5; // rbx
+  size_t v6; // r13
+  const void *v7; // r15
+  unsigned __int64 v8; // r14
+  void *v9; // rbp
+  size_t v11; // r14
+  struct _Unwind_Exception *v12; // rbx
+  const char *v13; // [rsp+0h] [rbp-38h]
+
+  *(_OWORD *)a1 = 0;
+  *(_QWORD *)(a1 + 16) = 0;
+  v4 = *a2;
+  if ( (v4 & 1) != 0 )
+  {
+    v5 = *((_QWORD *)a2 + 1);
+    v6 = strlen(a3);
+    v7 = (const void *)*((_QWORD *)a2 + 2);
+  }
+  else
+  {
+    v5 = v4 >> 1;
+    v6 = strlen(a3);
+    v7 = a2 + 1;
+  }
+  v8 = v5 + v6;
+  if ( v5 + v6 >= 0xFFFFFFFFFFFFFFF0LL )
+  {
+    v12 = (struct _Unwind_Exception *)std::__basic_string_common<true>::__throw_length_error(a1);
+    if ( (*(_BYTE *)a1 & 1) != 0 )
+      operator delete(*(void **)(a1 + 16));
+    _Unwind_Resume(v12);
+  }
+  v13 = a3;
+  if ( v8 > 0x16 )
+  {
+    v11 = (v8 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v9 = operator new(v11);
+    *(_QWORD *)(a1 + 16) = v9;
+    *(_QWORD *)a1 = v11 | 1;
+    *(_QWORD *)(a1 + 8) = v5;
+    if ( !v5 )
+      goto LABEL_8;
+    goto LABEL_7;
+  }
+  *(_BYTE *)a1 = 2 * v5;
+  v9 = (void *)(a1 + 1);
+  if ( v5 )
+LABEL_7:
+    memcpy(v9, v7, v5);
+LABEL_8:
+  *((_BYTE *)v9 + v5) = 0;
+  std::string::append(a1, v13, v6);
+  return a1;
+}
+
+
+// Address: 0xe4d280 | Name: _ZN3rbx14implementation12typed_holderINSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEE18moveConstruct_funcEPcSA_
+void __fastcall rbx::implementation::typed_holder<std::string>::moveConstruct_func(char *src, char *dest)
+{
+  *((_QWORD *)dest + 2) = *((_QWORD *)src + 2);
+  *(_OWORD *)dest = *(_OWORD *)src;
+  *(_OWORD *)src = 0;
+  *((_QWORD *)src + 2) = 0;
+}
+
+
+// Address: 0xe4d2a0 | Name: _ZN3rbx14implementation12typed_holderINSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEE13destruct_funcEPc
+void __fastcall rbx::implementation::typed_holder<std::string>::destruct_func(char *dest)
+{
+  if ( (*dest & 1) != 0 )
+    operator delete(*((void **)dest + 2));
+}
+
+
+// Address: 0xe5bdb0 | Name: _ZNSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE23__append_forward_unsafeIPwEERS5_T_S9_
+std::wstring *__fastcall std::wstring::__append_forward_unsafe<wchar_t *>(
+        std::wstring *this,
+        wchar_t *__first,
+        wchar_t *__last)
+{
+  unsigned __int64 v6; // rcx
+  unsigned __int64 v7; // r15
+  unsigned __int64 v8; // rsi
+  __int64 v9; // rax
+  char *v10; // rdx
+  unsigned __int64 v11; // rcx
+  char *v12; // rsi
+  unsigned __int64 v13; // rdx
+  unsigned __int64 v14; // r13
+  char *v15; // r11
+  char *v16; // rcx
+  unsigned __int64 v17; // rax
+  __int64 v18; // r8
+  unsigned __int64 v19; // r10
+  unsigned __int64 v20; // r9
+  __int64 v21; // rdx
+  __int64 v22; // rdi
+  __int64 v23; // rax
+  __int64 v24; // rbp
+  __int128 v25; // xmm1
+  __int128 v26; // xmm1
+  __int128 v27; // xmm1
+  __int128 v28; // xmm1
+  wchar_t *v29; // rax
+  __int64 v30; // rdi
+  __int64 v31; // rdx
+  __int64 v32; // rbp
+  __int128 v33; // xmm1
+  unsigned __int64 v34; // rsi
+  __int64 v35; // rdi
+  __int64 v36; // rdx
+  __int64 v37; // rax
+  wchar_t *v38; // rdx
+  unsigned __int64 v39; // r15
+  __int128 v41; // [rsp+10h] [rbp-48h] BYREF
+  void *ptr; // [rsp+20h] [rbp-38h]
+
+  v6 = *(unsigned __int8 *)this;
+  if ( (v6 & 1) != 0 )
+  {
+    v9 = *(_QWORD *)this;
+    v7 = *((_QWORD *)this + 1);
+    v8 = (*(_QWORD *)this & 0xFFFFFFFFFFFFFFFELL) - 1;
+  }
+  else
+  {
+    v7 = v6 >> 1;
+    v8 = 4;
+    LOBYTE(v9) = *(_BYTE *)this;
+  }
+  if ( __last != __first )
+  {
+    if ( (*(_BYTE *)this & 1) != 0 )
+    {
+      v11 = *((_QWORD *)this + 1);
+      v10 = (char *)*((_QWORD *)this + 2);
+      if ( v10 > (char *)__first )
+        goto LABEL_12;
+    }
+    else
+    {
+      v10 = (char *)this + 4;
+      v11 = v6 >> 1;
+      if ( (char *)this + 4 > (char *)__first )
+      {
+LABEL_12:
+        v14 = __last - __first;
+        if ( v8 - v7 < v14 )
+        {
+          std::wstring::__grow_by(this, v8, v7 + v14 - v8, v7, v7, 0, 0);
+          LOBYTE(v9) = *(_BYTE *)this;
+        }
+        if ( (v9 & 1) != 0 )
+          v15 = (char *)*((_QWORD *)this + 2);
+        else
+          v15 = (char *)this + 4;
+        v16 = &v15[4 * v7];
+        if ( __first == __last )
+          goto LABEL_42;
+        v17 = (unsigned __int64)((char *)(__last - 1) - (char *)__first) >> 2;
+        v18 = v7 + v17 + 1;
+        v19 = v17 + 1;
+        if ( v17 + 1 < 8 || v16 < (char *)&__first[v17 + 1] && &v15[4 * v7 + 4 + 4 * v17] > (char *)__first )
+          goto LABEL_34;
+        v20 = v19 & 0xFFFFFFFFFFFFFFF8LL;
+        v21 = ((unsigned __int8)(((v19 & 0xFFFFFFFFFFFFFFF8LL) - 8) >> 3) + 1) & 3;
+        if ( (v19 & 0xFFFFFFFFFFFFFFF8LL) - 8 >= 0x18 )
+        {
+          v23 = (__int64)&v15[4 * v7 + 112];
+          v24 = v21 - ((((v19 & 0xFFFFFFFFFFFFFFF8LL) - 8) >> 3) + 1);
+          v22 = 0;
+          do
+          {
+            v25 = *(_OWORD *)&__first[v22 + 4];
+            *(_OWORD *)&v15[4 * v7 + 4 * v22] = *(_OWORD *)&__first[v22];
+            *(_OWORD *)(v23 + 4 * v22 - 96) = v25;
+            v26 = *(_OWORD *)&__first[v22 + 12];
+            *(_OWORD *)(v23 + 4 * v22 - 80) = *(_OWORD *)&__first[v22 + 8];
+            *(_OWORD *)(v23 + 4 * v22 - 64) = v26;
+            v27 = *(_OWORD *)&__first[v22 + 20];
+            *(_OWORD *)(v23 + 4 * v22 - 48) = *(_OWORD *)&__first[v22 + 16];
+            *(_OWORD *)(v23 + 4 * v22 - 32) = v27;
+            v28 = *(_OWORD *)&__first[v22 + 28];
+            *(_OWORD *)(v23 + 4 * v22 - 16) = *(_OWORD *)&__first[v22 + 24];
+            *(_OWORD *)(v23 + 4 * v22) = v28;
+            v22 += 32;
+            v24 += 4;
+          }
+          while ( v24 );
+          if ( (((unsigned __int8)(((v19 & 0xFFFFFFFFFFFFFFF8LL) - 8) >> 3) + 1) & 3) == 0 )
+            goto LABEL_32;
+        }
+        else
+        {
+          v22 = 0;
+          if ( (((unsigned __int8)(((v19 & 0xFFFFFFFFFFFFFFF8LL) - 8) >> 3) + 1) & 3) == 0 )
+          {
+LABEL_32:
+            if ( v19 == v20 )
+            {
+LABEL_41:
+              v16 = &v15[4 * v18];
+LABEL_42:
+              *(_DWORD *)v16 = 0;
+              v39 = v14 + v7;
+              if ( (*(_BYTE *)this & 1) != 0 )
+                *((_QWORD *)this + 1) = v39;
+              else
+                *(_BYTE *)this = 2 * v39;
+              return this;
+            }
+            v16 += 4 * v20;
+            __first += v20;
+LABEL_34:
+            v34 = (char *)(__last - 1) - (char *)__first;
+            if ( (((unsigned __int8)((unsigned int)v34 >> 2) + 1) & 7) != 0 )
+            {
+              v35 = 0;
+              v36 = 0;
+              do
+              {
+                *(_DWORD *)&v16[4 * v35] = __first[v35];
+                v36 -= 4;
+                ++v35;
+              }
+              while ( (((unsigned __int8)((unsigned int)v34 >> 2) + 1) & 7) != v35 );
+              v16 -= v36;
+              __first = (wchar_t *)((char *)__first - v36);
+            }
+            if ( v34 >= 0x1C )
+            {
+              v37 = 0;
+              do
+              {
+                *(_DWORD *)&v16[v37 * 4] = __first[v37];
+                *(_DWORD *)&v16[v37 * 4 + 4] = __first[v37 + 1];
+                *(_DWORD *)&v16[v37 * 4 + 8] = __first[v37 + 2];
+                *(_DWORD *)&v16[v37 * 4 + 12] = __first[v37 + 3];
+                *(_DWORD *)&v16[v37 * 4 + 16] = __first[v37 + 4];
+                *(_DWORD *)&v16[v37 * 4 + 20] = __first[v37 + 5];
+                *(_DWORD *)&v16[v37 * 4 + 24] = __first[v37 + 6];
+                *(_DWORD *)&v16[v37 * 4 + 28] = __first[v37 + 7];
+                v38 = &__first[v37 + 8];
+                v37 += 8;
+              }
+              while ( v38 != __last );
+            }
+            goto LABEL_41;
+          }
+        }
+        v29 = &__first[v22 + 4];
+        v30 = (__int64)&v15[4 * v7 + 16 + 4 * v22];
+        v31 = -v21;
+        v32 = 0;
+        do
+        {
+          v33 = *(_OWORD *)&v29[v32];
+          *(_OWORD *)(v30 + v32 * 4 - 16) = *(_OWORD *)&v29[v32 - 4];
+          *(_OWORD *)(v30 + v32 * 4) = v33;
+          v32 += 8;
+          ++v31;
+        }
+        while ( v31 );
+        goto LABEL_32;
+      }
+    }
+    if ( &v10[4 * v11] <= (char *)__first )
+      goto LABEL_12;
+    v41 = 0;
+    ptr = 0;
+    std::wstring::__init<wchar_t *>((std::wstring *)&v41, __first, __last);
+    if ( (v41 & 1) != 0 )
+    {
+      v12 = (char *)ptr;
+      v13 = *((_QWORD *)&v41 + 1);
+    }
+    else
+    {
+      v13 = (unsigned __int64)(unsigned __int8)v41 >> 1;
+      v12 = (char *)&v41 + 4;
+    }
+    std::wstring::append(this, v12, v13);
+    if ( (v41 & 1) != 0 )
+      operator delete(ptr);
+  }
+  return this;
+}
+
+
+// Address: 0xe5c110 | Name: _ZNSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6__initIPwEENS_9enable_ifIXsr21__is_forward_iteratorIT_EE5valueEvE4typeES9_S9_
+std::enable_if<true,void>::type __fastcall std::wstring::__init<wchar_t *>(
+        std::wstring *this,
+        wchar_t *__first,
+        wchar_t *__last)
+{
+  unsigned __int64 v3; // r12
+  wchar_t *v5; // rbx
+  _DWORD *v6; // r15
+  unsigned __int64 v7; // r13
+  _DWORD *v8; // rax
+  unsigned __int64 v9; // r10
+  unsigned __int64 v10; // rcx
+  _DWORD *v11; // rdx
+  char *v12; // r9
+  __int64 v13; // rcx
+  __int64 v14; // rdi
+  __int64 v15; // rcx
+  wchar_t *v16; // rax
+  unsigned __int64 v17; // r8
+  __int64 v18; // rsi
+  __int64 v19; // rdi
+  __int64 v20; // rdx
+  __int128 v21; // xmm1
+  __int128 v22; // xmm1
+  __int128 v23; // xmm1
+  __int128 v24; // xmm1
+  __int64 v25; // rdx
+  __int64 v26; // rsi
+  __int128 v27; // xmm1
+  std::logic_error *exception; // rbx
+
+  v3 = __last - __first;
+  if ( v3 > 0x3FFFFFFFFFFFFFEFLL )
+  {
+    std::__basic_string_common<true>::__throw_length_error(this);
+    goto LABEL_32;
+  }
+  v5 = __first;
+  if ( v3 <= 4 )
+  {
+    *(_BYTE *)this = (unsigned __int64)((char *)__last - (char *)__first) >> 1;
+    v6 = (_DWORD *)((char *)this + 4);
+    if ( __first == __last )
+      goto LABEL_29;
+LABEL_7:
+    v9 = ((unsigned __int64)((char *)(__last - 1) - (char *)__first) >> 2) + 1;
+    if ( v9 < 8
+      || (v10 = ((char *)(__last - 1) - (char *)__first) & 0xFFFFFFFFFFFFFFFCLL,
+          v6 < (wchar_t *)((char *)__first + v10 + 4))
+      && (_DWORD *)((char *)v6 + v10 + 4) > __first )
+    {
+      v11 = v6;
+      goto LABEL_11;
+    }
+    v17 = v9 & 0xFFFFFFFFFFFFFFF8LL;
+    v18 = ((unsigned __int8)(((v9 & 0xFFFFFFFFFFFFFFF8LL) - 8) >> 3) + 1) & 3;
+    if ( (v9 & 0xFFFFFFFFFFFFFFF8LL) - 8 >= 0x18 )
+    {
+      v20 = v18 - ((((v9 & 0xFFFFFFFFFFFFFFF8LL) - 8) >> 3) + 1);
+      v19 = 0;
+      do
+      {
+        v21 = *(_OWORD *)&v5[v19 + 4];
+        *(_OWORD *)&v6[v19] = *(_OWORD *)&v5[v19];
+        *(_OWORD *)&v6[v19 + 4] = v21;
+        v22 = *(_OWORD *)&v5[v19 + 12];
+        *(_OWORD *)&v6[v19 + 8] = *(_OWORD *)&v5[v19 + 8];
+        *(_OWORD *)&v6[v19 + 12] = v22;
+        v23 = *(_OWORD *)&v5[v19 + 20];
+        *(_OWORD *)&v6[v19 + 16] = *(_OWORD *)&v5[v19 + 16];
+        *(_OWORD *)&v6[v19 + 20] = v23;
+        v24 = *(_OWORD *)&v5[v19 + 28];
+        *(_OWORD *)&v6[v19 + 24] = *(_OWORD *)&v5[v19 + 24];
+        *(_OWORD *)&v6[v19 + 28] = v24;
+        v19 += 32;
+        v20 += 4;
+      }
+      while ( v20 );
+      if ( (((unsigned __int8)(((v9 & 0xFFFFFFFFFFFFFFF8LL) - 8) >> 3) + 1) & 3) == 0 )
+        goto LABEL_27;
+    }
+    else
+    {
+      v19 = 0;
+      if ( (((unsigned __int8)(((v9 & 0xFFFFFFFFFFFFFFF8LL) - 8) >> 3) + 1) & 3) == 0 )
+      {
+LABEL_27:
+        if ( v9 == v17 )
+        {
+LABEL_28:
+          v6 += v9;
+          goto LABEL_29;
+        }
+        v5 += v17;
+        v11 = &v6[v17];
+LABEL_11:
+        v12 = (char *)((char *)(__last - 1) - (char *)v5);
+        if ( (((unsigned __int8)((unsigned int)v12 >> 2) + 1) & 7) != 0 )
+        {
+          v13 = 0;
+          v14 = 0;
+          do
+          {
+            v11[v13] = v5[v13];
+            v14 -= 4;
+            ++v13;
+          }
+          while ( (((unsigned __int8)((unsigned int)v12 >> 2) + 1) & 7) != v13 );
+          v5 = (wchar_t *)((char *)v5 - v14);
+          v11 = (_DWORD *)((char *)v11 - v14);
+        }
+        if ( (unsigned __int64)v12 >= 0x1C )
+        {
+          v15 = 0;
+          do
+          {
+            v11[v15] = v5[v15];
+            v11[v15 + 1] = v5[v15 + 1];
+            v11[v15 + 2] = v5[v15 + 2];
+            v11[v15 + 3] = v5[v15 + 3];
+            v11[v15 + 4] = v5[v15 + 4];
+            v11[v15 + 5] = v5[v15 + 5];
+            v11[v15 + 6] = v5[v15 + 6];
+            v11[v15 + 7] = v5[v15 + 7];
+            v16 = &v5[v15 + 8];
+            v15 += 8;
+          }
+          while ( v16 != __last );
+        }
+        goto LABEL_28;
+      }
+    }
+    v25 = 4 * v19 + 16;
+    v26 = -v18;
+    do
+    {
+      v27 = *(_OWORD *)((char *)v5 + v25);
+      *(_OWORD *)((char *)v6 + v25 - 16) = *(_OWORD *)((char *)v5 + v25 - 16);
+      *(_OWORD *)((char *)v6 + v25) = v27;
+      v25 += 32;
+      ++v26;
+    }
+    while ( v26 );
+    goto LABEL_27;
+  }
+  v7 = (v3 + 4) & 0xFFFFFFFFFFFFFFFCLL;
+  if ( v7 > 0x3FFFFFFFFFFFFFFFLL )
+  {
+LABEL_32:
+    exception = (std::logic_error *)__cxa_allocate_exception(0x10u);
+    std::logic_error::logic_error(exception, "allocator<T>::allocate(size_t n) 'n' exceeds maximum supported size");
+    *(_QWORD *)exception = (char *)&`vtable for'std::length_error + 16;
+    __cxa_throw(
+      exception,
+      (struct type_info *)&`typeinfo for'std::length_error,
+      (void (*)(void *))&std::length_error::~length_error);
+  }
+  v8 = operator new(4 * v7);
+  *((_QWORD *)this + 2) = v8;
+  *(_QWORD *)this = v7 | 1;
+  *((_QWORD *)this + 1) = v3;
+  v6 = v8;
+  if ( __first != __last )
+    goto LABEL_7;
+LABEL_29:
+  *v6 = 0;
+}
+
+
+// Address: 0xe5c3e0 | Name: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE23__append_forward_unsafeIPcEERS5_T_S9_
+std::string *__fastcall std::string::__append_forward_unsafe<char *>(std::string *this, char *__first, char *__last)
+{
+  unsigned __int64 v6; // rcx
+  unsigned __int64 v7; // r12
+  unsigned __int64 v8; // rsi
+  __int64 v9; // rax
+  unsigned __int64 v10; // r13
+  char *v11; // rdx
+  unsigned __int64 v12; // rcx
+  _BYTE *v13; // rax
+  _BYTE *v14; // r8
+  char *v15; // r10
+  char *v16; // rcx
+  char *v17; // r9
+  unsigned __int64 v18; // r8
+  __int64 v19; // rdi
+  __int64 v20; // rsi
+  unsigned __int64 v21; // r8
+  __int64 v22; // rdx
+  __int64 v23; // rsi
+  __int64 v24; // rdi
+  __int128 v25; // xmm1
+  __int128 v26; // xmm1
+  __int128 v27; // xmm1
+  __int128 v28; // xmm1
+  __int64 v29; // rsi
+  __int64 v30; // rdx
+  __int128 v31; // xmm1
+  signed __int64 v32; // r15
+  __int64 v33; // rdx
+  char *v34; // rsi
+  unsigned __int64 v35; // rdx
+  __int64 v36; // rdx
+  __int64 v37; // rax
+  __int128 v38; // xmm1
+  __int128 v39; // xmm1
+  __int128 v40; // xmm1
+  __int128 v41; // xmm1
+  __int64 v42; // rdi
+  __int128 v43; // xmm1
+  signed __int64 v44; // r15
+  __int64 v45; // rax
+  unsigned __int64 v46; // r12
+  struct _Unwind_Exception *v48; // rbx
+  __int128 v49; // [rsp+10h] [rbp-48h] BYREF
+  void *ptr; // [rsp+20h] [rbp-38h]
+
+  v6 = *(unsigned __int8 *)this;
+  if ( (v6 & 1) != 0 )
+  {
+    v9 = *(_QWORD *)this;
+    v7 = *((_QWORD *)this + 1);
+    v8 = (*(_QWORD *)this & 0xFFFFFFFFFFFFFFFELL) - 1;
+  }
+  else
+  {
+    v7 = v6 >> 1;
+    v8 = 22;
+    LOBYTE(v9) = *(_BYTE *)this;
+  }
+  v10 = __last - __first;
+  if ( __last == __first )
+    return this;
+  if ( (*(_BYTE *)this & 1) != 0 )
+  {
+    v12 = *((_QWORD *)this + 1);
+    v11 = (char *)*((_QWORD *)this + 2);
+    if ( v11 > __first )
+      goto LABEL_15;
+  }
+  else
+  {
+    v11 = (char *)this + 1;
+    v12 = v6 >> 1;
+    if ( (char *)this + 1 > __first )
+    {
+LABEL_15:
+      if ( v8 - v7 < v10 )
+      {
+        std::string::__grow_by(this, v8, v7 + v10 - v8, v7, v7, 0, 0);
+        LOBYTE(v9) = *(_BYTE *)this;
+      }
+      if ( (v9 & 1) != 0 )
+        v15 = (char *)*((_QWORD *)this + 2);
+      else
+        v15 = (char *)this + 1;
+      v16 = &v15[v7];
+      if ( __first == __last )
+        goto LABEL_57;
+      v17 = &__last[v7 - (_QWORD)__first];
+      if ( v10 < 0x20 || v16 < __last && &v17[(_QWORD)v15] > __first )
+        goto LABEL_54;
+      v18 = v10 & 0xFFFFFFFFFFFFFFE0LL;
+      v19 = ((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3;
+      if ( (v10 & 0xFFFFFFFFFFFFFFE0LL) - 32 >= 0x60 )
+      {
+        v36 = (__int64)&v15[v7 + 112];
+        v37 = v19 - ((((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1);
+        v20 = 0;
+        do
+        {
+          v38 = *(_OWORD *)&__first[v20 + 16];
+          *(_OWORD *)&v15[v7 + v20] = *(_OWORD *)&__first[v20];
+          *(_OWORD *)(v36 + v20 - 96) = v38;
+          v39 = *(_OWORD *)&__first[v20 + 48];
+          *(_OWORD *)(v36 + v20 - 80) = *(_OWORD *)&__first[v20 + 32];
+          *(_OWORD *)(v36 + v20 - 64) = v39;
+          v40 = *(_OWORD *)&__first[v20 + 80];
+          *(_OWORD *)(v36 + v20 - 48) = *(_OWORD *)&__first[v20 + 64];
+          *(_OWORD *)(v36 + v20 - 32) = v40;
+          v41 = *(_OWORD *)&__first[v20 + 112];
+          *(_OWORD *)(v36 + v20 - 16) = *(_OWORD *)&__first[v20 + 96];
+          *(_OWORD *)(v36 + v20) = v41;
+          v20 += 128;
+          v37 += 4;
+        }
+        while ( v37 );
+        if ( (((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+          goto LABEL_52;
+      }
+      else
+      {
+        v20 = 0;
+        if ( (((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+        {
+LABEL_52:
+          if ( v10 == v18 )
+          {
+LABEL_56:
+            v16 = &v15[(_QWORD)v17];
+LABEL_57:
+            *v16 = 0;
+            v46 = v10 + v7;
+            if ( (*(_BYTE *)this & 1) != 0 )
+              *((_QWORD *)this + 1) = v46;
+            else
+              *(_BYTE *)this = 2 * v46;
+            return this;
+          }
+          v16 += v18;
+          __first += v18;
+LABEL_54:
+          v44 = __last - __first;
+          v45 = 0;
+          do
+          {
+            v16[v45] = __first[v45];
+            ++v45;
+          }
+          while ( v44 != v45 );
+          goto LABEL_56;
+        }
+      }
+      v42 = -v19;
+      do
+      {
+        v43 = *(_OWORD *)&__first[v20 + 16];
+        *(_OWORD *)&v15[v7 + v20] = *(_OWORD *)&__first[v20];
+        *(_OWORD *)&v15[v7 + 16 + v20] = v43;
+        v20 += 32;
+        ++v42;
+      }
+      while ( v42 );
+      goto LABEL_52;
+    }
+  }
+  if ( &v11[v12] <= __first )
+    goto LABEL_15;
+  v49 = 0;
+  ptr = 0;
+  if ( v10 >= 0xFFFFFFFFFFFFFFF0LL )
+  {
+    v48 = (struct _Unwind_Exception *)std::__basic_string_common<true>::__throw_length_error(&v49);
+    if ( (v49 & 1) != 0 )
+      operator delete(ptr);
+    _Unwind_Resume(v48);
+  }
+  if ( v10 <= 0x16 )
+  {
+    LOBYTE(v49) = 2 * v10;
+    v13 = (char *)&v49 + 1;
+    if ( __first == __last )
+      goto LABEL_42;
+LABEL_13:
+    if ( v10 < 0x20 )
+    {
+      v14 = v13;
+      goto LABEL_39;
+    }
+    v21 = v10 & 0xFFFFFFFFFFFFFFE0LL;
+    v22 = ((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3;
+    if ( (v10 & 0xFFFFFFFFFFFFFFE0LL) - 32 >= 0x60 )
+    {
+      v24 = v22 - ((((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1);
+      v23 = 0;
+      do
+      {
+        v25 = *(_OWORD *)&__first[v23 + 16];
+        *(_OWORD *)&v13[v23] = *(_OWORD *)&__first[v23];
+        *(_OWORD *)&v13[v23 + 16] = v25;
+        v26 = *(_OWORD *)&__first[v23 + 48];
+        *(_OWORD *)&v13[v23 + 32] = *(_OWORD *)&__first[v23 + 32];
+        *(_OWORD *)&v13[v23 + 48] = v26;
+        v27 = *(_OWORD *)&__first[v23 + 80];
+        *(_OWORD *)&v13[v23 + 64] = *(_OWORD *)&__first[v23 + 64];
+        *(_OWORD *)&v13[v23 + 80] = v27;
+        v28 = *(_OWORD *)&__first[v23 + 112];
+        *(_OWORD *)&v13[v23 + 96] = *(_OWORD *)&__first[v23 + 96];
+        *(_OWORD *)&v13[v23 + 112] = v28;
+        v23 += 128;
+        v24 += 4;
+      }
+      while ( v24 );
+      if ( (((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+        goto LABEL_37;
+    }
+    else
+    {
+      v23 = 0;
+      if ( (((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+      {
+LABEL_37:
+        if ( v10 == v21 )
+        {
+LABEL_41:
+          v13 += v10;
+          goto LABEL_42;
+        }
+        __first += v21;
+        v14 = &v13[v21];
+LABEL_39:
+        v32 = __last - __first;
+        v33 = 0;
+        do
+        {
+          v14[v33] = __first[v33];
+          ++v33;
+        }
+        while ( v32 != v33 );
+        goto LABEL_41;
+      }
+    }
+    v29 = v23 + 16;
+    v30 = -v22;
+    do
+    {
+      v31 = *(_OWORD *)&__first[v29];
+      *(_OWORD *)&v13[v29 - 16] = *(_OWORD *)&__first[v29 - 16];
+      *(_OWORD *)&v13[v29] = v31;
+      v29 += 32;
+      ++v30;
+    }
+    while ( v30 );
+    goto LABEL_37;
+  }
+  v13 = operator new((v10 + 16) & 0xFFFFFFFFFFFFFFF0LL);
+  ptr = v13;
+  *(_QWORD *)&v49 = (v10 + 16) & 0xFFFFFFFFFFFFFFF0LL | 1;
+  *((_QWORD *)&v49 + 1) = __last - __first;
+  if ( __first != __last )
+    goto LABEL_13;
+LABEL_42:
+  *v13 = 0;
+  if ( (v49 & 1) != 0 )
+  {
+    v34 = (char *)ptr;
+    v35 = *((_QWORD *)&v49 + 1);
+  }
+  else
+  {
+    v35 = (unsigned __int64)(unsigned __int8)v49 >> 1;
+    v34 = (char *)&v49 + 1;
+  }
+  std::string::append(this, v34, v35);
+  if ( (v49 & 1) != 0 )
+    operator delete(ptr);
+  return this;
+}
+
+
+// Address: 0xe5de50 | Name: _ZN5boost15program_options19options_descriptionC2Ejj
+void __fastcall boost::program_options::options_description::options_description(
+        boost::program_options::options_description *this,
+        unsigned int line_length,
+        unsigned int min_description_length)
+{
+  *(_OWORD *)this = 0;
+  *((_QWORD *)this + 2) = 0;
+  *((_DWORD *)this + 6) = line_length;
+  *((_DWORD *)this + 7) = min_description_length;
+  *((_OWORD *)this + 5) = 0;
+  *((_OWORD *)this + 4) = 0;
+  *((_OWORD *)this + 3) = 0;
+  *((_OWORD *)this + 2) = 0;
+  *((_QWORD *)this + 12) = 0;
+}
+
+
+// Address: 0xe62c10 | Name: _ZN5boost15program_options30positional_options_descriptionC2Ev
+void __fastcall boost::program_options::positional_options_description::positional_options_description(
+        boost::program_options::positional_options_description *this)
+{
+  *((_OWORD *)this + 2) = 0;
+  *((_OWORD *)this + 1) = 0;
+  *(_OWORD *)this = 0;
+}
+
+
+// Address: 0xe62db0 | Name: _ZNK5boost15program_options30positional_options_description15max_total_countEv
+unsigned int __fastcall boost::program_options::positional_options_description::max_total_count(
+        const boost::program_options::positional_options_description *this)
+{
+  unsigned __int64 v1; // rcx
+  unsigned __int64 v2; // rcx
+  unsigned int result; // eax
+
+  v1 = *((unsigned __int8 *)this + 24);
+  if ( (v1 & 1) != 0 )
+    v2 = *((_QWORD *)this + 4);
+  else
+    v2 = v1 >> 1;
+  result = -1;
+  if ( !v2 )
+    return -1431655765 * ((*((_QWORD *)this + 1) - *(_QWORD *)this) >> 3);
+  return result;
+}
+
+
+// Address: 0xe66ea0 | Name: _ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EES6_RKS9_
+__int64 __fastcall std::operator+<char>(__int64 a1, char a2, unsigned __int8 *a3)
+{
+  unsigned __int64 v4; // r13
+  unsigned __int64 v5; // r15
+  _BYTE *v6; // rax
+  unsigned __int8 *v7; // r14
+  struct _Unwind_Exception *v9; // rbp
+
+  *(_OWORD *)a1 = 0;
+  *(_QWORD *)(a1 + 16) = 0;
+  v4 = *a3;
+  if ( (v4 & 1) != 0 )
+    v5 = *((_QWORD *)a3 + 1);
+  else
+    v5 = v4 >> 1;
+  if ( v5 + 1 >= 0xFFFFFFFFFFFFFFF0LL )
+  {
+    v9 = (struct _Unwind_Exception *)std::__basic_string_common<true>::__throw_length_error(a1);
+    if ( (*(_BYTE *)a1 & 1) != 0 )
+      operator delete(*(void **)(a1 + 16));
+    _Unwind_Resume(v9);
+  }
+  if ( v5 + 1 > 0x16 )
+  {
+    v6 = operator new((v5 + 17) & 0xFFFFFFFFFFFFFFF0LL);
+    *(_QWORD *)(a1 + 16) = v6;
+    *(_QWORD *)a1 = (v5 + 17) & 0xFFFFFFFFFFFFFFF0LL | 1;
+    *(_QWORD *)(a1 + 8) = 1;
+  }
+  else
+  {
+    *(_BYTE *)a1 = 2;
+    v6 = (_BYTE *)(a1 + 1);
+  }
+  *v6 = a2;
+  v6[1] = 0;
+  if ( (v4 & 1) != 0 )
+    v7 = (unsigned __int8 *)*((_QWORD *)a3 + 2);
+  else
+    v7 = a3 + 1;
+  std::string::append(a1, v7, v5);
+  return a1;
+}
+
+
+// Address: 0xe7c980 | Name: _ZNK3RBX24network_stream_exception4whatEv
+const char *__fastcall RBX::network_stream_exception::what(const RBX::network_stream_exception *this)
+{
+  if ( (*((_BYTE *)this + 8) & 1) != 0 )
+    return (const char *)*((_QWORD *)this + 3);
+  else
+    return (char *)this + 9;
+}
+
+
+// Address: 0xefaf50 | Name: _ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EERKS9_SB_
+__int64 __fastcall std::operator+<char>(__int64 a1, unsigned __int8 *a2, unsigned __int8 *a3)
+{
+  unsigned __int64 v4; // rbx
+  unsigned __int64 v5; // rcx
+  unsigned __int64 v6; // rax
+  size_t v7; // rbx
+  const void *v8; // r12
+  unsigned __int64 v9; // r15
+  void *v10; // rbp
+  unsigned __int8 *v11; // r14
+  size_t v12; // r15
+  struct _Unwind_Exception *v14; // rbx
+  unsigned __int64 v15; // [rsp+8h] [rbp-40h]
+  char v16; // [rsp+10h] [rbp-38h]
+
+  *(_OWORD *)a1 = 0;
+  *(_QWORD *)(a1 + 16) = 0;
+  v4 = *a2;
+  v5 = *a3;
+  if ( (v5 & 1) != 0 )
+  {
+    v6 = *((_QWORD *)a3 + 1);
+    if ( (v4 & 1) == 0 )
+    {
+LABEL_3:
+      v7 = v4 >> 1;
+      v8 = a2 + 1;
+      goto LABEL_6;
+    }
+  }
+  else
+  {
+    v6 = v5 >> 1;
+    if ( (v4 & 1) == 0 )
+      goto LABEL_3;
+  }
+  v7 = *((_QWORD *)a2 + 1);
+  v8 = (const void *)*((_QWORD *)a2 + 2);
+LABEL_6:
+  v9 = v6 + v7;
+  if ( v6 + v7 >= 0xFFFFFFFFFFFFFFF0LL )
+  {
+    v14 = (struct _Unwind_Exception *)std::__basic_string_common<true>::__throw_length_error(a1);
+    if ( (*(_BYTE *)a1 & 1) != 0 )
+      operator delete(*(void **)(a1 + 16));
+    _Unwind_Resume(v14);
+  }
+  v16 = *a3;
+  v15 = v6;
+  if ( v9 <= 0x16 )
+  {
+    *(_BYTE *)a1 = 2 * v7;
+    v10 = (void *)(a1 + 1);
+    if ( !v7 )
+      goto LABEL_10;
+    goto LABEL_9;
+  }
+  v12 = (v9 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+  v10 = operator new(v12);
+  *(_QWORD *)(a1 + 16) = v10;
+  *(_QWORD *)a1 = v12 | 1;
+  *(_QWORD *)(a1 + 8) = v7;
+  if ( v7 )
+LABEL_9:
+    memcpy(v10, v8, v7);
+LABEL_10:
+  *((_BYTE *)v10 + v7) = 0;
+  if ( (v16 & 1) != 0 )
+    v11 = (unsigned __int8 *)*((_QWORD *)a3 + 2);
+  else
+    v11 = a3 + 1;
+  std::string::append(a1, v11, v15);
+  return a1;
+}
+
+
+// Address: 0xefb2f0 | Name: _ZN5boost10filesystem15directory_entryD2Ev
+void __fastcall boost::filesystem::directory_entry::~directory_entry(boost::filesystem::directory_entry *this)
+{
+  if ( (*(_BYTE *)this & 1) != 0 )
+    operator delete(*((void **)this + 2));
+}
+
+
+// Address: 0xf01cb0 | Name: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertINS_16__deque_iteratorIcPcRcPS8_lLl4096EEEEENS_9enable_ifIXoosr27__is_exactly_input_iteratorIT_EE5valuentsr38__libcpp_string_gets_noexcept_iteratorISD_EE5valueENS_11__wrap_iterIS8_EEE4typeENSE_IPKcEESD_SD_
+std::enable_if<true,std::__wrap_iter<char *> >::type __fastcall std::string::insert<std::__deque_iterator<char,char *,char &,char **,long,4096l>>(
+        std::string *this,
+        std::string::const_iterator __pos,
+        std::__deque_iterator<char,char *,char &,char **,long,4096> __first,
+        std::__deque_iterator<char,char *,char &,char **,long,4096> __last)
+{
+  std::__deque_iterator<char,char *,char &,char **,long,4096>::__map_iterator m_iter; // r13
+  unsigned __int64 v5; // r14
+  std::__deque_iterator<char,char *,char &,char **,long,4096>::pointer v6; // r12
+  std::__deque_iterator<char,char *,char &,char **,long,4096>::pointer v7; // rbx
+  char *v8; // rax
+  unsigned __int8 v9; // bp
+  const char *v10; // rdx
+  __int64 v11; // rcx
+  std::enable_if<true,std::__wrap_iter<char *> >::type v12; // rbx
+  struct _Unwind_Exception *v14; // rbx
+  char __firsta[16]; // [rsp+0h] [rbp-58h] BYREF
+  void *ptr; // [rsp+10h] [rbp-48h]
+  std::string *v17; // [rsp+20h] [rbp-38h]
+
+  *(_OWORD *)__firsta = 0;
+  ptr = 0;
+  if ( __last.__ptr_ == __first.__ptr_ )
+  {
+    __firsta[0] = 0;
+    v10 = &__firsta[1];
+    v9 = 0;
+    v8 = &__firsta[1];
+  }
+  else
+  {
+    m_iter = __first.__m_iter_;
+    v5 = (unsigned __int64)&(*__first.__m_iter_)[(((char *)__last.__m_iter_ - (char *)__first.__m_iter_) << 9)
+                                               + __last.__ptr_
+                                               - __first.__ptr_
+                                               - (unsigned __int64)*__last.__m_iter_];
+    if ( v5 >= 0xFFFFFFFFFFFFFFF0LL )
+    {
+      v14 = (struct _Unwind_Exception *)std::__basic_string_common<true>::__throw_length_error(__firsta);
+      if ( (__firsta[0] & 1) != 0 )
+        operator delete(ptr);
+      _Unwind_Resume(v14);
+    }
+    v6 = __last.__ptr_;
+    v7 = __first.__ptr_;
+    if ( v5 >= 0x17 )
+    {
+      v17 = this;
+      v8 = (char *)operator new((v5 + 16) & 0xFFFFFFFFFFFFFFF0LL);
+      ptr = v8;
+      v9 = (v5 + 16) & 0xF0 | 1;
+      *(_QWORD *)__firsta = (v5 + 16) & 0xFFFFFFFFFFFFFFF0LL | 1;
+      *(_QWORD *)&__firsta[8] = v5;
+    }
+    else
+    {
+      __firsta[0] = 2
+                  * (*(_BYTE *)__first.__m_iter_
+                   + LOBYTE(__last.__ptr_)
+                   - LOBYTE(__first.__ptr_)
+                   - *(_BYTE *)__last.__m_iter_);
+      v8 = &__firsta[1];
+      v9 = 2 * v5;
+    }
+    do
+    {
+      *v8 = *v7++;
+      if ( v7 - *m_iter == 4096 )
+      {
+        v7 = m_iter[1];
+        ++m_iter;
+      }
+      ++v8;
+    }
+    while ( v7 != v6 );
+    v10 = &__firsta[1];
+  }
+  *v8 = 0;
+  if ( (v9 & 1) != 0 )
+  {
+    v10 = (const char *)ptr;
+    v11 = *(_QWORD *)&__firsta[8];
+  }
+  else
+  {
+    v11 = v9 >> 1;
+  }
+  v12.__i = std::string::insert<char const*>(this, __pos, v10, &v10[v11]).__i;
+  if ( (__firsta[0] & 1) != 0 )
+    operator delete(ptr);
+  return v12;
+}
+
+
+// Address: 0xf01e00 | Name: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertIPKcEENS_9enable_ifIXaasr21__is_forward_iteratorIT_EE5valuesr38__libcpp_string_gets_noexcept_iteratorISA_EE5valueENS_11__wrap_iterIPcEEE4typeENSB_IS8_EESA_SA_
+std::enable_if<true,std::__wrap_iter<char *> >::type __fastcall std::string::insert<char const*>(
+        std::string *this,
+        std::string::const_iterator __pos,
+        char *__first,
+        char *__last)
+{
+  char *v5; // rbx
+  std::__wrap_iter<const char *>::iterator_type i; // r10
+  unsigned __int64 v8; // rax
+  const char *v9; // r9
+  const char *v10; // r8
+  unsigned __int64 v11; // r12
+  char *v12; // rcx
+  unsigned __int64 v13; // rdx
+  char *v14; // rax
+  char *v15; // rbp
+  const char *v16; // rbp
+  unsigned __int64 v17; // rsi
+  const char *v18; // r13
+  char *v19; // r13
+  unsigned __int64 v20; // rbp
+  __int64 v21; // rdx
+  __int64 v22; // rsi
+  const char *v23; // rbp
+  unsigned __int64 v24; // rax
+  unsigned __int64 v25; // rcx
+  __int64 v26; // rdx
+  __int64 v27; // rsi
+  __int64 v28; // rdi
+  __int128 v29; // xmm1
+  __int128 v30; // xmm1
+  __int128 v31; // xmm1
+  __int128 v32; // xmm1
+  __int64 v33; // rsi
+  __int64 v34; // rdx
+  __int128 v35; // xmm1
+  const char *v36; // r15
+  const char *v37; // rdx
+  const char *v38; // rdx
+  unsigned __int64 v39; // rcx
+  std::enable_if<true,std::__wrap_iter<char *> >::type v40; // r14
+  char *v41; // rdi
+  __int64 v42; // rbp
+  __int128 v43; // xmm1
+  __int128 v44; // xmm1
+  __int128 v45; // xmm1
+  __int128 v46; // xmm1
+  char *v47; // r13
+  __int64 v48; // rdx
+  __int128 v49; // xmm1
+  const char *v50; // r15
+  const char *v51; // rcx
+  char *v52; // r14
+  struct _Unwind_Exception *v54; // rbx
+  char v55[16]; // [rsp+10h] [rbp-68h] BYREF
+  void *ptr; // [rsp+20h] [rbp-58h]
+  const char *v57; // [rsp+30h] [rbp-48h]
+  const char *v58; // [rsp+38h] [rbp-40h]
+  const char *v59; // [rsp+40h] [rbp-38h]
+
+  v5 = __first;
+  i = __pos.__i;
+  v8 = *(unsigned __int8 *)this;
+  if ( (v8 & 1) != 0 )
+    v9 = (const char *)*((_QWORD *)this + 2);
+  else
+    v9 = (char *)this + 1;
+  v10 = (const char *)(__pos.__i - v9);
+  v11 = __last - __first;
+  if ( __last == __first )
+  {
+LABEL_64:
+    if ( (*(_BYTE *)this & 1) != 0 )
+      v52 = (char *)*((_QWORD *)this + 2);
+    else
+      v52 = (char *)this + 1;
+    return (std::enable_if<true,std::__wrap_iter<char *> >::type)&v52[(_QWORD)v10];
+  }
+  if ( (v8 & 1) != 0 )
+  {
+    v13 = *((_QWORD *)this + 1);
+    v12 = (char *)*((_QWORD *)this + 2);
+    if ( v12 > v5 )
+      goto LABEL_15;
+  }
+  else
+  {
+    v12 = (char *)this + 1;
+    v13 = v8 >> 1;
+    if ( (char *)this + 1 > v5 )
+    {
+LABEL_15:
+      if ( (v8 & 1) != 0 )
+      {
+        v16 = (const char *)*((_QWORD *)this + 1);
+        v17 = (*(_QWORD *)this & 0xFFFFFFFFFFFFFFFELL) - 1;
+      }
+      else
+      {
+        v16 = (const char *)((unsigned __int8)v8 >> 1);
+        v17 = 22;
+      }
+      v58 = (const char *)(i - v9);
+      if ( v17 - (unsigned __int64)v16 >= v11 )
+      {
+        if ( (v8 & 1) != 0 )
+          v19 = (char *)*((_QWORD *)this + 2);
+        else
+          v19 = (char *)this + 1;
+        if ( v16 != v10 )
+        {
+          v59 = i;
+          v57 = v9;
+          memmove(&v19[(_QWORD)v10 + v11], &v19[(_QWORD)v10], v16 - v10);
+          v9 = v57;
+          i = v59;
+        }
+      }
+      else
+      {
+        v57 = v9;
+        v18 = i;
+        std::string::__grow_by(this, v17, &v16[v11 - v17], v16, v10, 0, __last - v5);
+        v9 = v57;
+        i = v18;
+        v19 = (char *)*((_QWORD *)this + 2);
+      }
+      v23 = &v16[v11];
+      if ( (*(_BYTE *)this & 1) != 0 )
+        *((_QWORD *)this + 1) = v23;
+      else
+        *(_BYTE *)this = 2 * (_BYTE)v23;
+      v10 = v58;
+      v23[(_QWORD)v19] = 0;
+      if ( v5 == __last )
+        goto LABEL_64;
+      v24 = (unsigned __int64)&v19[(_QWORD)v10];
+      if ( v11 < 0x20 || v24 < (unsigned __int64)__last && &__last[i - v5 - (_QWORD)v9 + (_QWORD)v19] > v5 )
+      {
+LABEL_62:
+        v50 = (const char *)(__last - v5);
+        v51 = 0;
+        do
+        {
+          v51[v24] = v51[(_QWORD)v5];
+          ++v51;
+        }
+        while ( v50 != v51 );
+        goto LABEL_64;
+      }
+      v25 = v11 & 0xFFFFFFFFFFFFFFE0LL;
+      v26 = ((unsigned __int8)(((v11 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3;
+      if ( (v11 & 0xFFFFFFFFFFFFFFE0LL) - 32 >= 0x60 )
+      {
+        v41 = &v19[i + 112 - v9];
+        v42 = v26 - ((((v11 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1);
+        v27 = 0;
+        do
+        {
+          v43 = *(_OWORD *)&v5[v27 + 16];
+          *(_OWORD *)&v19[i - v9 + v27] = *(_OWORD *)&v5[v27];
+          *(_OWORD *)&v41[v27 - 96] = v43;
+          v44 = *(_OWORD *)&v5[v27 + 48];
+          *(_OWORD *)&v41[v27 - 80] = *(_OWORD *)&v5[v27 + 32];
+          *(_OWORD *)&v41[v27 - 64] = v44;
+          v45 = *(_OWORD *)&v5[v27 + 80];
+          *(_OWORD *)&v41[v27 - 48] = *(_OWORD *)&v5[v27 + 64];
+          *(_OWORD *)&v41[v27 - 32] = v45;
+          v46 = *(_OWORD *)&v5[v27 + 112];
+          *(_OWORD *)&v41[v27 - 16] = *(_OWORD *)&v5[v27 + 96];
+          *(_OWORD *)&v41[v27] = v46;
+          v27 += 128;
+          v42 += 4;
+        }
+        while ( v42 );
+        if ( (((unsigned __int8)(((v11 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+          goto LABEL_60;
+      }
+      else
+      {
+        v27 = 0;
+        if ( (((unsigned __int8)(((v11 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+        {
+LABEL_60:
+          if ( v11 == v25 )
+            goto LABEL_64;
+          v24 += v25;
+          v5 += v25;
+          goto LABEL_62;
+        }
+      }
+      v47 = &v19[i + 16 - v9];
+      v48 = -v26;
+      do
+      {
+        v49 = *(_OWORD *)&v5[v27 + 16];
+        *(_OWORD *)&v47[v27 - 16] = *(_OWORD *)&v5[v27];
+        *(_OWORD *)&v47[v27] = v49;
+        v27 += 32;
+        ++v48;
+      }
+      while ( v48 );
+      goto LABEL_60;
+    }
+  }
+  if ( &v12[v13] <= v5 )
+    goto LABEL_15;
+  *(_OWORD *)v55 = 0;
+  ptr = 0;
+  if ( v11 >= 0xFFFFFFFFFFFFFFF0LL )
+  {
+    v54 = (struct _Unwind_Exception *)std::__basic_string_common<true>::__throw_length_error(v55);
+    if ( (v55[0] & 1) != 0 )
+      operator delete(ptr);
+    _Unwind_Resume(v54);
+  }
+  if ( v11 <= 0x16 )
+  {
+    v55[0] = 2 * v11;
+    v14 = &v55[1];
+    if ( v5 == __last )
+      goto LABEL_50;
+LABEL_13:
+    if ( v11 < 0x20 )
+    {
+      v15 = v14;
+      goto LABEL_47;
+    }
+    v20 = v11 & 0xFFFFFFFFFFFFFFE0LL;
+    v21 = ((unsigned __int8)(((v11 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3;
+    if ( (v11 & 0xFFFFFFFFFFFFFFE0LL) - 32 >= 0x60 )
+    {
+      v28 = v21 - ((((v11 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1);
+      v22 = 0;
+      do
+      {
+        v29 = *(_OWORD *)&v5[v22 + 16];
+        *(_OWORD *)&v14[v22] = *(_OWORD *)&v5[v22];
+        *(_OWORD *)&v14[v22 + 16] = v29;
+        v30 = *(_OWORD *)&v5[v22 + 48];
+        *(_OWORD *)&v14[v22 + 32] = *(_OWORD *)&v5[v22 + 32];
+        *(_OWORD *)&v14[v22 + 48] = v30;
+        v31 = *(_OWORD *)&v5[v22 + 80];
+        *(_OWORD *)&v14[v22 + 64] = *(_OWORD *)&v5[v22 + 64];
+        *(_OWORD *)&v14[v22 + 80] = v31;
+        v32 = *(_OWORD *)&v5[v22 + 112];
+        *(_OWORD *)&v14[v22 + 96] = *(_OWORD *)&v5[v22 + 96];
+        *(_OWORD *)&v14[v22 + 112] = v32;
+        v22 += 128;
+        v28 += 4;
+      }
+      while ( v28 );
+      if ( (((unsigned __int8)(((v11 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+        goto LABEL_45;
+    }
+    else
+    {
+      v22 = 0;
+      if ( (((unsigned __int8)(((v11 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+      {
+LABEL_45:
+        if ( v11 == v20 )
+        {
+LABEL_49:
+          v14 += v11;
+          goto LABEL_50;
+        }
+        v5 += v20;
+        v15 = &v14[v20];
+LABEL_47:
+        v36 = (const char *)(__last - v5);
+        v37 = 0;
+        do
+        {
+          v37[(_QWORD)v15] = v37[(_QWORD)v5];
+          ++v37;
+        }
+        while ( v36 != v37 );
+        goto LABEL_49;
+      }
+    }
+    v33 = v22 + 16;
+    v34 = -v21;
+    do
+    {
+      v35 = *(_OWORD *)&v5[v33];
+      *(_OWORD *)&v14[v33 - 16] = *(_OWORD *)&v5[v33 - 16];
+      *(_OWORD *)&v14[v33] = v35;
+      v33 += 32;
+      ++v34;
+    }
+    while ( v34 );
+    goto LABEL_45;
+  }
+  v14 = (char *)operator new((v11 + 16) & 0xFFFFFFFFFFFFFFF0LL);
+  i = __pos.__i;
+  ptr = v14;
+  *(_QWORD *)v55 = (v11 + 16) & 0xFFFFFFFFFFFFFFF0LL | 1;
+  *(_QWORD *)&v55[8] = __last - v5;
+  if ( v5 != __last )
+    goto LABEL_13;
+LABEL_50:
+  *v14 = 0;
+  if ( (v55[0] & 1) != 0 )
+  {
+    v38 = (const char *)ptr;
+    v39 = *(_QWORD *)&v55[8];
+  }
+  else
+  {
+    v39 = (unsigned __int64)(unsigned __int8)v55[0] >> 1;
+    v38 = &v55[1];
+  }
+  v40.__i = std::string::insert<char const*>(this, (std::string::const_iterator)i, v38, &v38[v39]).__i;
+  if ( (v55[0] & 1) != 0 )
+    operator delete(ptr);
+  return v40;
+}
+
+
+// Address: 0xf03970 | Name: _ZN3rbx14implementation12typed_holderIN3RBX12BinaryStringEE18moveConstruct_funcEPcS5_
+void __fastcall rbx::implementation::typed_holder<RBX::BinaryString>::moveConstruct_func(char *src, char *dest)
+{
+  *((_QWORD *)dest + 2) = *((_QWORD *)src + 2);
+  *(_OWORD *)dest = *(_OWORD *)src;
+  *(_OWORD *)src = 0;
+  *((_QWORD *)src + 2) = 0;
+}
+
+
+// Address: 0xf03990 | Name: _ZN3rbx14implementation12typed_holderIN3RBX12BinaryStringEE13destruct_funcEPc
+void __fastcall rbx::implementation::typed_holder<RBX::BinaryString>::destruct_func(char *dest)
+{
+  if ( (*dest & 1) != 0 )
+    operator delete(*((void **)dest + 2));
+}
+
+
+// Address: 0xf3f9e0 | Name: _ZNK3RBX26physics_receiver_exception4whatEv
+const char *__fastcall RBX::physics_receiver_exception::what(const RBX::physics_receiver_exception *this)
+{
+  if ( (*((_BYTE *)this + 8) & 1) != 0 )
+    return (const char *)*((_QWORD *)this + 3);
+  else
+    return (char *)this + 9;
+}
+
+
+// Address: 0xf77540 | Name: _ZN3rbx14implementation12typed_holderIN3RBX9ContentIdEE18moveConstruct_funcEPcS5_
+void __fastcall rbx::implementation::typed_holder<RBX::ContentId>::moveConstruct_func(char *src, char *dest)
+{
+  *((_QWORD *)dest + 2) = *((_QWORD *)src + 2);
+  *(_OWORD *)dest = *(_OWORD *)src;
+  *(_OWORD *)src = 0;
+  *((_QWORD *)src + 2) = 0;
+}
+
+
+// Address: 0xf77560 | Name: _ZN3rbx14implementation12typed_holderIN3RBX9ContentIdEE13destruct_funcEPc
+void __fastcall rbx::implementation::typed_holder<RBX::ContentId>::destruct_func(char *dest)
+{
+  if ( (*dest & 1) != 0 )
+    operator delete(*((void **)dest + 2));
+}
+
+
+// Address: 0xf8fca0 | Name: _ZN3RBX7Network16SenderDictionaryINSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEE14isDefaultValueERKS8_
+bool __fastcall RBX::Network::SenderDictionary<std::string>::isDefaultValue(const std::string *value)
+{
+  unsigned __int64 v1; // rax
+  unsigned __int64 v2; // rax
+
+  v1 = *(unsigned __int8 *)value;
+  if ( (v1 & 1) != 0 )
+    v2 = *((_QWORD *)value + 1);
+  else
+    v2 = v1 >> 1;
+  return v2 == 0;
+}
+
+
+// Address: 0xf8fcc0 | Name: _ZN3RBX7Network18ReceiverDictionaryINSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEE10setDefaultERS8_
+void __fastcall RBX::Network::ReceiverDictionary<std::string>::setDefault(std::string *value)
+{
+  if ( (*(_BYTE *)value & 1) != 0 )
+  {
+    **((_BYTE **)value + 2) = 0;
+    *((_QWORD *)value + 1) = 0;
+  }
+  else
+  {
+    *(_WORD *)value = 0;
+  }
+}
+
+
+// Address: 0xf8fce0 | Name: _ZN3RBX7Network24ReceiverStringDictionary10setDefaultERNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
+void __fastcall RBX::Network::ReceiverStringDictionary::setDefault(std::string *value)
+{
+  if ( (*(_BYTE *)value & 1) != 0 )
+  {
+    **((_BYTE **)value + 2) = 0;
+    *((_QWORD *)value + 1) = 0;
+  }
+  else
+  {
+    *(_WORD *)value = 0;
+  }
+}
+
+
+// Address: 0xffa570 | Name: _Z15getSecurityMaskRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEcPb
+uint32_t __fastcall getSecurityMask(const std::string *maskString, const char match, bool *configError)
+{
+  char *v3; // rdi
+  __int64 v4; // r11
+  unsigned int v5; // r9d
+  uint32_t v6; // r8d
+  char v7; // cl
+  unsigned int v8; // eax
+
+  if ( (*(_BYTE *)maskString & 1) != 0 )
+    v3 = (char *)*((_QWORD *)maskString + 2);
+  else
+    v3 = (char *)maskString + 1;
+  v4 = 0;
+  v5 = 0x80000000;
+  v6 = 0;
+  while ( 1 )
+  {
+    v7 = v3[v4];
+    if ( !v7 )
+      break;
+    if ( 5 * ((unsigned __int8)v4 / 5u) + 4 == (_BYTE)v4 )
+    {
+      if ( (unsigned __int8)v7 >= 0x38u )
+        break;
+    }
+    else
+    {
+      v8 = 0;
+      if ( v7 == match )
+        v8 = v5;
+      v6 |= v8;
+      v5 >>= 1;
+    }
+    if ( (unsigned __int64)++v4 >= 0x28 )
+      return v6;
+  }
+  v6 = 0;
+  if ( configError )
+    *configError = 1;
+  return v6;
+}
+
+
+// Address: 0x104a0e0 | Name: _ZN3rbx14implementation12typed_holderIN3RBX11AnimationIdEE18moveConstruct_funcEPcS5_
+void __fastcall rbx::implementation::typed_holder<RBX::AnimationId>::moveConstruct_func(char *src, char *dest)
+{
+  *((_QWORD *)dest + 2) = *((_QWORD *)src + 2);
+  *(_OWORD *)dest = *(_OWORD *)src;
+  *(_OWORD *)src = 0;
+  *((_QWORD *)src + 2) = 0;
+}
+
+
+// Address: 0x104a100 | Name: _ZN3rbx14implementation12typed_holderIN3RBX11AnimationIdEE13destruct_funcEPc
+void __fastcall rbx::implementation::typed_holder<RBX::AnimationId>::destruct_func(char *dest)
+{
+  if ( (*dest & 1) != 0 )
+    operator delete(*((void **)dest + 2));
+}
+
+
+// Address: 0x10cefc0 | Name: _ZN3RBX9ContentIdD2Ev
+void __fastcall RBX::ContentId::~ContentId(RBX::ContentId *this)
+{
+  if ( (*(_BYTE *)this & 1) != 0 )
+    operator delete(*((void **)this + 2));
+}
+
+
+// Address: 0x1175f50 | Name: _ZN3RBX3Lua14lua_pushstringEP9lua_StateRKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEE
+void __fastcall RBX::Lua::lua_pushstring(lua_State *thread, const std::string *s)
+{
+  unsigned __int64 v2; // rdx
+
+  v2 = *(unsigned __int8 *)s;
+  if ( (v2 & 1) != 0 )
+    lua_pushlstring(thread, *((const char **)s + 2), *((_QWORD *)s + 1));
+  else
+    lua_pushlstring(thread, (const char *)s + 1, v2 >> 1);
+}
+
+
+// Address: 0x11c9920 | Name: _ZN5boost6detail8function26void_function_obj_invoker1IZN3RBX13ScriptContext30requireModuleScriptFromAssetIdEP9lua_StatelE3$_1vNSt3__112basic_stringIcNS8_11char_traitsIcEENS8_9allocatorIcEEEEE6invokeERNS1_15function_bufferESE_
+void __fastcall boost::detail::function::void_function_obj_invoker1<RBX::ScriptContext::requireModuleScriptFromAssetId(lua_State *,long)::$_1,void,std::string>::invoke(
+        __int64 a1,
+        __int64 a2)
+{
+  void *v2; // rdi
+  bool v3; // zf
+
+  v2 = *(void **)(a2 + 16);
+  v3 = (*(_BYTE *)a2 & 1) == 0;
+  *(_OWORD *)a2 = 0;
+  *(_QWORD *)(a2 + 16) = 0;
+  if ( !v3 )
+    operator delete(v2);
+}
+
+
+// Address: 0x11eda50 | Name: _ZN3RBX8Security10ClientUuidC2Ev
+void __fastcall RBX::Security::ClientUuid::ClientUuid(RBX::Security::ClientUuid *this)
+{
+  *(_OWORD *)this = 0;
+  *((_QWORD *)this + 2) = 0;
+}
+
+
+// Address: 0x11eda60 | Name: _ZN3RBX8Security10ClientUuid16genRawClientDataEv
+RBX::Security::ClientUuid *__fastcall RBX::Security::ClientUuid::genRawClientData(RBX::Security::ClientUuid *this)
+{
+  *(_OWORD *)this = 0;
+  *((_QWORD *)this + 2) = 0;
+  return this;
+}
+
+
+// Address: 0x11eda80 | Name: _ZN3RBX8Security10ClientUuidD2Ev
+void __fastcall RBX::Security::ClientUuid::~ClientUuid(RBX::Security::ClientUuid *this)
+{
+  if ( (*(_BYTE *)this & 1) != 0 )
+    operator delete(*((void **)this + 2));
+}
+
+
+// Address: 0x122b8d0 | Name: _ZN3RBXneERKNS_9ContentIdES2_
+bool __fastcall RBX::operator!=(const RBX::ContentId *a, const RBX::ContentId *b)
+{
+  size_t v2; // rdx
+  unsigned __int64 v3; // r8
+  unsigned __int64 v4; // rcx
+  bool result; // al
+  char *v6; // rsi
+  __int64 v7; // rcx
+
+  v2 = (unsigned __int64)*(unsigned __int8 *)a >> 1;
+  if ( (*(_BYTE *)a & 1) != 0 )
+    v2 = *((_QWORD *)a + 1);
+  v3 = *(unsigned __int8 *)b;
+  if ( (v3 & 1) != 0 )
+    v4 = *((_QWORD *)b + 1);
+  else
+    v4 = v3 >> 1;
+  result = 1;
+  if ( v2 != v4 )
+    return result;
+  if ( (v3 & 1) != 0 )
+    v6 = (char *)*((_QWORD *)b + 2);
+  else
+    v6 = (char *)b + 1;
+  if ( (*(_BYTE *)a & 1) != 0 )
+  {
+    if ( v2 )
+      return memcmp(*((const void **)a + 2), v6, v2) != 0;
+    return 0;
+  }
+  if ( !v2 )
+    return 0;
+  v7 = 0;
+  while ( *((_BYTE *)a + v7 + 1) == v6[v7] )
+  {
+    if ( (unsigned __int64)*(unsigned __int8 *)a >> 1 == ++v7 )
+      return 0;
+  }
+  return result;
+}
+
+
+// Address: 0x122b960 | Name: _ZN3RBXeqERKNS_9ContentIdES2_
+bool __fastcall RBX::operator==(const RBX::ContentId *a, const RBX::ContentId *b)
+{
+  size_t v2; // rdx
+  unsigned __int64 v3; // rcx
+  bool result; // al
+  char *v5; // rsi
+  __int64 v6; // rdx
+
+  v2 = (unsigned __int64)*(unsigned __int8 *)a >> 1;
+  if ( (*(_BYTE *)a & 1) != 0 )
+    v2 = *((_QWORD *)a + 1);
+  v3 = *(unsigned __int8 *)b;
+  if ( (v3 & 1) != 0 )
+  {
+    if ( v2 != *((_QWORD *)b + 1) )
+      return 0;
+  }
+  else if ( v2 != v3 >> 1 )
+  {
+    return 0;
+  }
+  if ( (v3 & 1) != 0 )
+    v5 = (char *)*((_QWORD *)b + 2);
+  else
+    v5 = (char *)b + 1;
+  if ( (*(_BYTE *)a & 1) != 0 )
+  {
+    return !v2 || memcmp(*((const void **)a + 2), v5, v2) == 0;
+  }
+  else
+  {
+    result = 1;
+    if ( v2 )
+    {
+      v6 = 0;
+      while ( *((_BYTE *)a + v6 + 1) == v5[v6] )
+      {
+        if ( (unsigned __int64)*(unsigned __int8 *)a >> 1 == ++v6 )
+          return result;
+      }
+      return 0;
+    }
+  }
+  return result;
+}
+
+
+// Address: 0x122bb60 | Name: _ZN3RBX9ContentId16CorrectBackslashERNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE
+void __fastcall RBX::ContentId::CorrectBackslash(std::string *id)
+{
+  unsigned __int8 v1; // al
+  unsigned __int64 v2; // rcx
+  bool v3; // dl
+  unsigned __int64 v4; // r9
+  unsigned __int64 v5; // rsi
+  char *v6; // rcx
+  unsigned __int64 v7; // rcx
+
+  v1 = *(_BYTE *)id;
+  v2 = (unsigned __int64)*(unsigned __int8 *)id >> 1;
+  v3 = (*(_BYTE *)id & 1) == 0;
+  v4 = *((_QWORD *)id + 1);
+  if ( (*(_BYTE *)id & 1) != 0 )
+    v2 = *((_QWORD *)id + 1);
+  if ( v2 )
+  {
+    v5 = 0;
+    do
+    {
+      v6 = (char *)id + 1;
+      if ( !v3 )
+        v6 = (char *)*((_QWORD *)id + 2);
+      if ( v6[v5] == 92 )
+      {
+        v6[v5] = 47;
+        v1 = *(_BYTE *)id;
+        v4 = *((_QWORD *)id + 1);
+      }
+      ++v5;
+      v3 = (v1 & 1) == 0;
+      v7 = v1 >> 1;
+      if ( (v1 & 1) != 0 )
+        v7 = v4;
+    }
+    while ( v5 < v7 );
+  }
+}
+
+
+// Address: 0x122dd50 | Name: _ZN3RBX10hash_valueERKNS_9ContentIdE
+size_t __fastcall RBX::hash_value(const RBX::ContentId *id)
+{
+  unsigned __int64 v1; // rax
+  unsigned __int64 v2; // rax
+  char *v3; // rdi
+  __int64 v4; // r8
+  size_t result; // rax
+  unsigned __int64 v6; // rsi
+  size_t v7; // rcx
+
+  v1 = *(unsigned __int8 *)id;
+  if ( (v1 & 1) != 0 )
+  {
+    v2 = *((_QWORD *)id + 1);
+    v3 = (char *)*((_QWORD *)id + 2);
+    if ( v2 )
+      goto LABEL_3;
+    return 0;
+  }
+  v3 = (char *)id + 1;
+  v2 = v1 >> 1;
+  if ( !v2 )
+    return 0;
+LABEL_3:
+  v4 = v2 & 1;
+  if ( v2 == 1 )
+  {
+    result = 0;
+    if ( !v4 )
+      return result;
+LABEL_11:
+    result ^= (result << 6) + 2654435769u + (result >> 2) + *v3;
+    return result;
+  }
+  v6 = v4 - v2;
+  result = 0;
+  do
+  {
+    v7 = result ^ (*v3 + (result >> 2) + (result << 6) + 2654435769u);
+    result = v7 ^ (v3[1] + (v7 >> 2) + (v7 << 6) + 2654435769u);
+    v3 += 2;
+    v6 += 2LL;
+  }
+  while ( v6 );
+  if ( v4 )
+    goto LABEL_11;
+  return result;
+}
+
+
+// Address: 0x124a9e0 | Name: _ZN3RBX15ContentProvider26registerTemporaryIdForFileERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE
+__int64 __fastcall RBX::ContentProvider::registerTemporaryIdForFile(__int64 a1)
+{
+  *(_OWORD *)a1 = 0;
+  *(_QWORD *)(a1 + 16) = 0;
+  return a1;
+}
+
+
+// Address: 0x1252ac0 | Name: _ZN5boost10filesystem4pathD2Ev
+void __fastcall boost::filesystem::path::~path(boost::filesystem::path *this)
+{
+  if ( (*(_BYTE *)this & 1) != 0 )
+    operator delete(*((void **)this + 2));
+}
+
+
+// Address: 0x1298620 | Name: _ZNK3RBX12HttpResponse10rawHeadersEv
+boost::string_view __fastcall RBX::HttpResponse::rawHeaders(const RBX::HttpResponse *this)
+{
+  unsigned __int64 v1; // rdx
+  boost::string_view result; // rax
+  const char *v3; // rdi
+
+  v1 = *((unsigned __int8 *)this + 56);
+  if ( (v1 & 1) != 0 )
+  {
+    result.len_ = *((_QWORD *)this + 8);
+    v3 = (const char *)*((_QWORD *)this + 9);
+  }
+  else
+  {
+    v3 = (char *)this + 57;
+    result.len_ = v1 >> 1;
+  }
+  result.ptr_ = v3;
+  return result;
+}
+
+
+// Address: 0x1298670 | Name: _ZNK3RBX12HttpResponse7getBodyEv
+boost::string_view __fastcall RBX::HttpResponse::getBody(const RBX::HttpResponse *this)
+{
+  unsigned __int64 v1; // rdx
+  boost::string_view result; // rax
+  const char *v3; // rdi
+
+  v1 = *((unsigned __int8 *)this + 80);
+  if ( (v1 & 1) != 0 )
+  {
+    result.len_ = *((_QWORD *)this + 11);
+    v3 = (const char *)*((_QWORD *)this + 12);
+  }
+  else
+  {
+    v3 = (char *)this + 81;
+    result.len_ = v1 >> 1;
+  }
+  result.ptr_ = v3;
+  return result;
+}
+
+
+// Address: 0x1298690 | Name: _ZNK3RBX12HttpResponse11getRedirectEv
+boost::string_view __fastcall RBX::HttpResponse::getRedirect(const RBX::HttpResponse *this)
+{
+  unsigned __int64 v1; // rdx
+  boost::string_view result; // rax
+  const char *v3; // rdi
+
+  v1 = *((unsigned __int8 *)this + 176);
+  if ( (v1 & 1) != 0 )
+  {
+    result.len_ = *((_QWORD *)this + 23);
+    v3 = (const char *)*((_QWORD *)this + 24);
+  }
+  else
+  {
+    v3 = (char *)this + 177;
+    result.len_ = v1 >> 1;
+  }
+  result.ptr_ = v3;
+  return result;
+}
+
+
+// Address: 0x12b9d60 | Name: _ZN3RBX12Localization13isEmptyStringERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE
+bool __fastcall RBX::Localization::isEmptyString(const std::string *data)
+{
+  unsigned __int64 v1; // rax
+  unsigned __int64 v2; // rcx
+  _WORD *v3; // rdi
+
+  v1 = *(unsigned __int8 *)data;
+  if ( (v1 & 1) != 0 )
+  {
+    v2 = *((_QWORD *)data + 1);
+    if ( v2 )
+      goto LABEL_3;
+    return 1;
+  }
+  v2 = v1 >> 1;
+  if ( !(v1 >> 1) )
+    return 1;
+LABEL_3:
+  if ( v2 != 2 )
+    return 0;
+  if ( (v1 & 1) != 0 )
+    v3 = (_WORD *)*((_QWORD *)data + 2);
+  else
+    v3 = (_WORD *)((char *)data + 1);
+  return *v3 == *(_WORD *)off_285B418;
+}
+
+
+// Address: 0x12be3e0 | Name: _ZN3RBX12Localization10ExpressionC2ERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
+void __fastcall RBX::Localization::Expression::Expression(
+        RBX::Localization::Expression *this,
+        const std::string *format)
+{
+  unsigned __int64 v2; // rdx
+
+  v2 = *(unsigned __int8 *)format;
+  if ( (v2 & 1) != 0 )
+    RBX::Localization::Expression::Expression(this, *((const char **)format + 2), *((_QWORD *)format + 1));
+  else
+    RBX::Localization::Expression::Expression(this, (const char *)format + 1, v2 >> 1);
+}
+
+
+// Address: 0x12c1660 | Name: _ZN3RBX12Localization20validateFormatStringERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE
+void __fastcall RBX::Localization::validateFormatString(const std::string *format)
+{
+  unsigned __int64 v1; // rsi
+
+  v1 = *(unsigned __int8 *)format;
+  if ( (v1 & 1) != 0 )
+    RBX::Localization::validateFormatString(*((const char **)format + 2), *((_QWORD *)format + 1));
+  else
+    RBX::Localization::validateFormatString((const char *)format + 1, v1 >> 1);
+}
+
+
+// Address: 0x1307b90 | Name: _ZN3RBX15ProtectedStringC2EOS0_
+void __fastcall RBX::ProtectedString::ProtectedString(RBX::ProtectedString *this, RBX::ProtectedString *other)
+{
+  __int64 v2; // rax
+  __int64 v3; // rax
+
+  *((_QWORD *)this + 2) = *((_QWORD *)other + 2);
+  *(_OWORD *)this = *(_OWORD *)other;
+  *(_OWORD *)other = 0;
+  *((_QWORD *)other + 2) = 0;
+  *((_QWORD *)this + 5) = *((_QWORD *)other + 5);
+  *(_OWORD *)((char *)this + 24) = *(_OWORD *)((char *)other + 24);
+  *(_OWORD *)((char *)other + 24) = 0;
+  *((_QWORD *)other + 5) = 0;
+  v2 = *((_QWORD *)other + 6);
+  *((_QWORD *)this + 6) = v2;
+  _InterlockedExchangeAdd((volatile signed __int32 *)(v2 + 40), 1u);
+  v3 = *((_QWORD *)other + 7);
+  *((_QWORD *)this + 7) = v3;
+  _InterlockedExchangeAdd((volatile signed __int32 *)(v3 + 40), 1u);
+}
+
+
+// Address: 0x13116f0 | Name: _ZN3RBX12SharedString4DataC2EOS1_
+void __fastcall RBX::SharedString::Data::Data(RBX::SharedString::Data *this, RBX::SharedString::Data *other)
+{
+  *((_QWORD *)this + 4) = *((_QWORD *)other + 4);
+  *((_OWORD *)this + 1) = *((_OWORD *)other + 1);
+  *((_OWORD *)other + 1) = 0;
+  *((_QWORD *)other + 4) = 0;
+  *(_OWORD *)this = *(_OWORD *)other;
+}
+
+
+// Address: 0x13117c0 | Name: _ZN3RBX12SharedString4DataC2EONSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEPKc
+void __fastcall RBX::SharedString::Data::Data(
+        RBX::SharedString::Data *this,
+        std::string *contents,
+        const char *md5Hash)
+{
+  *((_QWORD *)this + 4) = *((_QWORD *)contents + 2);
+  *((_OWORD *)this + 1) = *(_OWORD *)contents;
+  *(_OWORD *)contents = 0;
+  *((_QWORD *)contents + 2) = 0;
+  *(_OWORD *)this = *(_OWORD *)md5Hash;
+}
+
+
+// Address: 0x1319ef0 | Name: _ZN3rbx14implementation12typed_holderIN3RBX10Soundscape7SoundIdEE18moveConstruct_funcEPcS6_
+void __fastcall rbx::implementation::typed_holder<RBX::Soundscape::SoundId>::moveConstruct_func(char *src, char *dest)
+{
+  *((_QWORD *)dest + 2) = *((_QWORD *)src + 2);
+  *(_OWORD *)dest = *(_OWORD *)src;
+  *(_OWORD *)src = 0;
+  *((_QWORD *)src + 2) = 0;
+}
+
+
+// Address: 0x1319f10 | Name: _ZN3rbx14implementation12typed_holderIN3RBX10Soundscape7SoundIdEE13destruct_funcEPc
+void __fastcall rbx::implementation::typed_holder<RBX::Soundscape::SoundId>::destruct_func(char *dest)
+{
+  if ( (*dest & 1) != 0 )
+    operator delete(*((void **)dest + 2));
+}
+
+
+// Address: 0x13641d0 | Name: _ZN3RBX4HttpC2ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEENS_15HttpRequestTypeE
+void __fastcall RBX::Http::Http(RBX::Http *this, const std::string *url, RBX::HttpRequestType requestType)
+{
+  if ( (*(_BYTE *)url & 1) != 0 )
+    RBX::Http::Http(this, *((const char **)url + 2), requestType);
+  else
+    RBX::Http::Http(this, (const char *)url + 1, requestType);
+}
+
+
+// Address: 0x1367410 | Name: _ZN3RBX4Http13isExternalUrlERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE
+bool __fastcall RBX::Http::isExternalUrl(const std::string *url)
+{
+  if ( (*(_BYTE *)url & 1) != 0 )
+    return RBX::Http::isExternalUrl(*((const char **)url + 2));
+  else
+    return RBX::Http::isExternalUrl((const char *)url + 1);
+}
+
+
+// Address: 0x1417150 | Name: _ZNK3RBX24AnalyticsProviderPlayFab9EventInfo7getSizeEv
+unsigned int __fastcall RBX::AnalyticsProviderPlayFab::EventInfo::getSize(
+        const RBX::AnalyticsProviderPlayFab::EventInfo *this)
+{
+  unsigned __int64 v1; // rcx
+  unsigned __int64 v2; // rcx
+  unsigned __int64 v3; // rax
+  unsigned __int64 v4; // rax
+  int v5; // eax
+  unsigned __int64 v6; // rcx
+  unsigned __int64 v7; // rcx
+  int v8; // eax
+  unsigned __int64 v9; // rcx
+  unsigned __int64 v10; // rcx
+  int v11; // eax
+  unsigned __int64 v12; // rcx
+  unsigned __int64 v13; // rcx
+  int v14; // eax
+  unsigned __int64 v15; // rcx
+  unsigned __int64 v16; // rcx
+
+  v1 = *(unsigned __int8 *)this;
+  if ( (v1 & 1) != 0 )
+    v2 = *((_QWORD *)this + 1);
+  else
+    v2 = v1 >> 1;
+  v3 = *((unsigned __int8 *)this + 24);
+  if ( (v3 & 1) != 0 )
+    v4 = *((_QWORD *)this + 4);
+  else
+    v4 = v3 >> 1;
+  v5 = v2 + v4;
+  v6 = *((unsigned __int8 *)this + 48);
+  if ( (v6 & 1) != 0 )
+    v7 = *((_QWORD *)this + 7);
+  else
+    v7 = v6 >> 1;
+  v8 = v7 + v5;
+  v9 = *((unsigned __int8 *)this + 72);
+  if ( (v9 & 1) != 0 )
+    v10 = *((_QWORD *)this + 10);
+  else
+    v10 = v9 >> 1;
+  v11 = v10 + v8;
+  v12 = *((unsigned __int8 *)this + 96);
+  if ( (v12 & 1) != 0 )
+    v13 = *((_QWORD *)this + 13);
+  else
+    v13 = v12 >> 1;
+  v14 = v13 + v11;
+  v15 = *((unsigned __int8 *)this + 120);
+  if ( (v15 & 1) != 0 )
+    v16 = *((_QWORD *)this + 16);
+  else
+    v16 = v15 >> 1;
+  return v16 + v14;
+}
+
+
+// Address: 0x14b4c00 | Name: _ZN3RBX20ChangeHistoryService16requestWaypoint2ENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE
+void __fastcall RBX::ChangeHistoryService::requestWaypoint2(RBX::ChangeHistoryService *a1, __int64 a2)
+{
+  if ( (*(_BYTE *)a2 & 1) != 0 )
+    RBX::ChangeHistoryService::requestWaypoint(a1, *(const char **)(a2 + 16));
+  else
+    RBX::ChangeHistoryService::requestWaypoint(a1, (const char *)(a2 + 1));
+}
+
+
+// Address: 0x14c2d10 | Name: _ZN3rbx14implementation12typed_holderIN3RBX9TextureIdEE18moveConstruct_funcEPcS5_
+void __fastcall rbx::implementation::typed_holder<RBX::TextureId>::moveConstruct_func(char *src, char *dest)
+{
+  *((_QWORD *)dest + 2) = *((_QWORD *)src + 2);
+  *(_OWORD *)dest = *(_OWORD *)src;
+  *(_OWORD *)src = 0;
+  *((_QWORD *)src + 2) = 0;
+}
+
+
+// Address: 0x14c2d30 | Name: _ZN3rbx14implementation12typed_holderIN3RBX9TextureIdEE13destruct_funcEPc
+void __fastcall rbx::implementation::typed_holder<RBX::TextureId>::destruct_func(char *dest)
+{
+  if ( (*dest & 1) != 0 )
+    operator delete(*((void **)dest + 2));
+}
+
+
+// Address: 0x14f9a30 | Name: _ZN3RBX19LocalizationService16rankContextMatchERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEES9_
+size_t __fastcall RBX::LocalizationService::rankContextMatch(
+        const std::string *context,
+        const std::string *entryContext)
+{
+  unsigned __int64 v2; // r8
+  __int64 v3; // r8
+  char *v4; // rdi
+  size_t result; // rax
+  unsigned __int64 v6; // rdx
+  unsigned __int64 v7; // rdx
+  char *v8; // rsi
+  char *v9; // r8
+  char *v10; // rdx
+
+  v2 = *(unsigned __int8 *)context;
+  if ( (v2 & 1) != 0 )
+  {
+    v3 = *((_QWORD *)context + 1);
+    v4 = (char *)*((_QWORD *)context + 2);
+    if ( v3 <= 0 )
+      return 0;
+  }
+  else
+  {
+    v4 = (char *)context + 1;
+    v3 = v2 >> 1;
+    if ( !v3 )
+      return 0;
+  }
+  v6 = *(unsigned __int8 *)entryContext;
+  if ( (v6 & 1) != 0 )
+  {
+    v7 = *((_QWORD *)entryContext + 1);
+    v8 = (char *)*((_QWORD *)entryContext + 2);
+  }
+  else
+  {
+    v8 = (char *)entryContext + 1;
+    v7 = v6 >> 1;
+  }
+  v9 = &v4[v3];
+  v10 = &v8[v7];
+  result = 0;
+  do
+  {
+    if ( v8 >= v10 )
+      break;
+    if ( *(v9 - 1) != *(v10 - 1) )
+      break;
+    --v9;
+    --v10;
+    ++result;
+  }
+  while ( v4 < v9 );
+  return result;
+}
+
+
+// Address: 0x1541740 | Name: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertINS_11__wrap_iterIPKcEEEENS_9enable_ifIXaasr21__is_forward_iteratorIT_EE5valuesr38__libcpp_string_gets_noexcept_iteratorISC_EE5valueENS7_IPcEEE4typeESA_SC_SC_
+std::enable_if<true,std::__wrap_iter<char *> >::type __fastcall std::string::insert<std::__wrap_iter<char const*>>(
+        std::string *this,
+        std::string::const_iterator __pos,
+        std::__wrap_iter<const char *> __first,
+        std::__wrap_iter<const char *> __last)
+{
+  std::__wrap_iter<const char *>::iterator_type i; // r12
+  std::__wrap_iter<const char *>::iterator_type v6; // rbx
+  unsigned __int64 v8; // rax
+  const char *v9; // r9
+  const char *v10; // r8
+  unsigned __int64 v11; // r10
+  char *v12; // rcx
+  unsigned __int64 v13; // rdx
+  char *v14; // rax
+  const char *v15; // rdi
+  char *v16; // rdx
+  const char *v17; // rbp
+  unsigned __int64 v18; // rsi
+  char *v19; // r13
+  size_t v20; // rbp
+  unsigned __int64 v21; // rcx
+  __int64 v22; // rdx
+  __int64 v23; // rsi
+  const char *v24; // rbx
+  const char *v25; // rbp
+  unsigned __int64 v26; // rax
+  unsigned __int64 v27; // rcx
+  __int64 v28; // rdx
+  __int64 v29; // rsi
+  __int64 v30; // rdi
+  __int128 v31; // xmm1
+  __int128 v32; // xmm1
+  __int128 v33; // xmm1
+  __int128 v34; // xmm1
+  __int64 v35; // rsi
+  __int64 v36; // rdx
+  __int128 v37; // xmm1
+  const char *v38; // r15
+  const char *v39; // rcx
+  char *v40; // rdx
+  unsigned __int64 v41; // rcx
+  std::enable_if<true,std::__wrap_iter<char *> >::type v42; // r14
+  char *v43; // rdi
+  __int64 v44; // rbp
+  __int128 v45; // xmm1
+  __int128 v46; // xmm1
+  __int128 v47; // xmm1
+  __int128 v48; // xmm1
+  char *v49; // r13
+  __int64 v50; // rdx
+  __int128 v51; // xmm1
+  const char *v52; // r15
+  const char *v53; // rcx
+  char *v54; // r14
+  struct _Unwind_Exception *v56; // rax
+  struct _Unwind_Exception *v57; // rbx
+  char __firsta[16]; // [rsp+10h] [rbp-68h] BYREF
+  void *ptr; // [rsp+20h] [rbp-58h]
+  const char *v60; // [rsp+30h] [rbp-48h]
+  const char *v61; // [rsp+38h] [rbp-40h]
+  const char *v62; // [rsp+40h] [rbp-38h]
+
+  i = __first.__i;
+  v6 = __pos.__i;
+  v8 = *(unsigned __int8 *)this;
+  if ( (v8 & 1) != 0 )
+    v9 = (const char *)*((_QWORD *)this + 2);
+  else
+    v9 = (char *)this + 1;
+  v10 = (const char *)(__pos.__i - v9);
+  v11 = __last.__i - __first.__i;
+  if ( __last.__i == __first.__i )
+  {
+LABEL_63:
+    if ( (*(_BYTE *)this & 1) != 0 )
+      v54 = (char *)*((_QWORD *)this + 2);
+    else
+      v54 = (char *)this + 1;
+    return (std::enable_if<true,std::__wrap_iter<char *> >::type)&v54[(_QWORD)v10];
+  }
+  if ( (v8 & 1) != 0 )
+  {
+    v13 = *((_QWORD *)this + 1);
+    v12 = (char *)*((_QWORD *)this + 2);
+    if ( v12 > i )
+      goto LABEL_15;
+  }
+  else
+  {
+    v12 = (char *)this + 1;
+    v13 = v8 >> 1;
+    if ( (char *)this + 1 > i )
+    {
+LABEL_15:
+      if ( (v8 & 1) != 0 )
+      {
+        v17 = (const char *)*((_QWORD *)this + 1);
+        v18 = (*(_QWORD *)this & 0xFFFFFFFFFFFFFFFELL) - 1;
+      }
+      else
+      {
+        v17 = (const char *)((unsigned __int8)v8 >> 1);
+        v18 = 22;
+      }
+      v61 = (const char *)(v6 - v9);
+      if ( v18 - (unsigned __int64)v17 >= v11 )
+      {
+        if ( (v8 & 1) != 0 )
+          v19 = (char *)*((_QWORD *)this + 2);
+        else
+          v19 = (char *)this + 1;
+        if ( v17 != v10 )
+        {
+          v60 = v6;
+          v62 = (const char *)(__last.__i - i);
+          v24 = v9;
+          memmove(&v19[(_QWORD)v10 + v11], &v19[(_QWORD)v10], v17 - v10);
+          v9 = v24;
+          v11 = __last.__i - i;
+          v6 = v60;
+        }
+      }
+      else
+      {
+        v60 = v9;
+        std::string::__grow_by(this, v18, &v17[v11 - v18], v17, v10, 0, __last.__i - i);
+        v9 = v60;
+        v11 = __last.__i - i;
+        v19 = (char *)*((_QWORD *)this + 2);
+      }
+      v25 = &v17[v11];
+      if ( (*(_BYTE *)this & 1) != 0 )
+        *((_QWORD *)this + 1) = v25;
+      else
+        *(_BYTE *)this = 2 * (_BYTE)v25;
+      v10 = v61;
+      v25[(_QWORD)v19] = 0;
+      if ( i == __last.__i )
+        goto LABEL_63;
+      v26 = (unsigned __int64)&v19[(_QWORD)v10];
+      if ( v11 < 0x20
+        || v26 < (unsigned __int64)__last.__i && &v19[(unsigned __int64)&__last.__i[v6 - i - (_QWORD)v9]] > i )
+      {
+LABEL_61:
+        v52 = (const char *)(__last.__i - i);
+        v53 = 0;
+        do
+        {
+          v53[v26] = v53[(_QWORD)i];
+          ++v53;
+        }
+        while ( v52 != v53 );
+        goto LABEL_63;
+      }
+      v27 = v11 & 0xFFFFFFFFFFFFFFE0LL;
+      v28 = ((unsigned __int8)(((v11 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3;
+      if ( (v11 & 0xFFFFFFFFFFFFFFE0LL) - 32 >= 0x60 )
+      {
+        v43 = &v19[v6 + 112 - v9];
+        v44 = v28 - ((((v11 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1);
+        v29 = 0;
+        do
+        {
+          v45 = *(_OWORD *)&i[v29 + 16];
+          *(_OWORD *)&v19[v6 - v9 + v29] = *(_OWORD *)&i[v29];
+          *(_OWORD *)&v43[v29 - 96] = v45;
+          v46 = *(_OWORD *)&i[v29 + 48];
+          *(_OWORD *)&v43[v29 - 80] = *(_OWORD *)&i[v29 + 32];
+          *(_OWORD *)&v43[v29 - 64] = v46;
+          v47 = *(_OWORD *)&i[v29 + 80];
+          *(_OWORD *)&v43[v29 - 48] = *(_OWORD *)&i[v29 + 64];
+          *(_OWORD *)&v43[v29 - 32] = v47;
+          v48 = *(_OWORD *)&i[v29 + 112];
+          *(_OWORD *)&v43[v29 - 16] = *(_OWORD *)&i[v29 + 96];
+          *(_OWORD *)&v43[v29] = v48;
+          v29 += 128;
+          v44 += 4;
+        }
+        while ( v44 );
+        if ( (((unsigned __int8)(((v11 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+          goto LABEL_59;
+      }
+      else
+      {
+        v29 = 0;
+        if ( (((unsigned __int8)(((v11 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+        {
+LABEL_59:
+          if ( v11 == v27 )
+            goto LABEL_63;
+          v26 += v27;
+          i += v27;
+          goto LABEL_61;
+        }
+      }
+      v49 = &v19[v6 + 16 - v9];
+      v50 = -v28;
+      do
+      {
+        v51 = *(_OWORD *)&i[v29 + 16];
+        *(_OWORD *)&v49[v29 - 16] = *(_OWORD *)&i[v29];
+        *(_OWORD *)&v49[v29] = v51;
+        v29 += 32;
+        ++v50;
+      }
+      while ( v50 );
+      goto LABEL_59;
+    }
+  }
+  if ( &v12[v13] <= i )
+    goto LABEL_15;
+  *(_OWORD *)__firsta = 0;
+  ptr = 0;
+  if ( v11 >= 0xFFFFFFFFFFFFFFF0LL )
+  {
+    std::__basic_string_common<true>::__throw_length_error(__firsta);
+    v57 = v56;
+    if ( (__firsta[0] & 1) != 0 )
+      operator delete(ptr);
+    _Unwind_Resume(v57);
+  }
+  if ( v11 <= 0x16 )
+  {
+    __firsta[0] = 2 * v11;
+    v14 = &__firsta[1];
+    if ( i == __last.__i )
+      goto LABEL_49;
+LABEL_13:
+    if ( v11 >= 0x20 )
+    {
+      v21 = v11 & 0xFFFFFFFFFFFFFFE0LL;
+      v22 = ((unsigned __int8)(((v11 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3;
+      if ( (v11 & 0xFFFFFFFFFFFFFFE0LL) - 32 >= 0x60 )
+      {
+        v30 = v22 - ((((v11 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1);
+        v23 = 0;
+        do
+        {
+          v31 = *(_OWORD *)&i[v23 + 16];
+          *(_OWORD *)&v14[v23] = *(_OWORD *)&i[v23];
+          *(_OWORD *)&v14[v23 + 16] = v31;
+          v32 = *(_OWORD *)&i[v23 + 48];
+          *(_OWORD *)&v14[v23 + 32] = *(_OWORD *)&i[v23 + 32];
+          *(_OWORD *)&v14[v23 + 48] = v32;
+          v33 = *(_OWORD *)&i[v23 + 80];
+          *(_OWORD *)&v14[v23 + 64] = *(_OWORD *)&i[v23 + 64];
+          *(_OWORD *)&v14[v23 + 80] = v33;
+          v34 = *(_OWORD *)&i[v23 + 112];
+          *(_OWORD *)&v14[v23 + 96] = *(_OWORD *)&i[v23 + 96];
+          *(_OWORD *)&v14[v23 + 112] = v34;
+          v23 += 128;
+          v30 += 4;
+        }
+        while ( v30 );
+      }
+      else
+      {
+        v23 = 0;
+      }
+      v15 = v6;
+      if ( (((unsigned __int8)(((v11 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) != 0 )
+      {
+        v35 = v23 + 16;
+        v36 = -v22;
+        do
+        {
+          v37 = *(_OWORD *)&i[v35];
+          *(_OWORD *)&v14[v35 - 16] = *(_OWORD *)&i[v35 - 16];
+          *(_OWORD *)&v14[v35] = v37;
+          v35 += 32;
+          ++v36;
+        }
+        while ( v36 );
+      }
+      if ( v11 == v21 )
+        goto LABEL_48;
+      v16 = &v14[v21];
+      i += v21;
+    }
+    else
+    {
+      v15 = v6;
+      v16 = v14;
+    }
+    v38 = (const char *)(__last.__i - i);
+    v39 = 0;
+    do
+    {
+      v39[(_QWORD)v16] = v39[(_QWORD)i];
+      ++v39;
+    }
+    while ( v38 != v39 );
+LABEL_48:
+    v14 += v11;
+    v6 = v15;
+    goto LABEL_49;
+  }
+  v20 = (v11 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+  v14 = (char *)operator new(v20);
+  v11 = __last.__i - i;
+  v6 = __pos.__i;
+  ptr = v14;
+  *(_QWORD *)__firsta = v20 | 1;
+  *(_QWORD *)&__firsta[8] = __last.__i - i;
+  if ( i != __last.__i )
+    goto LABEL_13;
+LABEL_49:
+  *v14 = 0;
+  if ( (__firsta[0] & 1) != 0 )
+  {
+    v40 = (char *)ptr;
+    v41 = *(_QWORD *)&__firsta[8];
+  }
+  else
+  {
+    v41 = (unsigned __int64)(unsigned __int8)__firsta[0] >> 1;
+    v40 = &__firsta[1];
+  }
+  v42.__i = std::string::insert<char const*>(this, (std::string::const_iterator)v6, v40, &v40[v41]).__i;
+  if ( (__firsta[0] & 1) != 0 )
+    operator delete(ptr);
+  return v42;
+}
+
+
+// Address: 0x15501c0 | Name: _ZNK3RBX7CSGMesh19getBRepBinaryStringEv
+RBX::CSGMesh *__fastcall RBX::CSGMesh::getBRepBinaryString(RBX::CSGMesh *this)
+{
+  *(_OWORD *)this = 0;
+  *((_QWORD *)this + 2) = 0;
+  return this;
+}
+
+
+// Address: 0x1580e90 | Name: _ZN3RBX9DataModel20deprecatedGetMessageEv
+RBX::DataModel *__fastcall RBX::DataModel::deprecatedGetMessage(RBX::DataModel *this)
+{
+  *(_OWORD *)this = 0;
+  *((_QWORD *)this + 2) = 0;
+  return this;
+}
+
+
+// Address: 0x1623610 | Name: _ZN3rbx14implementation12typed_holderIN3RBX6MeshIdEE18moveConstruct_funcEPcS5_
+void __fastcall rbx::implementation::typed_holder<RBX::MeshId>::moveConstruct_func(char *src, char *dest)
+{
+  *((_QWORD *)dest + 2) = *((_QWORD *)src + 2);
+  *(_OWORD *)dest = *(_OWORD *)src;
+  *(_OWORD *)src = 0;
+  *((_QWORD *)src + 2) = 0;
+}
+
+
+// Address: 0x1623630 | Name: _ZN3rbx14implementation12typed_holderIN3RBX6MeshIdEE13destruct_funcEPc
+void __fastcall rbx::implementation::typed_holder<RBX::MeshId>::destruct_func(char *dest)
+{
+  if ( (*dest & 1) != 0 )
+    operator delete(*((void **)dest + 2));
+}
+
+
+// Address: 0x163fa20 | Name: _ZN5boost6detail8function26void_function_obj_invoker1IZN3RBX13FriendService24handleFriendRequestEventERKNS_10shared_ptrINS3_6PlayerEEES9_NS3_29FriendService_FriendEventTypeEE3$_6vNSt3__112basic_stringIcNSC_11char_traitsIcEENSC_9allocatorIcEEEEE6invokeERNS1_15function_bufferESI_
+void __fastcall boost::detail::function::void_function_obj_invoker1<RBX::FriendService::handleFriendRequestEvent(boost::shared_ptr<RBX::Player> const&,boost::shared_ptr<RBX::Player> const&,RBX::FriendService_FriendEventType)::$_6,void,std::string>::invoke(
+        __int64 a1,
+        __int64 a2)
+{
+  void *v2; // rdi
+  bool v3; // zf
+
+  v2 = *(void **)(a2 + 16);
+  v3 = (*(_BYTE *)a2 & 1) == 0;
+  *(_OWORD *)a2 = 0;
+  *(_QWORD *)(a2 + 16) = 0;
+  if ( !v3 )
+    operator delete(v2);
+}
+
+
+// Address: 0x17bdac0 | Name: _ZN3RBX18NotificationParamsC2Ev
+void __fastcall RBX::NotificationParams::NotificationParams(RBX::NotificationParams *this)
+{
+  *(_OWORD *)((char *)this + 12) = 0;
+  *(_OWORD *)this = 0;
+}
+
+
+// Address: 0x18d8cf0 | Name: _ZN3RBX19MegaClusterInstance24setPackagedClusterGridV1ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE
+void __fastcall RBX::MegaClusterInstance::setPackagedClusterGridV1(
+        RBX::MegaClusterInstance *this,
+        const std::string *clusterData)
+{
+  unsigned __int64 v2; // rax
+
+  v2 = *(unsigned __int8 *)clusterData;
+  if ( (v2 & 1) != 0 )
+  {
+    if ( !*((_QWORD *)clusterData + 1) )
+      return;
+    goto LABEL_3;
+  }
+  if ( v2 >> 1 )
+LABEL_3:
+    RBX::Voxel2::Conversion::deserializeLegacyV1(*((RBX::Voxel2::Grid **)this + 50), clusterData);
+}
+
+
+// Address: 0x18d8d20 | Name: _ZN3RBX19MegaClusterInstance24setPackagedClusterGridV2ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE
+void __fastcall RBX::MegaClusterInstance::setPackagedClusterGridV2(
+        RBX::MegaClusterInstance *this,
+        const std::string *clusterData)
+{
+  unsigned __int64 v2; // rax
+
+  v2 = *(unsigned __int8 *)clusterData;
+  if ( (v2 & 1) != 0 )
+  {
+    if ( !*((_QWORD *)clusterData + 1) )
+      return;
+    goto LABEL_3;
+  }
+  if ( v2 >> 1 )
+LABEL_3:
+    RBX::Voxel2::Conversion::deserializeLegacyV2(*((RBX::Voxel2::Grid **)this + 50), clusterData);
+}
+
+
+// Address: 0x18d8d50 | Name: _ZN3RBX19MegaClusterInstance24setPackagedClusterGridV3ERKNS_12BinaryStringE
+void __fastcall RBX::MegaClusterInstance::setPackagedClusterGridV3(
+        RBX::MegaClusterInstance *this,
+        const RBX::BinaryString *clusterData)
+{
+  unsigned __int64 v2; // rax
+
+  v2 = *(unsigned __int8 *)clusterData;
+  if ( (v2 & 1) != 0 )
+  {
+    if ( !*((_QWORD *)clusterData + 1) )
+      return;
+    goto LABEL_3;
+  }
+  if ( v2 >> 1 )
+LABEL_3:
+    RBX::Voxel2::Conversion::deserializeLegacyV3(*((RBX::Voxel2::Grid **)this + 50), clusterData);
+}
+
+
+// Address: 0x18d8e10 | Name: _ZN3RBX19MegaClusterInstance21setPackagedSmoothGridERKNS_12BinaryStringE
+void __fastcall RBX::MegaClusterInstance::setPackagedSmoothGrid(
+        RBX::MegaClusterInstance *this,
+        const RBX::BinaryString *clusterData)
+{
+  unsigned __int64 v2; // rax
+
+  v2 = *(unsigned __int8 *)clusterData;
+  if ( (v2 & 1) != 0 )
+  {
+    if ( !*((_QWORD *)clusterData + 1) )
+      return;
+    goto LABEL_3;
+  }
+  if ( v2 >> 1 )
+LABEL_3:
+    RBX::Voxel2::Grid::deserialize(*((RBX::Voxel2::Grid **)this + 50), clusterData);
+}
+
+
+// Address: 0x18d8e90 | Name: _ZN3RBX19MegaClusterInstance22setPackagedPhysicsGridERKNS_12BinaryStringE
+void __fastcall RBX::MegaClusterInstance::setPackagedPhysicsGrid(
+        RBX::MegaClusterInstance *this,
+        const RBX::BinaryString *physicsData)
+{
+  unsigned __int64 v2; // rax
+
+  v2 = *(unsigned __int8 *)physicsData;
+  if ( (v2 & 1) != 0 )
+  {
+    if ( !*((_QWORD *)physicsData + 1) )
+      return;
+    goto LABEL_3;
+  }
+  if ( v2 >> 1 )
+LABEL_3:
+    RBX::SmoothClusterGeometry::deserialize(
+      *(RBX::SmoothClusterGeometry **)(*((_QWORD *)this + 29) + 144LL),
+      physicsData);
+}
+
+
+// Address: 0x18f79b0 | Name: _ZN3RBX7Message8render2dEPNS_5AdornE
+void __fastcall RBX::Message::render2d(RBX::Message *this, RBX::Adorn *adorn)
+{
+  unsigned __int64 v2; // rax
+
+  v2 = *((unsigned __int8 *)this + 168);
+  if ( (v2 & 1) == 0 )
+  {
+    if ( !(v2 >> 1) )
+      return;
+    goto LABEL_3;
+  }
+  if ( *((_QWORD *)this + 22) )
+LABEL_3:
+    RBX::Message::renderFullScreen(this, adorn);
+}
+
+
+// Address: 0x18f79e0 | Name: _ZThn128_N3RBX7Message8render2dEPNS_5AdornE
+void __fastcall `non-virtual thunk to'RBX::Message::render2d(RBX::Message *this, RBX::Adorn *adorn)
+{
+  unsigned __int64 v2; // rax
+  RBX::Message *v3; // rdi
+
+  v2 = *((unsigned __int8 *)this + 40);
+  v3 = (RBX::Message *)((char *)this - 128);
+  if ( (v2 & 1) == 0 )
+  {
+    if ( !(v2 >> 1) )
+      return;
+    goto LABEL_3;
+  }
+  if ( *((_QWORD *)v3 + 22) )
+LABEL_3:
+    RBX::Message::renderFullScreen(v3, adorn);
+}
+
+
+// Address: 0x192e950 | Name: _ZN3RBX4Hash4hashERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE
+unsigned int __fastcall RBX::Hash::hash(const std::string *str)
+{
+  unsigned __int64 v1; // r8
+  unsigned __int64 v2; // r8
+  char *v3; // rdi
+  int v4; // edx
+  int v5; // eax
+  unsigned int v6; // esi
+  unsigned __int64 i; // r9
+
+  v1 = *(unsigned __int8 *)str;
+  if ( (v1 & 1) != 0 )
+  {
+    v2 = *((_QWORD *)str + 1);
+    v3 = (char *)*((_QWORD *)str + 2);
+    if ( v2 )
+      goto LABEL_3;
+    return 0;
+  }
+  v3 = (char *)str + 1;
+  v2 = v1 >> 1;
+  if ( !v2 )
+    return 0;
+LABEL_3:
+  v4 = 63689;
+  v5 = 0;
+  v6 = 1;
+  for ( i = 0; i < v2; i = v6++ )
+  {
+    v5 = v4 * v5 + (unsigned __int8)v3[i];
+    v4 *= 378551;
+  }
+  return v5 & 0x7FFFFFFF;
+}
+
+
+// Address: 0x195d400 | Name: _ZN5boost6detail8function26void_function_obj_invoker1IZN3RBX6Player17requestFriendshipENS_10shared_ptrINS3_8InstanceEEEE3$_1vNSt3__112basic_stringIcNS9_11char_traitsIcEENS9_9allocatorIcEEEEE6invokeERNS1_15function_bufferESF_
+void __fastcall boost::detail::function::void_function_obj_invoker1<RBX::Player::requestFriendship(boost::shared_ptr<RBX::Instance>)::$_1,void,std::string>::invoke(
+        __int64 a1,
+        __int64 a2)
+{
+  void *v2; // rdi
+  bool v3; // zf
+
+  v2 = *(void **)(a2 + 16);
+  v3 = (*(_BYTE *)a2 & 1) == 0;
+  *(_OWORD *)a2 = 0;
+  *(_QWORD *)(a2 + 16) = 0;
+  if ( !v3 )
+    operator delete(v2);
+}
+
+
+// Address: 0x195db00 | Name: _ZN5boost6detail8function26void_function_obj_invoker1IZN3RBX6Player16revokeFriendshipENS_10shared_ptrINS3_8InstanceEEEE3$_6vNSt3__112basic_stringIcNS9_11char_traitsIcEENS9_9allocatorIcEEEEE6invokeERNS1_15function_bufferESF_
+void __fastcall boost::detail::function::void_function_obj_invoker1<RBX::Player::revokeFriendship(boost::shared_ptr<RBX::Instance>)::$_6,void,std::string>::invoke(
+        __int64 a1,
+        __int64 a2)
+{
+  void *v2; // rdi
+  bool v3; // zf
+
+  v2 = *(void **)(a2 + 16);
+  v3 = (*(_BYTE *)a2 & 1) == 0;
+  *(_OWORD *)a2 = 0;
+  *(_QWORD *)(a2 + 16) = 0;
+  if ( !v3 )
+    operator delete(v2);
+}
+
+
+// Address: 0x195ea90 | Name: _ZN5boost6detail8function26void_function_obj_invoker1IZZN3RBX6Player12preloadEmoteENSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEElENK4$_14clENS_10shared_ptrINS3_9AnimationEEEEUlSB_E_vSB_E6invokeERNS1_15function_bufferESB_
+void __fastcall boost::detail::function::void_function_obj_invoker1<RBX::Player::preloadEmote(std::string,long)::$_14::operator() const(boost::shared_ptr<RBX::Animation>)::{lambda(std::string)#1},void,std::string>::invoke(
+        __int64 a1,
+        __int64 a2)
+{
+  void *v2; // rdi
+  bool v3; // zf
+
+  v2 = *(void **)(a2 + 16);
+  v3 = (*(_BYTE *)a2 & 1) == 0;
+  *(_OWORD *)a2 = 0;
+  *(_QWORD *)(a2 + 16) = 0;
+  if ( !v3 )
+    operator delete(v2);
+}
+
+
+// Address: 0x19633b0 | Name: _ZN3RBX12BinaryStringD2Ev
+void __fastcall RBX::BinaryString::~BinaryString(RBX::BinaryString *this)
+{
+  if ( (*(_BYTE *)this & 1) != 0 )
+    operator delete(*((void **)this + 2));
+}
+
+
+// Address: 0x1a16d20 | Name: _ZNSt3__110__function6__funcIZN3RBX16AppConfiguration5fetchEONS_8functionIFvNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEEEONS4_IFvvEEEE3$_0NS8_ISH_EEFN5boost10shared_ptrINS2_11HttpRequestEEEjEE7destroyEv
+void __fastcall std::__function::__func<RBX::AppConfiguration::fetch(std::function<void ()(std::string)> &&,std::function<void ()(void)> &&)::$_0,std::allocator<std::function<void ()(void)> &>,boost::shared_ptr<RBX::HttpRequest> ()(unsigned int)>::destroy(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_AppConfiguration_cpp:80:29),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_util_AppConfiguration_cpp:80:29)>,boost::shared_ptr<RBX::HttpRequest> (unsigned int)> *this)
+{
+  if ( (*((_BYTE *)this + 8) & 1) != 0 )
+    operator delete(*((void **)this + 3));
+}
+
+
+// Address: 0x1a35680 | Name: _ZN5boost6detail8function26void_function_obj_invoker1IZZN3RBX6Plugin9onSetItemERKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEENS3_3Lua15WeakFunctionRefEENK3$_0clESD_EUlSB_E_vSB_E6invokeERNS1_15function_bufferESB_
+void __fastcall boost::detail::function::void_function_obj_invoker1<RBX::Plugin::onSetItem(std::string const&,RBX::Lua::WeakFunctionRef)::$_0::operator() const(std::string const&)::{lambda(std::string)#1},void,std::string>::invoke(
+        __int64 a1,
+        __int64 a2)
+{
+  void *v2; // rdi
+  bool v3; // zf
+
+  v2 = *(void **)(a2 + 16);
+  v3 = (*(_BYTE *)a2 & 1) == 0;
+  *(_OWORD *)a2 = 0;
+  *(_QWORD *)(a2 + 16) = 0;
+  if ( !v3 )
+    operator delete(v2);
+}
+
+
+// Address: 0x1a36080 | Name: _ZN5boost6detail8function26void_function_obj_invoker1IZZN3RBX6Plugin8onInvokeERKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEENS3_3Lua15WeakFunctionRefEENK3$_1clESD_EUlSB_E_vSB_E6invokeERNS1_15function_bufferESB_
+void __fastcall boost::detail::function::void_function_obj_invoker1<RBX::Plugin::onInvoke(std::string const&,RBX::Lua::WeakFunctionRef)::$_1::operator() const(std::string const&)::{lambda(std::string)#1},void,std::string>::invoke(
+        __int64 a1,
+        __int64 a2)
+{
+  void *v2; // rdi
+  bool v3; // zf
+
+  v2 = *(void **)(a2 + 16);
+  v3 = (*(_BYTE *)a2 & 1) == 0;
+  *(_OWORD *)a2 = 0;
+  *(_QWORD *)(a2 + 16) = 0;
+  if ( !v3 )
+    operator delete(v2);
+}
+
+
+// Address: 0x1a46380 | Name: _ZN5boost6detail8function26void_function_obj_invoker1IZN3RBX17MemStorageService17callLuaSubscriberEPNS3_9DataModelENS_10shared_ptrINS3_3Lua15WeakFunctionRefEEERKNSt3__112basic_stringIcNSB_11char_traitsIcEENSB_9allocatorIcEEEEE3$_1vSH_E6invokeERNS1_15function_bufferESH_
+void __fastcall boost::detail::function::void_function_obj_invoker1<RBX::MemStorageService::callLuaSubscriber(RBX::DataModel *,boost::shared_ptr<RBX::Lua::WeakFunctionRef>,std::string const&)::$_1,void,std::string>::invoke(
+        __int64 a1,
+        __int64 a2)
+{
+  void *v2; // rdi
+  bool v3; // zf
+
+  v2 = *(void **)(a2 + 16);
+  v3 = (*(_BYTE *)a2 & 1) == 0;
+  *(_OWORD *)a2 = 0;
+  *(_QWORD *)(a2 + 16) = 0;
+  if ( !v3 )
+    operator delete(v2);
+}
+
+
+// Address: 0x1b0f3f0 | Name: _ZN3RBX13fnvHashStringERKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE
+int64_t __fastcall RBX::fnvHashString(const std::string *str)
+{
+  unsigned __int64 v1; // r8
+  unsigned __int64 v2; // r8
+  char *v3; // rdi
+  __int64 v4; // rsi
+  __int64 v5; // r9
+  unsigned __int64 v6; // rax
+  int64_t result; // rax
+  __int64 v8; // rdx
+
+  v1 = *(unsigned __int8 *)str;
+  if ( (v1 & 1) != 0 )
+  {
+    v2 = *((_QWORD *)str + 1);
+    v3 = (char *)*((_QWORD *)str + 2);
+  }
+  else
+  {
+    v3 = (char *)str + 1;
+    v2 = v1 >> 1;
+  }
+  v4 = 0xCBF29CE484222325LL;
+  if ( !v2 )
+    return 0xCBF29CE484222325LL;
+  v5 = v2 & 7;
+  if ( v2 - 1 >= 7 )
+  {
+    v6 = v5 - v2;
+    do
+    {
+      v4 = 0x100000001B3LL
+         * ((0x100000001B3LL
+           * ((0x100000001B3LL
+             * ((0x100000001B3LL
+               * ((0x100000001B3LL
+                 * ((0x100000001B3LL * ((0x100000001B3LL * ((0x100000001B3LL * (v4 ^ *v3)) ^ v3[1])) ^ v3[2])) ^ v3[3]))
+                ^ v3[4]))
+              ^ v3[5]))
+            ^ v3[6]))
+          ^ v3[7]);
+      v3 += 8;
+      v6 += 8LL;
+    }
+    while ( v6 );
+  }
+  result = v4;
+  if ( (v2 & 7) != 0 )
+  {
+    v8 = 0;
+    do
+    {
+      result = 0x100000001B3LL * (v4 ^ v3[v8++]);
+      v4 = result;
+    }
+    while ( v5 != v8 );
+  }
+  return result;
+}
+
+
+// Address: 0x1b53df0 | Name: _ZN3RBX15TeleportService14ResetSpawnNameEv
+void __cdecl RBX::TeleportService::ResetSpawnName()
+{
+  std::string::assign(&RBX::TeleportService::_spawnName, &uri_string);
+}
+
+
+// Address: 0x1b82ff0 | Name: _ZN3RBX13TerrainRegion17setPackagedGridV3ERKNS_12BinaryStringE
+void __fastcall RBX::TerrainRegion::setPackagedGridV3(RBX::TerrainRegion *this, const RBX::BinaryString *data)
+{
+  unsigned __int64 v2; // rax
+
+  v2 = *(unsigned __int8 *)data;
+  if ( (v2 & 1) != 0 )
+  {
+    if ( !*((_QWORD *)data + 1) )
+      return;
+    goto LABEL_3;
+  }
+  if ( v2 >> 1 )
+LABEL_3:
+    RBX::Voxel2::Conversion::deserializeLegacyV3(this->smoothGrid.px, data);
+}
+
+
+// Address: 0x1b830b0 | Name: _ZN3RBX13TerrainRegion21setPackagedSmoothGridERKNS_12BinaryStringE
+void __fastcall RBX::TerrainRegion::setPackagedSmoothGrid(
+        RBX::TerrainRegion *this,
+        const RBX::BinaryString *clusterData)
+{
+  unsigned __int64 v2; // rax
+
+  v2 = *(unsigned __int8 *)clusterData;
+  if ( (v2 & 1) != 0 )
+  {
+    if ( !*((_QWORD *)clusterData + 1) )
+      return;
+    goto LABEL_3;
+  }
+  if ( v2 >> 1 )
+LABEL_3:
+    RBX::Voxel2::Grid::deserialize(this->smoothGrid.px, clusterData);
+}
+
+
+// Address: 0x1bb6350 | Name: _ZN3RBX11TextScraper9EntryMeta14getPayloadSizeEv
+int __fastcall RBX::TextScraper::EntryMeta::getPayloadSize(RBX::TextScraper::EntryMeta *this)
+{
+  unsigned __int64 v1; // rax
+  unsigned __int64 v2; // rax
+  int v3; // eax
+  unsigned __int64 v4; // rcx
+  unsigned __int64 v5; // rcx
+
+  v1 = *((unsigned __int8 *)this + 8);
+  if ( (v1 & 1) != 0 )
+    v2 = *((_QWORD *)this + 2);
+  else
+    v2 = v1 >> 1;
+  v3 = v2 + 8;
+  v4 = *((unsigned __int8 *)this + 32);
+  if ( (v4 & 1) != 0 )
+    v5 = *((_QWORD *)this + 5);
+  else
+    v5 = v4 >> 1;
+  return v5 + v3;
+}
+
+
+// Address: 0x1bb84c0 | Name: _ZN3RBX11TextScraper22numberMatch_deprecatedERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEmRm
+bool __fastcall RBX::TextScraper::numberMatch_deprecated(const std::string *str, size_t offset, size_t *length)
+{
+  unsigned __int64 v3; // r8
+  size_t v4; // r9
+  size_t v5; // rcx
+  char *v6; // rdi
+  bool v7; // cf
+  bool v8; // zf
+
+  v3 = *(unsigned __int8 *)str;
+  if ( (v3 & 1) != 0 )
+    v4 = *((_QWORD *)str + 1);
+  else
+    v4 = v3 >> 1;
+  v5 = offset;
+  if ( v4 > offset )
+  {
+    if ( (v3 & 1) != 0 )
+      v6 = (char *)*((_QWORD *)str + 2);
+    else
+      v6 = (char *)str + 1;
+    v5 = offset;
+    do
+    {
+      if ( ((unsigned __int8)v6[v5] | 2) != 0x2E && (unsigned __int8)(v6[v5] - 48) > 9u )
+        break;
+      ++v5;
+    }
+    while ( v5 < v4 );
+  }
+  v7 = v5 < offset;
+  v8 = v5 == offset;
+  if ( v5 <= offset )
+    v5 = offset;
+  *length = v5 - offset;
+  return !v7 && !v8;
+}
+
+
+// Address: 0x1bc5af0 | Name: _ZN3RBX20GenericNumberHandler11numberMatchERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEmRm
+bool __fastcall RBX::GenericNumberHandler::numberMatch(const std::string *str, size_t offset, size_t *length)
+{
+  unsigned __int64 v3; // r8
+  size_t v4; // r9
+  size_t v5; // rcx
+  char *v6; // rdi
+  bool v7; // cf
+  bool v8; // zf
+
+  v3 = *(unsigned __int8 *)str;
+  if ( (v3 & 1) != 0 )
+    v4 = *((_QWORD *)str + 1);
+  else
+    v4 = v3 >> 1;
+  v5 = offset;
+  if ( v4 > offset )
+  {
+    if ( (v3 & 1) != 0 )
+      v6 = (char *)*((_QWORD *)str + 2);
+    else
+      v6 = (char *)str + 1;
+    v5 = offset;
+    do
+    {
+      if ( ((unsigned __int8)v6[v5] | 2) != 0x2E && (unsigned __int8)(v6[v5] - 48) > 9u )
+        break;
+      ++v5;
+    }
+    while ( v5 < v4 );
+  }
+  v7 = v5 < offset;
+  v8 = v5 == offset;
+  if ( v5 <= offset )
+    v5 = offset;
+  *length = v5 - offset;
+  return !v7 && !v8;
+}
+
+
+// Address: 0x1c32c00 | Name: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6__initINS_19istreambuf_iteratorIcS2_EEEENS_9enable_ifIXsr27__is_exactly_input_iteratorIT_EE5valueEvE4typeESA_SA_
+void __fastcall std::string::__init<std::istreambuf_iterator<char>>(
+        std::string *this,
+        std::istreambuf_iterator<char> __first,
+        std::istreambuf_iterator<char> __last)
+{
+  char *v5; // rax
+  char v6; // al
+  __int64 v7; // rax
+
+  *(_OWORD *)this = 0;
+  *((_QWORD *)this + 2) = 0;
+  while ( 1 )
+  {
+    if ( !__first.__sbuf_
+      || *((_QWORD *)__first.__sbuf_ + 3) == *((_QWORD *)__first.__sbuf_ + 4)
+      && (*(unsigned int (__fastcall **)(std::istreambuf_iterator<char>::streambuf_type *))(*(_QWORD *)__first.__sbuf_
+                                                                                          + 72LL))(__first.__sbuf_) == -1 )
+    {
+      __first.__sbuf_ = 0;
+    }
+    if ( !__last.__sbuf_
+      || *((_QWORD *)__last.__sbuf_ + 3) == *((_QWORD *)__last.__sbuf_ + 4)
+      && (*(unsigned int (__fastcall **)(std::istreambuf_iterator<char>::streambuf_type *))(*(_QWORD *)__last.__sbuf_
+                                                                                          + 72LL))(__last.__sbuf_) == -1 )
+    {
+      break;
+    }
+    if ( __first.__sbuf_ )
+      return;
+LABEL_14:
+    v5 = (char *)*((_QWORD *)__first.__sbuf_ + 3);
+    if ( v5 == *((char **)__first.__sbuf_ + 4) )
+      v6 = (*(__int64 (__fastcall **)(std::istreambuf_iterator<char>::streambuf_type *))(*(_QWORD *)__first.__sbuf_
+                                                                                       + 72LL))(__first.__sbuf_);
+    else
+      v6 = *v5;
+    std::string::push_back(this, (unsigned int)v6);
+    v7 = *((_QWORD *)__first.__sbuf_ + 3);
+    if ( v7 == *((_QWORD *)__first.__sbuf_ + 4) )
+      (*(void (__fastcall **)(std::istreambuf_iterator<char>::streambuf_type *))(*(_QWORD *)__first.__sbuf_ + 80LL))(__first.__sbuf_);
+    else
+      *((_QWORD *)__first.__sbuf_ + 3) = v7 + 1;
+  }
+  if ( __first.__sbuf_ )
+  {
+    __last.__sbuf_ = 0;
+    goto LABEL_14;
+  }
+}
+
+
+// Address: 0x1c33670 | Name: _ZN3rbx14implementation12typed_holderIN3RBX7VideoIdEE18moveConstruct_funcEPcS5_
+void __fastcall rbx::implementation::typed_holder<RBX::VideoId>::moveConstruct_func(char *src, char *dest)
+{
+  *((_QWORD *)dest + 2) = *((_QWORD *)src + 2);
+  *(_OWORD *)dest = *(_OWORD *)src;
+  *(_OWORD *)src = 0;
+  *((_QWORD *)src + 2) = 0;
+}
+
+
+// Address: 0x1c33690 | Name: _ZN3rbx14implementation12typed_holderIN3RBX7VideoIdEE13destruct_funcEPc
+void __fastcall rbx::implementation::typed_holder<RBX::VideoId>::destruct_func(char *dest)
+{
+  if ( (*dest & 1) != 0 )
+    operator delete(*((void **)dest + 2));
+}
+
+
+// Address: 0x1cabda0 | Name: _ZN5boost6detail8function26void_function_obj_invoker1IZN3RBX16MessagingService17fireTopicCallbackENS_10shared_ptrINS4_9EventSlotEEENS3_10Reflection7VariantEE3$_1vNSt3__112basic_stringIcNSB_11char_traitsIcEENSB_9allocatorIcEEEEE6invokeERNS1_15function_bufferESH_
+void __fastcall boost::detail::function::void_function_obj_invoker1<RBX::MessagingService::fireTopicCallback(boost::shared_ptr<RBX::MessagingService::EventSlot>,RBX::Reflection::Variant)::$_1,void,std::string>::invoke(
+        __int64 a1,
+        __int64 a2)
+{
+  void *v2; // rdi
+  bool v3; // zf
+
+  v2 = *(void **)(a2 + 16);
+  v3 = (*(_BYTE *)a2 & 1) == 0;
+  *(_OWORD *)a2 = 0;
+  *(_QWORD *)(a2 + 16) = 0;
+  if ( !v3 )
+    operator delete(v2);
+}
+
+
+// Address: 0x1cb0440 | Name: _ZNSt3__110__function6__funcIZN3RBX16MessagingService13onReconnectedEvE3$_6NS_9allocatorIS4_EEFvbRKNS_12basic_stringIcNS_11char_traitsIcEENS5_IcEEEESD_EE7destroyEv
+void __fastcall std::__function::__func<RBX::MessagingService::onReconnected(void)::$_6,std::allocator<RBX::MessagingService::onReconnected(void)::$_6>,void ()(bool,std::string const&,std::string const&)>::destroy(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_MessagingService_cpp:582:13),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_MessagingService_cpp:582:13)>,void (bool,const std::string &,const std::string &)> *this)
+{
+  if ( (*((_BYTE *)this + 8) & 1) != 0 )
+    operator delete(*((void **)this + 3));
+}
+
+
+// Address: 0x1cb55e0 | Name: _ZNSt3__110__function6__funcIZN3RBX16MessagingService11unSubscribeERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEE4$_11NS7_ISC_EEFvbSB_SB_EE7destroyEv
+void __fastcall std::__function::__func<RBX::MessagingService::unSubscribe(std::string const&)::$_11,std::allocator<RBX::MessagingService::unSubscribe(std::string const&)::$_11>,void ()(bool,std::string const&,std::string const&)>::destroy(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_MessagingService_cpp:780:9),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_App_v8datamodel_MessagingService_cpp:780:9)>,void (bool,const std::string &,const std::string &)> *this)
+{
+  if ( (*((_BYTE *)this + 8) & 1) != 0 )
+    operator delete(*((void **)this + 3));
+}
+
+
+// Address: 0x1d12630 | Name: _ZN3RBX15KeyboardService12getPasteTextEv
+RBX::KeyboardService *__fastcall RBX::KeyboardService::getPasteText(RBX::KeyboardService *this)
+{
+  *(_OWORD *)this = 0;
+  *((_QWORD *)this + 2) = 0;
+  return this;
+}
+
+
+// Address: 0x1d2e260 | Name: _ZNK3RBX10Reflection23TypedPropertyDescriptorINS_3Lua13EventInstanceEE14getStringValueEPKNS0_13DescribedBaseE
+__int64 __fastcall RBX::Reflection::TypedPropertyDescriptor<RBX::Lua::EventInstance>::getStringValue(__int64 a1)
+{
+  *(_OWORD *)a1 = 0;
+  *(_QWORD *)(a1 + 16) = 0;
+  return a1;
+}
+
+
+// Address: 0x1d31610 | Name: _ZNK3RBX10Reflection23TypedPropertyDescriptorINS_12SharedStringEE14getStringValueEPKNS0_13DescribedBaseE
+__int64 __fastcall RBX::Reflection::TypedPropertyDescriptor<RBX::SharedString>::getStringValue(__int64 a1)
+{
+  *(_OWORD *)a1 = 0;
+  *(_QWORD *)(a1 + 16) = 0;
+  return a1;
+}
+
+
+// Address: 0x1e86290 | Name: _ZN3RBX19checkStringForASCIIERKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE
+bool __fastcall RBX::checkStringForASCII(const std::string *value)
+{
+  unsigned __int64 v1; // rcx
+  unsigned __int64 v2; // rcx
+  char *v3; // rdi
+  bool result; // al
+  __int64 v5; // rdx
+
+  v1 = *(unsigned __int8 *)value;
+  if ( (v1 & 1) != 0 )
+  {
+    v2 = *((_QWORD *)value + 1);
+    v3 = (char *)*((_QWORD *)value + 2);
+  }
+  else
+  {
+    v3 = (char *)value + 1;
+    v2 = v1 >> 1;
+  }
+  result = 1;
+  if ( v2 )
+  {
+    v5 = 0;
+    while ( v3[v5] >= 0 )
+    {
+      if ( v2 == ++v5 )
+        return result;
+    }
+    return 0;
+  }
+  return result;
+}
+
+
+// Address: 0x1e894b0 | Name: _Z13endsWithCloseRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+bool __fastcall endsWithClose(const std::string *test)
+{
+  unsigned __int64 v1; // rcx
+  unsigned __int64 v2; // rax
+  char *v3; // rdi
+
+  v1 = *(unsigned __int8 *)test;
+  if ( (v1 & 1) == 0 )
+  {
+    v2 = v1 >> 1;
+    if ( v1 >> 1 >= 2 )
+      goto LABEL_3;
+    return 0;
+  }
+  v2 = *((_QWORD *)test + 1);
+  if ( v2 < 2 )
+    return 0;
+LABEL_3:
+  if ( (v1 & 1) != 0 )
+  {
+    v3 = (char *)*((_QWORD *)test + 2);
+    if ( v3[v2 - 2] != 47 )
+      return 0;
+  }
+  else
+  {
+    v3 = (char *)test + 1;
+    if ( v3[v2 - 2] != 47 )
+      return 0;
+  }
+  return v3[v2 - 1] == 62;
+}
+
+
+// Address: 0x1f1f210 | Name: _ZN11CoreScripts14CoreScriptInfoC2Ev
+void __fastcall CoreScripts::CoreScriptInfo::CoreScriptInfo(CoreScripts::CoreScriptInfo *this)
+{
+  *((_OWORD *)this + 3) = 0;
+  *((_OWORD *)this + 2) = 0;
+  *((_OWORD *)this + 1) = 0;
+  *(_OWORD *)this = 0;
+  *((_QWORD *)this + 8) = 0;
+}
+
+
+// Address: 0x1f1f3f0 | Name: _ZNK11CoreScripts14CoreScriptInfo7isValidEv
+bool __fastcall CoreScripts::CoreScriptInfo::isValid(const CoreScripts::CoreScriptInfo *this)
+{
+  unsigned __int64 v1; // rax
+  unsigned __int64 v2; // rax
+  unsigned __int64 v3; // rax
+
+  v1 = *(unsigned __int8 *)this;
+  if ( (v1 & 1) != 0 )
+  {
+    if ( *((_QWORD *)this + 1) )
+      goto LABEL_3;
+    return 0;
+  }
+  if ( !(v1 >> 1) )
+    return 0;
+LABEL_3:
+  v2 = *((unsigned __int8 *)this + 48);
+  if ( (v2 & 1) != 0 )
+    v3 = *((_QWORD *)this + 7);
+  else
+    v3 = v2 >> 1;
+  return v3 != 0;
+}
+
+
+// Address: 0x20f73e0 | Name: _ZN3G3D11BinaryInput10readStringEl
+G3D::BinaryInput *__fastcall G3D::BinaryInput::readString(G3D::BinaryInput *this)
+{
+  *(_OWORD *)this = 0;
+  *((_QWORD *)this + 2) = 0;
+  return this;
+}
+
+
+// Address: 0x20f7400 | Name: _ZN3G3D11BinaryInput10readStringEv
+G3D::BinaryInput *__fastcall G3D::BinaryInput::readString(G3D::BinaryInput *this)
+{
+  *(_OWORD *)this = 0;
+  *((_QWORD *)this + 2) = 0;
+  return this;
+}
+
+
+// Address: 0x2192fa0 | Name: _ZNK4Luau10ParseError4whatEv
+const char *__fastcall Luau::ParseError::what(const Luau::ParseError *this)
+{
+  if ( (*((_BYTE *)this + 24) & 1) != 0 )
+    return (const char *)*((_QWORD *)this + 5);
+  else
+    return (char *)this + 25;
+}
+
+
+// Address: 0x21946b0 | Name: _ZN4Luau5Lexer20fixupMultilineStringERNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE
+void __fastcall Luau::Lexer::fixupMultilineString(Luau::Lexer *this, std::string *data)
+{
+  unsigned __int64 v2; // rcx
+  char *v3; // rdi
+  char *v4; // rax
+  char *v5; // rdx
+  char v6; // cl
+
+  v2 = *(unsigned __int8 *)data;
+  if ( (v2 & 1) != 0 )
+  {
+    if ( !*((_QWORD *)data + 1) )
+      return;
+  }
+  else if ( !(v2 >> 1) )
+  {
+    return;
+  }
+  v3 = (char *)data + 1;
+  v4 = (char *)data + 1;
+  if ( (v2 & 1) != 0 )
+    v4 = (char *)*((_QWORD *)data + 2);
+  v5 = v4 + 1;
+  if ( *v4 == 13 && *v5 == 10 )
+  {
+    v5 = v4 + 2;
+  }
+  else if ( *v4 != 10 )
+  {
+    v5 = v4;
+  }
+  while ( 1 )
+  {
+    v6 = *v5;
+    if ( *v5 != 13 )
+      break;
+    if ( v5[1] == 10 )
+    {
+      *v4 = 10;
+      v5 += 2;
+      ++v4;
+    }
+    else
+    {
+LABEL_13:
+      ++v5;
+      *v4++ = v6;
+    }
+  }
+  if ( v6 )
+    goto LABEL_13;
+  if ( (*(_BYTE *)data & 1) != 0 )
+    v3 = (char *)*((_QWORD *)data + 2);
+  std::string::resize(data, v4 - v3, 0);
+}
+
+
+// Address: 0x2548020 | Name: _ZNK4pplx17invalid_operation4whatEv
+const char *__fastcall pplx::invalid_operation::what(const pplx::invalid_operation *this)
+{
+  if ( (*((_BYTE *)this + 8) & 1) != 0 )
+    return (const char *)*((_QWORD *)this + 3);
+  else
+    return (char *)this + 9;
+}
+
+
+// Address: 0x2549f40 | Name: _ZNK4pplx13task_canceled4whatEv
+const char *__fastcall pplx::task_canceled::what(const pplx::task_canceled *this)
+{
+  if ( (*((_BYTE *)this + 8) & 1) != 0 )
+    return (const char *)*((_QWORD *)this + 3);
+  else
+    return (char *)this + 9;
+}
+
+
+// Address: 0x2583bf0 | Name: _ZN4pplx7details13_ResultHolderINSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEED2Ev
+void __fastcall pplx::details::_ResultHolder<std::string>::~_ResultHolder(
+        pplx::details::_ResultHolder<std::string > *this)
+{
+  if ( (*(_BYTE *)this & 1) != 0 )
+    operator delete(*((void **)this + 2));
+}
+
+
+// Address: 0x2585f30 | Name: _ZN7signalr16trace_log_writer5writeERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE
+void __fastcall signalr::trace_log_writer::write(signalr::trace_log_writer *this, const utility::string_t *entry)
+{
+  unsigned __int64 v2; // rdx
+
+  v2 = *(unsigned __int8 *)entry;
+  if ( (v2 & 1) != 0 )
+    std::__put_character_sequence<char,std::char_traits<char>>(
+      (std::ostream *)&std::clog,
+      *((const char **)entry + 2),
+      *((_QWORD *)entry + 1));
+  else
+    std::__put_character_sequence<char,std::char_traits<char>>(
+      (std::ostream *)&std::clog,
+      (const char *)entry + 1,
+      v2 >> 1);
+}
+
+
+// Address: 0x258d550 | Name: _ZNK11Concurrency7streams7details22basic_container_bufferINSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEEE4sizeEv
+utility::size64_t __fastcall Concurrency::streams::details::basic_container_buffer<std::string>::size(
+        const Concurrency::streams::details::basic_container_buffer<std::string > *this)
+{
+  unsigned __int64 v1; // rax
+
+  v1 = *((unsigned __int8 *)this + 40);
+  if ( (v1 & 1) != 0 )
+    return *((_QWORD *)this + 6);
+  else
+    return v1 >> 1;
+}
+
+
+// Address: 0x25b05f0 | Name: _ZNK3web4http14http_exception4whatEv
+const char *__fastcall web::http::http_exception::what(const web::http::http_exception *this)
+{
+  if ( (*((_BYTE *)this + 24) & 1) != 0 )
+    return (const char *)*((_QWORD *)this + 5);
+  else
+    return (char *)this + 25;
+}
+
+
+// Address: 0x25b36f0 | Name: _ZN3web4http7details15validate_methodERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
+bool __fastcall web::http::details::validate_method(const utility::string_t *method)
+{
+  unsigned __int64 v1; // rcx
+  unsigned __int64 v2; // rcx
+  char *v3; // rdi
+  bool result; // al
+  __int64 v5; // rdx
+  __int64 v6; // rsi
+
+  v1 = *(unsigned __int8 *)method;
+  if ( (v1 & 1) != 0 )
+  {
+    v2 = *((_QWORD *)method + 1);
+    v3 = (char *)*((_QWORD *)method + 2);
+  }
+  else
+  {
+    v3 = (char *)method + 1;
+    v2 = v1 >> 1;
+  }
+  result = 1;
+  if ( v2 )
+  {
+    v5 = 0;
+    while ( 1 )
+    {
+      v6 = v3[v5];
+      if ( v6 < 0 || !byte_5D2AE6[v6] )
+        break;
+      if ( v2 == ++v5 )
+        return result;
+    }
+    return 0;
+  }
+  return result;
+}
+
+
+// Address: 0x25cfab0 | Name: _ZNSt3__112basic_stringIDsNS_11char_traitsIDsEENS_9allocatorIDsEEE9__grow_byEmmmmmm
+void __fastcall std::basic_string<char16_t>::__grow_by(
+        std::basic_string<char16_t> *this,
+        std::basic_string<char16_t>::size_type __old_cap,
+        std::basic_string<char16_t>::size_type __delta_cap,
+        std::basic_string<char16_t>::size_type __old_sz,
+        std::basic_string<char16_t>::size_type __n_copy,
+        std::basic_string<char16_t>::size_type __n_del,
+        std::basic_string<char16_t>::size_type __n_add)
+{
+  std::basic_string<char16_t> *v7; // rbp
+  unsigned __int64 v8; // r14
+  std::basic_string<char16_t>::pointer data; // r12
+  std::basic_string<char16_t>::size_type v12; // rdx
+  char16_t *v13; // rax
+  char16_t *v14; // r15
+  std::basic_string<char16_t>::size_type v15; // r11
+  std::basic_string<char16_t>::size_type v16; // rbx
+  std::basic_string<char16_t>::pointer v17; // rdx
+  std::basic_string<char16_t>::size_type v18; // rdx
+  __int64 v19; // rax
+  __int64 v20; // rcx
+  std::basic_string<char16_t>::size_type v21; // rsi
+  __int128 v22; // xmm1
+  __int128 v23; // xmm1
+  __int128 v24; // xmm1
+  __int128 v25; // xmm1
+  __int64 v26; // rcx
+  __int64 v27; // rax
+  __int128 v28; // xmm1
+  unsigned __int64 v29; // r8
+  __int64 v31; // rdi
+  __int64 v32; // rbp
+  __int64 v33; // rsi
+  unsigned __int64 v34; // r10
+  std::basic_string<char16_t>::size_type v35; // rcx
+  std::basic_string<char16_t>::size_type v36; // rdx
+  std::basic_string<char16_t> *v37; // r11
+  unsigned __int64 v38; // r8
+  __int64 v39; // rbp
+  __int64 v40; // rsi
+  std::basic_string<char16_t>::size_type v41; // rdi
+  std::basic_string<char16_t>::size_type v42; // rax
+  __int64 v43; // rbx
+  __int128 v44; // xmm1
+  __int128 v45; // xmm1
+  __int128 v46; // xmm1
+  __int128 v47; // xmm1
+  std::basic_string<char16_t>::size_type v48; // rax
+  std::basic_string<char16_t>::size_type v49; // rsi
+  __int64 v50; // rbp
+  __int64 v51; // rdi
+  __int128 v52; // xmm1
+  unsigned __int64 v53; // rsi
+  std::basic_string<char16_t> *v54; // r8
+  __int64 v55; // rax
+  __int64 v56; // rbp
+  __int64 v57; // rax
+  std::logic_error *exception; // rbx
+
+  v7 = this;
+  v8 = 0x7FFFFFFFFFFFFFEFLL;
+  if ( 0x7FFFFFFFFFFFFFEFLL - __old_cap < __delta_cap )
+  {
+    std::__basic_string_common<true>::__throw_length_error(this);
+    goto LABEL_57;
+  }
+  if ( (this->__r_.__value_.__s.__size_ & 1) != 0 )
+    data = this->__r_.__value_.__l.__data_;
+  else
+    data = this->__r_.__value_.__s.__data_;
+  if ( __old_cap <= 0x3FFFFFFFFFFFFFE6LL )
+  {
+    v12 = __old_cap + __delta_cap;
+    if ( v12 < 2 * __old_cap )
+      v12 = 2 * __old_cap;
+    if ( v12 < 0xB )
+    {
+      v8 = 11;
+      goto LABEL_11;
+    }
+    v8 = (v12 + 8) & 0xFFFFFFFFFFFFFFF8LL;
+    if ( (__int64)(v12 + 8) < 0 )
+    {
+LABEL_57:
+      exception = (std::logic_error *)__cxa_allocate_exception(0x10u);
+      std::logic_error::logic_error(exception, "allocator<T>::allocate(size_t n) 'n' exceeds maximum supported size");
+      *(_QWORD *)exception = (char *)&`vtable for'std::length_error + 16;
+      __cxa_throw(
+        exception,
+        (struct type_info *)&`typeinfo for'std::length_error,
+        (void (*)(void *))&std::length_error::~length_error);
+    }
+  }
+LABEL_11:
+  v13 = (char16_t *)operator new(2 * v8);
+  v14 = v13;
+  v15 = __old_sz;
+  if ( !__n_copy )
+    goto LABEL_32;
+  v16 = __n_copy;
+  v17 = data;
+  if ( __n_copy < 0x10 )
+    goto LABEL_25;
+  if ( v13 < &data[__n_copy] )
+  {
+    v16 = __n_copy;
+    v17 = data;
+    if ( &v13[__n_copy] > data )
+      goto LABEL_25;
+  }
+  v18 = __n_copy & 0xFFFFFFFFFFFFFFF0LL;
+  v19 = ((unsigned __int8)(((__n_copy & 0xFFFFFFFFFFFFFFF0LL) - 16) >> 4) + 1) & 3;
+  if ( (__n_copy & 0xFFFFFFFFFFFFFFF0LL) - 16 >= 0x30 )
+  {
+    v21 = v19 - ((((__n_copy & 0xFFFFFFFFFFFFFFF0LL) - 16) >> 4) + 1);
+    v20 = 0;
+    do
+    {
+      v22 = *(_OWORD *)&data[v20 + 8];
+      *(_OWORD *)&v14[v20] = *(_OWORD *)&data[v20];
+      *(_OWORD *)&v14[v20 + 8] = v22;
+      v23 = *(_OWORD *)&data[v20 + 24];
+      *(_OWORD *)&v14[v20 + 16] = *(_OWORD *)&data[v20 + 16];
+      *(_OWORD *)&v14[v20 + 24] = v23;
+      v24 = *(_OWORD *)&data[v20 + 40];
+      *(_OWORD *)&v14[v20 + 32] = *(_OWORD *)&data[v20 + 32];
+      *(_OWORD *)&v14[v20 + 40] = v24;
+      v25 = *(_OWORD *)&data[v20 + 56];
+      *(_OWORD *)&v14[v20 + 48] = *(_OWORD *)&data[v20 + 48];
+      *(_OWORD *)&v14[v20 + 56] = v25;
+      v20 += 64;
+      v21 += 4LL;
+    }
+    while ( v21 );
+    if ( (((unsigned __int8)(((__n_copy & 0xFFFFFFFFFFFFFFF0LL) - 16) >> 4) + 1) & 3) == 0 )
+      goto LABEL_23;
+    goto LABEL_21;
+  }
+  v20 = 0;
+  if ( (((unsigned __int8)(((__n_copy & 0xFFFFFFFFFFFFFFF0LL) - 16) >> 4) + 1) & 3) != 0 )
+  {
+LABEL_21:
+    v26 = 2 * v20 + 16;
+    v27 = -v19;
+    do
+    {
+      v28 = *(_OWORD *)((char *)data + v26);
+      *(_OWORD *)((char *)v14 + v26 - 16) = *(_OWORD *)((char *)data + v26 - 16);
+      *(_OWORD *)((char *)v14 + v26) = v28;
+      v26 += 32;
+      ++v27;
+    }
+    while ( v27 );
+  }
+LABEL_23:
+  if ( v18 == __n_copy )
+    goto LABEL_32;
+  v13 = &v14[v18];
+  v16 = __n_copy - v18;
+  v17 = &data[v18];
+LABEL_25:
+  v29 = v16 - 1;
+  if ( (v16 & 7) != 0 )
+  {
+    v31 = 0;
+    v32 = 0;
+    do
+    {
+      v13[v31] = v17[v31];
+      v32 -= 2;
+      ++v31;
+    }
+    while ( (v16 & 7) != v31 );
+    v13 = (char16_t *)((char *)v13 - v32);
+    v16 -= v31;
+    v17 = (std::basic_string<char16_t>::pointer)((char *)v17 - v32);
+    v7 = this;
+  }
+  if ( v29 >= 7 )
+  {
+    v33 = 0;
+    do
+    {
+      v13[v33] = v17[v33];
+      v13[v33 + 1] = v17[v33 + 1];
+      v13[v33 + 2] = v17[v33 + 2];
+      v13[v33 + 3] = v17[v33 + 3];
+      v13[v33 + 4] = v17[v33 + 4];
+      v13[v33 + 5] = v17[v33 + 5];
+      v13[v33 + 6] = v17[v33 + 6];
+      v13[v33 + 7] = v17[v33 + 7];
+      v33 += 8;
+    }
+    while ( v16 != v33 );
+  }
+LABEL_32:
+  v34 = v15 - __n_del - __n_copy;
+  if ( v15 - __n_del == __n_copy )
+    goto LABEL_53;
+  v35 = (std::basic_string<char16_t>::size_type)&v14[__n_copy + __n_add];
+  v36 = (std::basic_string<char16_t>::size_type)&data[__n_copy + __n_del];
+  if ( v34 < 0x10 || &v14[__n_add + __n_copy] < &data[v15] && (unsigned __int64)&v14[__n_add + v15 - __n_del] > v36 )
+    goto LABEL_46;
+  v37 = v7;
+  v38 = v34 & 0xFFFFFFFFFFFFFFF0LL;
+  v39 = ((unsigned __int8)(((v34 & 0xFFFFFFFFFFFFFFF0LL) - 16) >> 4) + 1) & 3;
+  if ( (v34 & 0xFFFFFFFFFFFFFFF0LL) - 16 >= 0x30 )
+  {
+    v41 = (std::basic_string<char16_t>::size_type)&v14[__n_copy + 56 + __n_add];
+    v42 = (std::basic_string<char16_t>::size_type)&data[__n_del + 56 + __n_copy];
+    v43 = v39 - ((((v34 & 0xFFFFFFFFFFFFFFF0LL) - 16) >> 4) + 1);
+    v40 = 0;
+    do
+    {
+      v44 = *(_OWORD *)(v42 + 2 * v40 - 96);
+      *(_OWORD *)&v14[__n_copy + __n_add + v40] = *(_OWORD *)&data[__n_del + __n_copy + v40];
+      *(_OWORD *)(v41 + 2 * v40 - 96) = v44;
+      v45 = *(_OWORD *)(v42 + 2 * v40 - 64);
+      *(_OWORD *)(v41 + 2 * v40 - 80) = *(_OWORD *)(v42 + 2 * v40 - 80);
+      *(_OWORD *)(v41 + 2 * v40 - 64) = v45;
+      v46 = *(_OWORD *)(v42 + 2 * v40 - 32);
+      *(_OWORD *)(v41 + 2 * v40 - 48) = *(_OWORD *)(v42 + 2 * v40 - 48);
+      *(_OWORD *)(v41 + 2 * v40 - 32) = v46;
+      v47 = *(_OWORD *)(v42 + 2 * v40);
+      *(_OWORD *)(v41 + 2 * v40 - 16) = *(_OWORD *)(v42 + 2 * v40 - 16);
+      *(_OWORD *)(v41 + 2 * v40) = v47;
+      v40 += 64;
+      v43 += 4;
+    }
+    while ( v43 );
+    if ( (((unsigned __int8)(((v34 & 0xFFFFFFFFFFFFFFF0LL) - 16) >> 4) + 1) & 3) == 0 )
+      goto LABEL_44;
+    goto LABEL_42;
+  }
+  v40 = 0;
+  if ( (((unsigned __int8)(((v34 & 0xFFFFFFFFFFFFFFF0LL) - 16) >> 4) + 1) & 3) != 0 )
+  {
+LABEL_42:
+    v48 = (std::basic_string<char16_t>::size_type)&data[__n_copy + 8 + v40 + __n_del];
+    v49 = (std::basic_string<char16_t>::size_type)&v14[__n_copy + 8 + __n_add + v40];
+    v50 = -v39;
+    v51 = 0;
+    do
+    {
+      v52 = *(_OWORD *)(v48 + v51);
+      *(_OWORD *)(v49 + v51 - 16) = *(_OWORD *)(v48 + v51 - 16);
+      *(_OWORD *)(v49 + v51) = v52;
+      v51 += 32;
+      ++v50;
+    }
+    while ( v50 );
+  }
+LABEL_44:
+  v7 = v37;
+  if ( v34 == v38 )
+    goto LABEL_53;
+  v35 += 2 * v38;
+  v34 -= v38;
+  v36 += 2 * v38;
+LABEL_46:
+  v53 = v34 - 1;
+  if ( (v34 & 7) != 0 )
+  {
+    v54 = v7;
+    v55 = 0;
+    v56 = 0;
+    do
+    {
+      *(_WORD *)(v35 + 2 * v55) = *(_WORD *)(v36 + 2 * v55);
+      v56 -= 2;
+      ++v55;
+    }
+    while ( (v34 & 7) != v55 );
+    v35 -= v56;
+    v34 -= v55;
+    v36 -= v56;
+    v7 = v54;
+  }
+  if ( v53 >= 7 )
+  {
+    v57 = 0;
+    do
+    {
+      *(_WORD *)(v35 + 2 * v57) = *(_WORD *)(v36 + 2 * v57);
+      *(_WORD *)(v35 + 2 * v57 + 2) = *(_WORD *)(v36 + 2 * v57 + 2);
+      *(_WORD *)(v35 + 2 * v57 + 4) = *(_WORD *)(v36 + 2 * v57 + 4);
+      *(_WORD *)(v35 + 2 * v57 + 6) = *(_WORD *)(v36 + 2 * v57 + 6);
+      *(_WORD *)(v35 + 2 * v57 + 8) = *(_WORD *)(v36 + 2 * v57 + 8);
+      *(_WORD *)(v35 + 2 * v57 + 10) = *(_WORD *)(v36 + 2 * v57 + 10);
+      *(_WORD *)(v35 + 2 * v57 + 12) = *(_WORD *)(v36 + 2 * v57 + 12);
+      *(_WORD *)(v35 + 2 * v57 + 14) = *(_WORD *)(v36 + 2 * v57 + 14);
+      v57 += 8;
+    }
+    while ( v34 != v57 );
+  }
+LABEL_53:
+  if ( __old_cap != 10 )
+    operator delete(data);
+  v7->__r_.__value_.__r.__words[2] = (std::basic_string<char16_t>::size_type)v14;
+  v7->__r_.__value_.__l.__cap_ = v8 | 1;
+}
+
+
+// Address: 0x25d2970 | Name: _ZN3web4json7details7_String16has_escape_charsERKS2_
+bool __fastcall web::json::details::_String::has_escape_chars(const web::json::details::_String *str)
+{
+  unsigned __int64 v1; // rsi
+  unsigned __int64 v2; // rsi
+  char *v3; // rdi
+  __int64 v4; // rdx
+  char v5; // cl
+  bool result; // al
+
+  v1 = *((unsigned __int8 *)str + 8);
+  if ( (v1 & 1) != 0 )
+  {
+    v2 = *((_QWORD *)str + 2);
+    v3 = (char *)*((_QWORD *)str + 3);
+    if ( !v2 )
+      return 0;
+  }
+  else
+  {
+    v3 = (char *)str + 9;
+    v2 = v1 >> 1;
+    if ( !v2 )
+      return 0;
+  }
+  v4 = 0;
+  while ( 1 )
+  {
+    v5 = v3[v4];
+    result = 1;
+    if ( v5 < 32 || v5 == 34 || v5 == 92 )
+      break;
+    if ( v2 == ++v4 )
+      return 0;
+  }
+  return result;
+}
+
+
+// Address: 0x25d5440 | Name: _ZNK3web4json14json_exception4whatEv
+const char *__fastcall web::json::json_exception::what(const web::json::json_exception *this)
+{
+  if ( (*((_BYTE *)this + 8) & 1) != 0 )
+    return (const char *)*((_QWORD *)this + 3);
+  else
+    return (char *)this + 9;
+}
+
+
+// Address: 0x25de410 | Name: _ZNK3web13uri_exception4whatEv
+const char *__fastcall web::uri_exception::what(const web::uri_exception *this)
+{
+  if ( (*((_BYTE *)this + 8) & 1) != 0 )
+    return (const char *)*((_QWORD *)this + 3);
+  else
+    return (char *)this + 9;
+}
+
+
+// Address: 0x25e0c70 | Name: _ZN7utility7details8str_icmpERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEES9_
+bool __fastcall utility::details::str_icmp(const utility::string_t *left, const utility::string_t *right)
+{
+  unsigned __int64 v2; // r8
+  unsigned __int64 v3; // r9
+  unsigned __int64 v4; // rdx
+  unsigned __int64 v5; // r10
+  char *v6; // rdi
+  char *v7; // rsi
+  unsigned __int64 v8; // rdx
+  char v9; // r8
+  char v10; // al
+
+  v2 = *(unsigned __int8 *)left;
+  if ( (v2 & 1) != 0 )
+    v3 = *((_QWORD *)left + 1);
+  else
+    v3 = v2 >> 1;
+  v4 = *(unsigned __int8 *)right;
+  if ( (v4 & 1) != 0 )
+  {
+    v5 = *((_QWORD *)right + 1);
+    if ( v3 )
+      goto LABEL_6;
+LABEL_10:
+    v8 = 0;
+    return v8 >= v5;
+  }
+  v5 = v4 >> 1;
+  if ( !v3 )
+    goto LABEL_10;
+LABEL_6:
+  if ( (v2 & 1) != 0 )
+  {
+    v6 = (char *)*((_QWORD *)left + 2);
+    if ( (v4 & 1) == 0 )
+    {
+LABEL_8:
+      v7 = (char *)right + 1;
+      goto LABEL_13;
+    }
+  }
+  else
+  {
+    v6 = (char *)left + 1;
+    if ( (v4 & 1) == 0 )
+      goto LABEL_8;
+  }
+  v7 = (char *)*((_QWORD *)right + 2);
+LABEL_13:
+  v8 = 0;
+  while ( 1 )
+  {
+    if ( v5 == v8 )
+      return 0;
+    v9 = v6[v8];
+    if ( (unsigned __int8)(v9 - 65) < 0x1Au )
+      v9 += 32;
+    v10 = v7[v8];
+    if ( (unsigned __int8)(v10 - 65) < 0x1Au )
+      v10 += 32;
+    if ( v9 != v10 )
+      break;
+    if ( ++v8 >= v3 )
+      return v8 >= v5;
+  }
+  return 0;
+}
+
+
+// Address: 0x25e17f0 | Name: _ZN7utility11conversions11to_string_tEONSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE
+__int64 __fastcall utility::conversions::to_string_t(__int64 a1, __int64 a2)
+{
+  *(_QWORD *)(a1 + 16) = *(_QWORD *)(a2 + 16);
+  *(_OWORD *)a1 = *(_OWORD *)a2;
+  *(_OWORD *)a2 = 0;
+  *(_QWORD *)(a2 + 16) = 0;
+  return a1;
+}
+
+
+// Address: 0x25e1830 | Name: _ZN7utility11conversions13to_utf8stringENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE
+__int64 __fastcall utility::conversions::to_utf8string(__int64 a1, __int64 a2)
+{
+  *(_QWORD *)(a1 + 16) = *(_QWORD *)(a2 + 16);
+  *(_OWORD *)a1 = *(_OWORD *)a2;
+  *(_OWORD *)a2 = 0;
+  *(_QWORD *)(a2 + 16) = 0;
+  return a1;
+}
+
+
+// Address: 0x25e1870 | Name: _ZN7utility11conversions14to_utf16stringENSt3__112basic_stringIDsNS1_11char_traitsIDsEENS1_9allocatorIDsEEEE
+utf16string *__fastcall utility::conversions::to_utf16string(utf16string *__return_ptr retstr, utf16string *a2)
+{
+  *retstr = *a2;
+  *(_OWORD *)&a2->__r_.__value_.__l.__cap_ = 0;
+  a2->__r_.__value_.__r.__words[2] = 0;
+  return retstr;
+}
+
+
+// Address: 0x25e28d0 | Name: _ZNSt3__112basic_stringIDsNS_11char_traitsIDsEENS_9allocatorIDsEEE7reserveEm
+void __fastcall std::basic_string<char16_t>::reserve(
+        std::basic_string<char16_t> *this,
+        std::basic_string<char16_t>::size_type __res_arg)
+{
+  std::basic_string<char16_t>::size_type v3; // r15
+  unsigned __int64 size; // rbp
+  std::basic_string<char16_t>::size_type v5; // r12
+  std::basic_string<char16_t>::size_type v6; // rax
+  unsigned __int64 v7; // r15
+  char *data; // r13
+  char v9; // bl
+  std::basic_string<char16_t>::pointer v10; // rdi
+  char v11; // r8
+  __int64 v12; // rdi
+  unsigned __int8 v13; // bp
+  unsigned __int64 v14; // r9
+  char *v15; // rdx
+  std::basic_string<char16_t>::pointer v16; // rsi
+  unsigned __int64 v17; // r10
+  __int64 v18; // rax
+  __int64 v19; // rbp
+  __int64 v20; // rax
+  unsigned __int64 v21; // rsi
+  __int64 v22; // rdx
+  __int64 v23; // rbp
+  __int64 v24; // rax
+  __int128 v25; // xmm1
+  __int128 v26; // xmm1
+  __int128 v27; // xmm1
+  __int128 v28; // xmm1
+  __int64 v29; // rax
+  __int64 v30; // rdx
+  __int128 v31; // xmm1
+  std::logic_error *v32; // rbx
+  std::logic_error *exception; // r14
+
+  if ( __res_arg >= 0x7FFFFFFFFFFFFFF0LL )
+  {
+    std::__basic_string_common<true>::__throw_length_error(this);
+    goto LABEL_53;
+  }
+  v3 = __res_arg;
+  size = this->__r_.__value_.__s.__size_;
+  if ( (size & 1) != 0 )
+  {
+    v5 = this->__r_.__value_.__l.__size_;
+    v6 = (this->__r_.__value_.__l.__cap_ & 0xFFFFFFFFFFFFFFFELL) - 1;
+  }
+  else
+  {
+    v5 = size >> 1;
+    v6 = 10;
+  }
+  if ( v5 > __res_arg )
+    v3 = v5;
+  if ( v3 >= 0xB )
+  {
+    v7 = ((v3 + 8) & 0xFFFFFFFFFFFFFFF8LL) - 1;
+    if ( v7 == v6 )
+      return;
+  }
+  else
+  {
+    v7 = 10;
+    if ( v6 == 10 )
+      return;
+  }
+  if ( v7 == 10 )
+  {
+    data = (char *)this->__r_.__value_.__s.__data_;
+    v9 = 0;
+    v10 = this->__r_.__value_.__l.__data_;
+    v11 = 1;
+    if ( (size & 1) != 0 )
+    {
+LABEL_34:
+      v11 = 1;
+      v14 = this->__r_.__value_.__l.__size_ + 1;
+      if ( this->__r_.__value_.__l.__size_ == -1 )
+        goto LABEL_45;
+      goto LABEL_21;
+    }
+    goto LABEL_20;
+  }
+  v12 = v7 + 1;
+  if ( v7 <= v6 )
+  {
+    if ( v12 < 0 )
+    {
+      exception = (std::logic_error *)__cxa_allocate_exception(0x10u);
+      std::logic_error::logic_error(exception, "allocator<T>::allocate(size_t n) 'n' exceeds maximum supported size");
+      *(_QWORD *)exception = (char *)&`vtable for'std::length_error + 16;
+      __cxa_throw(
+        exception,
+        (struct type_info *)&`typeinfo for'std::length_error,
+        (void (*)(void *))&std::length_error::~length_error);
+    }
+    goto LABEL_18;
+  }
+  if ( v12 < 0 )
+  {
+LABEL_53:
+    v32 = (std::logic_error *)__cxa_allocate_exception(0x10u);
+    std::logic_error::logic_error(v32, "allocator<T>::allocate(size_t n) 'n' exceeds maximum supported size");
+    *(_QWORD *)v32 = (char *)&`vtable for'std::length_error + 16;
+    __cxa_throw(
+      v32,
+      (struct type_info *)&`typeinfo for'std::length_error,
+      (void (*)(void *))&std::length_error::~length_error);
+  }
+LABEL_18:
+  data = (char *)operator new(2 * v12);
+  if ( (size & 1) != 0 )
+  {
+    v10 = this->__r_.__value_.__l.__data_;
+    v9 = 1;
+    goto LABEL_34;
+  }
+  v10 = this->__r_.__value_.__s.__data_;
+  v9 = 1;
+  v11 = 0;
+LABEL_20:
+  v13 = (unsigned __int8)size >> 1;
+  v14 = v13 + 1LL;
+  if ( v13 == -1 )
+    goto LABEL_45;
+LABEL_21:
+  if ( v14 < 0x10 || data < (char *)&v10[v14] && v10 < (std::basic_string<char16_t>::pointer)&data[2 * v14] )
+  {
+    v15 = data;
+    v16 = v10;
+LABEL_25:
+    v17 = v14 - 1;
+    if ( (v14 & 7) != 0 )
+    {
+      v18 = 0;
+      v19 = 0;
+      do
+      {
+        *(_WORD *)&v15[2 * v18] = v16[v18];
+        v19 -= 2;
+        ++v18;
+      }
+      while ( (v14 & 7) != v18 );
+      v15 -= v19;
+      v14 -= v18;
+      v16 = (std::basic_string<char16_t>::pointer)((char *)v16 - v19);
+    }
+    if ( v17 >= 7 )
+    {
+      v20 = 0;
+      do
+      {
+        *(_WORD *)&v15[2 * v20] = v16[v20];
+        *(_WORD *)&v15[2 * v20 + 2] = v16[v20 + 1];
+        *(_WORD *)&v15[2 * v20 + 4] = v16[v20 + 2];
+        *(_WORD *)&v15[2 * v20 + 6] = v16[v20 + 3];
+        *(_WORD *)&v15[2 * v20 + 8] = v16[v20 + 4];
+        *(_WORD *)&v15[2 * v20 + 10] = v16[v20 + 5];
+        *(_WORD *)&v15[2 * v20 + 12] = v16[v20 + 6];
+        *(_WORD *)&v15[2 * v20 + 14] = v16[v20 + 7];
+        v20 += 8;
+      }
+      while ( v14 != v20 );
+    }
+    goto LABEL_45;
+  }
+  v21 = v14 & 0xFFFFFFFFFFFFFFF0LL;
+  v22 = ((unsigned __int8)(((v14 & 0xFFFFFFFFFFFFFFF0LL) - 16) >> 4) + 1) & 3;
+  if ( (v14 & 0xFFFFFFFFFFFFFFF0LL) - 16 < 0x30 )
+  {
+    v23 = 0;
+    if ( (((unsigned __int8)(((v14 & 0xFFFFFFFFFFFFFFF0LL) - 16) >> 4) + 1) & 3) == 0 )
+      goto LABEL_44;
+    goto LABEL_42;
+  }
+  v24 = v22 - ((((v14 & 0xFFFFFFFFFFFFFFF0LL) - 16) >> 4) + 1);
+  v23 = 0;
+  do
+  {
+    v25 = *(_OWORD *)&v10[v23 + 8];
+    *(_OWORD *)&data[2 * v23] = *(_OWORD *)&v10[v23];
+    *(_OWORD *)&data[2 * v23 + 16] = v25;
+    v26 = *(_OWORD *)&v10[v23 + 24];
+    *(_OWORD *)&data[2 * v23 + 32] = *(_OWORD *)&v10[v23 + 16];
+    *(_OWORD *)&data[2 * v23 + 48] = v26;
+    v27 = *(_OWORD *)&v10[v23 + 40];
+    *(_OWORD *)&data[2 * v23 + 64] = *(_OWORD *)&v10[v23 + 32];
+    *(_OWORD *)&data[2 * v23 + 80] = v27;
+    v28 = *(_OWORD *)&v10[v23 + 56];
+    *(_OWORD *)&data[2 * v23 + 96] = *(_OWORD *)&v10[v23 + 48];
+    *(_OWORD *)&data[2 * v23 + 112] = v28;
+    v23 += 64;
+    v24 += 4;
+  }
+  while ( v24 );
+  if ( (((unsigned __int8)(((v14 & 0xFFFFFFFFFFFFFFF0LL) - 16) >> 4) + 1) & 3) != 0 )
+  {
+LABEL_42:
+    v29 = v23 + v23 + 16;
+    v30 = -v22;
+    do
+    {
+      v31 = *(_OWORD *)((char *)v10 + v29);
+      *(_OWORD *)&data[v29 - 16] = *(_OWORD *)((char *)v10 + v29 - 16);
+      *(_OWORD *)&data[v29] = v31;
+      v29 += 32;
+      ++v30;
+    }
+    while ( v30 );
+  }
+LABEL_44:
+  if ( v14 != v21 )
+  {
+    v15 = &data[2 * v21];
+    v14 -= v21;
+    v16 = &v10[v21];
+    goto LABEL_25;
+  }
+LABEL_45:
+  if ( v11 )
+    operator delete(v10);
+  if ( v9 )
+  {
+    this->__r_.__value_.__l.__cap_ = (v7 + 1) | 1;
+    this->__r_.__value_.__l.__size_ = v5;
+    this->__r_.__value_.__r.__words[2] = (std::basic_string<char16_t>::size_type)data;
+  }
+  else
+  {
+    this->__r_.__value_.__s.__size_ = 2 * v5;
+  }
+}
+
+
+// Address: 0x25e4140 | Name: _ZNK3web10websockets6client19websocket_exception4whatEv
+const char *__fastcall web::websockets::client::websocket_exception::what(
+        const web::websockets::client::websocket_exception *this)
+{
+  if ( (*((_BYTE *)this + 24) & 1) != 0 )
+    return (const char *)*((_QWORD *)this + 5);
+  else
+    return (char *)this + 25;
+}
+
+
+// Address: 0x25f9300 | Name: _ZNK11websocketpp9exception4whatEv
+const char *__fastcall websocketpp::exception::what(const websocketpp::exception *this)
+{
+  if ( (*((_BYTE *)this + 8) & 1) != 0 )
+    return (const char *)*((_QWORD *)this + 3);
+  else
+    return (char *)this + 9;
+}
+
+
+// Address: 0x25fadf0 | Name: _ZNSt3__110__function6__funcIZN3web10websockets6client7details20wspp_callback_client18shutdown_wspp_implIN11websocketpp6config15asio_tls_clientEEEvRKNS_8weak_ptrIvEEbEUlvE_NS_9allocatorISF_EEFvvEE7destroyEv
+void __fastcall std::__function::__func<void web::websockets::client::details::wspp_callback_client::shutdown_wspp_impl<websocketpp::config::asio_tls_client>(std::weak_ptr<void> const&,bool)::{lambda(void)#1},std::allocator<void web::websockets::client::details::wspp_callback_client::shutdown_wspp_impl<websocketpp::config::asio_tls_client>(std::weak_ptr<void> const&,bool)::{lambda(void)#1}>,void ()(void)>::destroy(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:599:27),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:599:27)>,void ()> *this)
+{
+  if ( (*((_BYTE *)this + 48) & 1) != 0 )
+    operator delete(*((void **)this + 8));
+}
+
+
+// Address: 0x25fc0b0 | Name: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE23__append_forward_unsafeINS_11__wrap_iterIPKcEEEERS5_T_SC_
+std::string *__fastcall std::string::__append_forward_unsafe<std::__wrap_iter<char const*>>(
+        std::string *this,
+        std::__wrap_iter<const char *> __first,
+        std::__wrap_iter<const char *> __last)
+{
+  unsigned __int64 v6; // rcx
+  unsigned __int64 v7; // r12
+  unsigned __int64 v8; // rsi
+  __int64 v9; // rax
+  unsigned __int64 v10; // r13
+  char *v11; // rdx
+  unsigned __int64 v12; // rcx
+  _BYTE *v13; // rax
+  _BYTE *v14; // rdx
+  char *v15; // r10
+  _BYTE *v16; // rcx
+  const char *v17; // r9
+  unsigned __int64 v18; // r8
+  __int64 v19; // rdi
+  __int64 v20; // rsi
+  unsigned __int64 v21; // rcx
+  __int64 v22; // rdx
+  __int64 v23; // rsi
+  __int64 v24; // rdi
+  __int128 v25; // xmm1
+  __int128 v26; // xmm1
+  __int128 v27; // xmm1
+  __int128 v28; // xmm1
+  __int64 v29; // rsi
+  __int64 v30; // rdx
+  __int128 v31; // xmm1
+  signed __int64 v32; // r15
+  __int64 v33; // rcx
+  char *v34; // rsi
+  unsigned __int64 v35; // rdx
+  __int64 v36; // rdx
+  __int64 v37; // rax
+  __int128 v38; // xmm1
+  __int128 v39; // xmm1
+  __int128 v40; // xmm1
+  __int128 v41; // xmm1
+  __int64 v42; // rdi
+  __int128 v43; // xmm1
+  signed __int64 v44; // r15
+  __int64 v45; // rax
+  unsigned __int64 v46; // r12
+  struct _Unwind_Exception *v48; // rax
+  struct _Unwind_Exception *v49; // rbx
+  __int128 v50; // [rsp+10h] [rbp-48h] BYREF
+  void *ptr; // [rsp+20h] [rbp-38h]
+
+  v6 = *(unsigned __int8 *)this;
+  if ( (v6 & 1) != 0 )
+  {
+    v9 = *(_QWORD *)this;
+    v7 = *((_QWORD *)this + 1);
+    v8 = (*(_QWORD *)this & 0xFFFFFFFFFFFFFFFELL) - 1;
+  }
+  else
+  {
+    v7 = v6 >> 1;
+    v8 = 22;
+    LOBYTE(v9) = *(_BYTE *)this;
+  }
+  v10 = __last.__i - __first.__i;
+  if ( __last.__i == __first.__i )
+    return this;
+  if ( (*(_BYTE *)this & 1) != 0 )
+  {
+    v12 = *((_QWORD *)this + 1);
+    v11 = (char *)*((_QWORD *)this + 2);
+    if ( v11 > __first.__i )
+      goto LABEL_15;
+  }
+  else
+  {
+    v11 = (char *)this + 1;
+    v12 = v6 >> 1;
+    if ( (unsigned __int64)this + 1 > (unsigned __int64)__first.__i )
+    {
+LABEL_15:
+      if ( v8 - v7 < v10 )
+      {
+        std::string::__grow_by(this, v8, v7 + v10 - v8, v7, v7, 0, 0);
+        LOBYTE(v9) = *(_BYTE *)this;
+      }
+      if ( (v9 & 1) != 0 )
+        v15 = (char *)*((_QWORD *)this + 2);
+      else
+        v15 = (char *)this + 1;
+      v16 = &v15[v7];
+      if ( __first.__i == __last.__i )
+        goto LABEL_57;
+      v17 = &__last.__i[v7 - (unsigned __int64)__first.__i];
+      if ( v10 < 0x20 || v16 < __last.__i && &v17[(_QWORD)v15] > __first.__i )
+        goto LABEL_54;
+      v18 = v10 & 0xFFFFFFFFFFFFFFE0LL;
+      v19 = ((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3;
+      if ( (v10 & 0xFFFFFFFFFFFFFFE0LL) - 32 >= 0x60 )
+      {
+        v36 = (__int64)&v15[v7 + 112];
+        v37 = v19 - ((((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1);
+        v20 = 0;
+        do
+        {
+          v38 = *(_OWORD *)&__first.__i[v20 + 16];
+          *(_OWORD *)&v15[v7 + v20] = *(_OWORD *)&__first.__i[v20];
+          *(_OWORD *)(v36 + v20 - 96) = v38;
+          v39 = *(_OWORD *)&__first.__i[v20 + 48];
+          *(_OWORD *)(v36 + v20 - 80) = *(_OWORD *)&__first.__i[v20 + 32];
+          *(_OWORD *)(v36 + v20 - 64) = v39;
+          v40 = *(_OWORD *)&__first.__i[v20 + 80];
+          *(_OWORD *)(v36 + v20 - 48) = *(_OWORD *)&__first.__i[v20 + 64];
+          *(_OWORD *)(v36 + v20 - 32) = v40;
+          v41 = *(_OWORD *)&__first.__i[v20 + 112];
+          *(_OWORD *)(v36 + v20 - 16) = *(_OWORD *)&__first.__i[v20 + 96];
+          *(_OWORD *)(v36 + v20) = v41;
+          v20 += 128;
+          v37 += 4;
+        }
+        while ( v37 );
+        if ( (((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+          goto LABEL_52;
+      }
+      else
+      {
+        v20 = 0;
+        if ( (((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+        {
+LABEL_52:
+          if ( v10 == v18 )
+          {
+LABEL_56:
+            v16 = &v15[(_QWORD)v17];
+LABEL_57:
+            *v16 = 0;
+            v46 = v10 + v7;
+            if ( (*(_BYTE *)this & 1) != 0 )
+              *((_QWORD *)this + 1) = v46;
+            else
+              *(_BYTE *)this = 2 * v46;
+            return this;
+          }
+          v16 += v18;
+          __first.__i += v18;
+LABEL_54:
+          v44 = __last.__i - __first.__i;
+          v45 = 0;
+          do
+          {
+            v16[v45] = __first.__i[v45];
+            ++v45;
+          }
+          while ( v44 != v45 );
+          goto LABEL_56;
+        }
+      }
+      v42 = -v19;
+      do
+      {
+        v43 = *(_OWORD *)&__first.__i[v20 + 16];
+        *(_OWORD *)&v15[v7 + v20] = *(_OWORD *)&__first.__i[v20];
+        *(_OWORD *)&v15[v7 + 16 + v20] = v43;
+        v20 += 32;
+        ++v42;
+      }
+      while ( v42 );
+      goto LABEL_52;
+    }
+  }
+  if ( &v11[v12] <= __first.__i )
+    goto LABEL_15;
+  v50 = 0;
+  ptr = 0;
+  if ( v10 >= 0xFFFFFFFFFFFFFFF0LL )
+  {
+    std::__basic_string_common<true>::__throw_length_error(&v50);
+    v49 = v48;
+    if ( (v50 & 1) != 0 )
+      operator delete(ptr);
+    _Unwind_Resume(v49);
+  }
+  if ( v10 <= 0x16 )
+  {
+    LOBYTE(v50) = 2 * v10;
+    v13 = (char *)&v50 + 1;
+    if ( __first.__i == __last.__i )
+      goto LABEL_42;
+LABEL_13:
+    if ( v10 < 0x20 )
+    {
+      v14 = v13;
+      goto LABEL_39;
+    }
+    v21 = v10 & 0xFFFFFFFFFFFFFFE0LL;
+    v22 = ((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3;
+    if ( (v10 & 0xFFFFFFFFFFFFFFE0LL) - 32 >= 0x60 )
+    {
+      v24 = v22 - ((((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1);
+      v23 = 0;
+      do
+      {
+        v25 = *(_OWORD *)&__first.__i[v23 + 16];
+        *(_OWORD *)&v13[v23] = *(_OWORD *)&__first.__i[v23];
+        *(_OWORD *)&v13[v23 + 16] = v25;
+        v26 = *(_OWORD *)&__first.__i[v23 + 48];
+        *(_OWORD *)&v13[v23 + 32] = *(_OWORD *)&__first.__i[v23 + 32];
+        *(_OWORD *)&v13[v23 + 48] = v26;
+        v27 = *(_OWORD *)&__first.__i[v23 + 80];
+        *(_OWORD *)&v13[v23 + 64] = *(_OWORD *)&__first.__i[v23 + 64];
+        *(_OWORD *)&v13[v23 + 80] = v27;
+        v28 = *(_OWORD *)&__first.__i[v23 + 112];
+        *(_OWORD *)&v13[v23 + 96] = *(_OWORD *)&__first.__i[v23 + 96];
+        *(_OWORD *)&v13[v23 + 112] = v28;
+        v23 += 128;
+        v24 += 4;
+      }
+      while ( v24 );
+      if ( (((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+        goto LABEL_37;
+    }
+    else
+    {
+      v23 = 0;
+      if ( (((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+      {
+LABEL_37:
+        if ( v10 == v21 )
+        {
+LABEL_41:
+          v13 += v10;
+          goto LABEL_42;
+        }
+        v14 = &v13[v21];
+        __first.__i += v21;
+LABEL_39:
+        v32 = __last.__i - __first.__i;
+        v33 = 0;
+        do
+        {
+          v14[v33] = __first.__i[v33];
+          ++v33;
+        }
+        while ( v32 != v33 );
+        goto LABEL_41;
+      }
+    }
+    v29 = v23 + 16;
+    v30 = -v22;
+    do
+    {
+      v31 = *(_OWORD *)&__first.__i[v29];
+      *(_OWORD *)&v13[v29 - 16] = *(_OWORD *)&__first.__i[v29 - 16];
+      *(_OWORD *)&v13[v29] = v31;
+      v29 += 32;
+      ++v30;
+    }
+    while ( v30 );
+    goto LABEL_37;
+  }
+  v13 = operator new((v10 + 16) & 0xFFFFFFFFFFFFFFF0LL);
+  ptr = v13;
+  *(_QWORD *)&v50 = (v10 + 16) & 0xFFFFFFFFFFFFFFF0LL | 1;
+  *((_QWORD *)&v50 + 1) = __last.__i - __first.__i;
+  if ( __first.__i != __last.__i )
+    goto LABEL_13;
+LABEL_42:
+  *v13 = 0;
+  if ( (v50 & 1) != 0 )
+  {
+    v34 = (char *)ptr;
+    v35 = *((_QWORD *)&v50 + 1);
+  }
+  else
+  {
+    v35 = (unsigned __int64)(unsigned __int8)v50 >> 1;
+    v34 = (char *)&v50 + 1;
+  }
+  std::string::append(this, v34, v35);
+  if ( (v50 & 1) != 0 )
+    operator delete(ptr);
+  return this;
+}
+
+
+// Address: 0x2617860 | Name: _ZNSt3__120__shared_ptr_emplaceINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE16__on_zero_sharedEv
+void __fastcall std::__shared_ptr_emplace<std::string>::__on_zero_shared(std::__shared_ptr_emplace<std::string> *this)
+{
+  if ( (*((_BYTE *)this + 24) & 1) != 0 )
+    operator delete(*((void **)this + 5));
+}
+
+
+// Address: 0x261ade0 | Name: _ZNK11websocketpp4http9exception4whatEv
+const char *__fastcall websocketpp::http::exception::what(const websocketpp::http::exception *this)
+{
+  if ( (*((_BYTE *)this + 8) & 1) != 0 )
+    return (const char *)*((_QWORD *)this + 3);
+  else
+    return (char *)this + 9;
+}
+
+
+// Address: 0x264ef00 | Name: _ZNSt3__110__function6__funcIZN3web10websockets6client7details20wspp_callback_client18shutdown_wspp_implIN11websocketpp6config11asio_clientEEEvRKNS_8weak_ptrIvEEbEUlvE_NS_9allocatorISF_EEFvvEE7destroyEv
+void __fastcall std::__function::__func<void web::websockets::client::details::wspp_callback_client::shutdown_wspp_impl<websocketpp::config::asio_client>(std::weak_ptr<void> const&,bool)::{lambda(void)#1},std::allocator<void web::websockets::client::details::wspp_callback_client::shutdown_wspp_impl<websocketpp::config::asio_client>(std::weak_ptr<void> const&,bool)::{lambda(void)#1}>,void ()(void)>::destroy(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:599:27),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_websockets_client_ws_client_wspp_cpp:599:27)>,void ()> *this)
+{
+  if ( (*((_BYTE *)this + 48) & 1) != 0 )
+    operator delete(*((void **)this + 8));
+}
+
+
+// Address: 0x269e320 | Name: _ZNSt3__110__function6__funcIZN3web4http6client7details12asio_context13start_requestEvEUlNS_10shared_ptrIS6_EEE_NS_9allocatorIS9_EEFvS8_EE7destroyEv
+void __fastcall std::__function::__func<web::http::client::details::asio_context::start_request(void)::{lambda(std::shared_ptr<web::http::client::details::asio_context>)#1},std::allocator<web::http::client::details::asio_context::start_request(void)::{lambda(std::shared_ptr<web::http::client::details::asio_context>)#1}>,void ()(std::shared_ptr<web::http::client::details::asio_context>)>::destroy(
+        std::__function::__func<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_http_client_http_client_asio_cpp:583:40),std::allocator<(lambda at _opt_buildagent_work_trunk_deploy_nbsninja_rcc_Client_ThirdParty_cpprestsdk_Release_src_http_client_http_client_asio_cpp:583:40)>,void (std::shared_ptr<web::http::client::details::asio_context>)> *this)
+{
+  if ( (*((_BYTE *)this + 16) & 1) != 0 )
+    operator delete(*((void **)this + 4));
+}
+
+
+// Address: 0x26cb7d0 | Name: _ZNK3web4http6oauth112experimental16oauth1_exception4whatEv
+const char *__fastcall web::http::oauth1::experimental::oauth1_exception::what(
+        const web::http::oauth1::experimental::oauth1_exception *this)
+{
+  if ( (*((_BYTE *)this + 8) & 1) != 0 )
+    return (const char *)*((_QWORD *)this + 3);
+  else
+    return (char *)this + 9;
+}
+
+
+// Address: 0x2786e90 | Name: _ZN4FLog17convertFromStringIiEET_RKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
+int __fastcall FLog::convertFromString<int>(const std::string *valueData)
+{
+  const char *v1; // rdi
+
+  if ( (*(_BYTE *)valueData & 1) != 0 )
+    v1 = (const char *)*((_QWORD *)valueData + 2);
+  else
+    v1 = (char *)valueData + 1;
+  return strtol(v1, 0, 10);
+}
+
+
+// Address: 0x2786f80 | Name: _ZN4FLog17convertFromStringIhEET_RKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
+FLog::Channel __fastcall FLog::convertFromString<unsigned char>(const std::string *valueData)
+{
+  const char *v1; // rdi
+
+  if ( (*(_BYTE *)valueData & 1) != 0 )
+    v1 = (const char *)*((_QWORD *)valueData + 2);
+  else
+    v1 = (char *)valueData + 1;
+  return strtol(v1, 0, 10);
+}
+
+
+// Address: 0x27879b0 | Name: _ZN4FLog8FastLogSEhPKcRKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
+void __fastcall FLog::FastLogS(FLog::Channel level, const char *message, const std::string *sarg)
+{
+  int v3; // ecx
+
+  if ( (*(_BYTE *)sarg & 1) != 0 )
+    FLog::FastLogS(level, message, *((const char **)sarg + 2), v3);
+  else
+    FLog::FastLogS(level, message, (const char *)sarg + 1, v3);
+}
+
+
+// Address: 0x279d480 | Name: _ZN3RBX6Crypto4Hash6updateERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
+void __fastcall RBX::Crypto::Hash::update(RBX::Crypto::Hash *this, const std::string *data)
+{
+  char *v2; // rax
+  unsigned __int64 v3; // rdx
+
+  v2 = (char *)data + 1;
+  v3 = (unsigned __int64)*(unsigned __int8 *)data >> 1;
+  if ( (*(_BYTE *)data & 1) != 0 )
+  {
+    v2 = (char *)*((_QWORD *)data + 2);
+    v3 = *((unsigned int *)data + 2);
+  }
+  (*((void (__fastcall **)(RBX::Crypto::HashState *, char *, unsigned __int64))this->state->_vptr$HashState + 3))(
+    this->state,
+    v2,
+    v3);
+}
+
+
+// Address: 0x279d6b0 | Name: _ZN3RBX6Crypto4Hash9resultHexERNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
+void __fastcall RBX::Crypto::Hash::resultHex(RBX::Crypto::Hash *this, std::string *str)
+{
+  if ( (*(_BYTE *)str & 1) != 0 )
+  {
+    **((_BYTE **)str + 2) = 0;
+    *((_QWORD *)str + 1) = 0;
+  }
+  else
+  {
+    *(_WORD *)str = 0;
+  }
+  RBX::Crypto::Hash::appendResultHex(this, str);
+}
+
+
+// Address: 0x279df40 | Name: _ZN3RBX6Crypto4Hmac6updateERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE
+void __fastcall RBX::Crypto::Hmac::update(RBX::Crypto::Hmac *this, const std::string *data)
+{
+  char *v2; // rax
+  unsigned __int64 v3; // rdx
+
+  v2 = (char *)data + 1;
+  v3 = (unsigned __int64)*(unsigned __int8 *)data >> 1;
+  if ( (*(_BYTE *)data & 1) != 0 )
+  {
+    v2 = (char *)*((_QWORD *)data + 2);
+    v3 = *((unsigned int *)data + 2);
+  }
+  (*((void (__fastcall **)(RBX::Crypto::HashState *, char *, unsigned __int64))this->state->hash->state->_vptr$HashState
+   + 3))(
+    this->state->hash->state,
+    v2,
+    v3);
+}
+
+
+// Address: 0x27c9960 | Name: _ZN4utf820getSpanOfCodepointAtERKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEm
+std::pair<unsigned long,unsigned long> __fastcall utf8::getSpanOfCodepointAt(const std::string *string, size_t offset)
+{
+  unsigned __int64 v2; // rax
+  std::pair<unsigned long,unsigned long> result; // rax
+  char *v4; // rdi
+  char v5; // cl
+  size_t v6; // rbx
+  _BOOL8 v7; // r10
+  size_t v8; // r9
+  size_t v9; // r8
+  char *v10; // rdi
+  unsigned __int64 v11; // r8
+
+  v2 = *(unsigned __int8 *)string;
+  if ( (v2 & 1) != 0 )
+  {
+    result.first = *((_QWORD *)string + 1);
+    v4 = (char *)*((_QWORD *)string + 2);
+  }
+  else
+  {
+    v4 = (char *)string + 1;
+    result.first = v2 >> 1;
+  }
+  if ( result.first <= offset )
+  {
+    result.second = 0;
+  }
+  else
+  {
+    v5 = v4[offset];
+    if ( v5 < 0 )
+    {
+      if ( offset )
+      {
+        v6 = offset;
+        if ( (v5 & 0xC0) == 0x80 )
+        {
+          v6 = offset;
+          do
+            v5 = v4[--v6];
+          while ( v6 && (v5 & 0xC0) == 0x80 );
+        }
+      }
+      else
+      {
+        v6 = 0;
+      }
+      v7 = !((unsigned __int8)v5 >> 7);
+      v8 = v6 + v7;
+      v9 = v6 + v7 + 1;
+      if ( v6 + v7 < offset )
+        v9 = offset;
+      for ( ; v9 < result.first; ++v9 )
+      {
+        if ( (v4[v9] & 0xC0) != 0x80 )
+          break;
+      }
+      v10 = &v4[v8];
+      result = (std::pair<unsigned long,unsigned long>)0LL;
+      do
+      {
+        if ( v8 + result.second >= v9 )
+        {
+          v11 = v9 - v8;
+          result.first = v6 + v7;
+          goto LABEL_28;
+        }
+        result.first = byte_6143A0[16 * result.first + 256 + byte_6143A0[(unsigned __int8)v10[result.second++]]];
+      }
+      while ( result.first );
+      result.first = v8 + result.second;
+      if ( v8 + result.second > offset )
+      {
+        result.first = v6 + v7;
+        return result;
+      }
+      v11 = v9 - v7 - v6 - result.second;
+LABEL_28:
+      result.second = v11;
+    }
+    else
+    {
+      result.second = 1;
+      result.first = offset;
+    }
+  }
+  return result;
+}
+
+
+// Address: 0x27ca970 | Name: _ZN3RBX10FileSystem12openFileReadERKN5boost10filesystem4pathE
+FILE *__fastcall RBX::FileSystem::openFileRead(const boost::filesystem::path *path)
+{
+  if ( (*(_BYTE *)path & 1) != 0 )
+    return fopen(*((const char **)path + 2), "rb");
+  else
+    return fopen((const char *)path + 1, "rb");
+}
+
+
+// Address: 0x27ca9b0 | Name: _ZN3RBX10FileSystem16openFileReadUtf8ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE
+FILE *__fastcall RBX::FileSystem::openFileReadUtf8(const std::string *path)
+{
+  if ( (*(_BYTE *)path & 1) != 0 )
+    return fopen(*((const char **)path + 2), "rb");
+  else
+    return fopen((const char *)path + 1, "rb");
+}
+
+
+// Address: 0x27ca9e0 | Name: _ZN3RBX10FileSystem13openFileWriteERKN5boost10filesystem4pathE
+FILE *__fastcall RBX::FileSystem::openFileWrite(const boost::filesystem::path *path)
+{
+  if ( (*(_BYTE *)path & 1) != 0 )
+    return fopen(*((const char **)path + 2), "wb");
+  else
+    return fopen((const char *)path + 1, "wb");
+}
+
+
+// Address: 0x27caa20 | Name: _ZN3RBX10FileSystem17openFileWriteUtf8ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE
+FILE *__fastcall RBX::FileSystem::openFileWriteUtf8(const std::string *path)
+{
+  if ( (*(_BYTE *)path & 1) != 0 )
+    return fopen(*((const char **)path + 2), "wb");
+  else
+    return fopen((const char *)path + 1, "wb");
+}
+
+
+// Address: 0x27caa50 | Name: _ZN3RBX10FileSystem24openFileReadNonExclusiveERKN5boost10filesystem4pathE
+FILE *__fastcall RBX::FileSystem::openFileReadNonExclusive(const boost::filesystem::path *path)
+{
+  if ( (*(_BYTE *)path & 1) != 0 )
+    return fopen(*((const char **)path + 2), "rb");
+  else
+    return fopen((const char *)path + 1, "rb");
+}
+
+
+// Address: 0x27ccf20 | Name: _ZNK3RBX3Url12hasValidHostEv
+bool __fastcall RBX::Url::hasValidHost(const RBX::Url *this)
+{
+  unsigned __int64 v1; // rcx
+  unsigned __int64 v2; // rax
+  unsigned __int64 v3; // r11
+  bool v5; // dl
+  unsigned __int64 v6; // rbx
+  char *v7; // r10
+  char *v8; // rdx
+  bool v9; // r8
+  unsigned __int64 v10; // r9
+  bool v11; // dl
+  char *v12; // rdx
+  char *v13; // rdx
+  char *v14; // rdx
+  unsigned __int8 *v15; // rax
+  char *v16; // rdx
+  unsigned __int8 *v17; // rcx
+  __int64 v18; // rdx
+  __int64 v19; // rcx
+  __int64 v20; // rsi
+  unsigned __int8 v21; // bl
+  char v23; // dl
+
+  v1 = *((unsigned __int8 *)this + 24);
+  if ( (v1 & 1) != 0 )
+    v2 = *((_QWORD *)this + 4);
+  else
+    v2 = v1 >> 1;
+  if ( !v2 )
+    return 0;
+  if ( (v1 & 1) != 0 )
+    v3 = *((_QWORD *)this + 4);
+  else
+    v3 = v1 >> 1;
+  v5 = 0;
+  v6 = v3 - 1;
+  if ( v3 == 1 || v3 + 4 <= v6 )
+  {
+    v10 = v3 - 1;
+    if ( (v1 & 1) == 0 )
+      goto LABEL_49;
+LABEL_36:
+    v15 = (unsigned __int8 *)*((_QWORD *)this + 5);
+    if ( v5 )
+      goto LABEL_50;
+    goto LABEL_37;
+  }
+  v7 = (char *)this + 25;
+  v8 = (char *)this + 25;
+  if ( (v1 & 1) != 0 )
+    v8 = (char *)*((_QWORD *)this + 5);
+  v9 = 1;
+  if ( (unsigned __int8)(v8[v6] - 48) > 9u )
+  {
+    v10 = v3 - 1;
+    goto LABEL_42;
+  }
+  v10 = v3 - 2;
+  v11 = v3 != 2;
+  if ( v3 == 2 || v3 + 3 <= v6 )
+    goto LABEL_41;
+  v12 = (char *)this + 25;
+  if ( (v1 & 1) != 0 )
+    v12 = (char *)*((_QWORD *)this + 5);
+  if ( (unsigned __int8)(v12[v10] - 48) <= 9u )
+  {
+    v10 = v3 - 3;
+    v11 = v3 != 3;
+    if ( v3 == 3 || v3 + 2 <= v6 )
+      goto LABEL_41;
+    v13 = (char *)this + 25;
+    if ( (v1 & 1) != 0 )
+      v13 = (char *)*((_QWORD *)this + 5);
+    if ( (unsigned __int8)(v13[v10] - 48) <= 9u )
+    {
+      v10 = v3 - 4;
+      v11 = v3 != 4;
+      if ( v3 == 4 || v3 + 1 <= v6 )
+        goto LABEL_41;
+      v14 = (char *)this + 25;
+      if ( (v1 & 1) != 0 )
+        v14 = (char *)*((_QWORD *)this + 5);
+      if ( (unsigned __int8)(v14[v10] - 48) <= 9u )
+      {
+        v10 = v3 - 5;
+        v11 = v3 != 5;
+        if ( v3 != 5 && v3 )
+        {
+          if ( (v1 & 1) != 0 )
+            v7 = (char *)*((_QWORD *)this + 5);
+          if ( (unsigned __int8)(v7[v10] - 48) <= 9u )
+          {
+            v9 = v3 != 6;
+            v10 = v3 - 6;
+          }
+          goto LABEL_42;
+        }
+LABEL_41:
+        v9 = v11;
+      }
+    }
+  }
+LABEL_42:
+  v5 = 0;
+  if ( v10 != v6 && v9 )
+  {
+    if ( (v1 & 1) != 0 )
+      v16 = (char *)*((_QWORD *)this + 5);
+    else
+      v16 = (char *)this + 25;
+    v5 = v16[v10] == 58;
+  }
+  if ( (v1 & 1) != 0 )
+    goto LABEL_36;
+LABEL_49:
+  v15 = (unsigned __int8 *)this + 25;
+  if ( v5 )
+    goto LABEL_50;
+LABEL_37:
+  if ( (v1 & 1) != 0 )
+    v10 = *((_QWORD *)this + 4);
+  else
+    v10 = (unsigned __int8)v1 >> 1;
+LABEL_50:
+  v17 = &v15[v10];
+  v18 = *v15;
+  if ( v18 == 91 && *(v17 - 1) == 93 )
+  {
+    v19 = 0;
+    v20 = 0x1F8000001F81001LL;
+    while ( 1 )
+    {
+      if ( (unsigned __int8)(v15[v19 + 1] - 48) >= 0xAu )
+      {
+        v21 = v15[v19 + 1] - 46;
+        if ( v21 > 0x38u || !_bittest64(&v20, v21) )
+          break;
+      }
+      ++v19;
+    }
+    return v10 - 2 == v19;
+  }
+  if ( v10 )
+  {
+    while ( 1 )
+    {
+      v23 = byte_617520[v18];
+      if ( (v23 & 7) == 0 )
+        break;
+      if ( (v23 & 2) != 0 )
+      {
+        if ( v17 - v15 < 3 || ((unsigned __int8)byte_617520[v15[2]] & (unsigned __int8)byte_617520[v15[1]] & 8) == 0 )
+          return v15 == v17;
+        v15 += 2;
+      }
+      if ( ++v15 == v17 )
+      {
+        v15 = v17;
+        return v15 == v17;
+      }
+      v18 = *v15;
+    }
+    return v15 == v17;
+  }
+  return 0;
+}
+
+
+// Address: 0x27cd170 | Name: _ZNK3RBX3Url12hasValidPathEv
+bool __fastcall RBX::Url::hasValidPath(const RBX::Url *this)
+{
+  unsigned __int64 v1; // rax
+  unsigned __int64 v2; // rax
+  unsigned __int8 *v3; // rdi
+  unsigned __int8 *v4; // rax
+  char v5; // dl
+
+  v1 = *((unsigned __int8 *)this + 48);
+  if ( (v1 & 1) != 0 )
+  {
+    v2 = *((_QWORD *)this + 7);
+    v3 = (unsigned __int8 *)*((_QWORD *)this + 8);
+    if ( v2 )
+      goto LABEL_3;
+    return 0;
+  }
+  v3 = (unsigned __int8 *)this + 49;
+  v2 = v1 >> 1;
+  if ( !v2 )
+    return 0;
+LABEL_3:
+  v4 = &v3[v2];
+  while ( 1 )
+  {
+    v5 = byte_617520[*v3];
+    if ( (v5 & 0x37) == 0 )
+      break;
+    if ( (v5 & 2) != 0 )
+    {
+      if ( v4 - v3 < 3 || ((unsigned __int8)byte_617520[v3[2]] & (unsigned __int8)byte_617520[v3[1]] & 8) == 0 )
+        return v3 == v4;
+      v3 += 2;
+    }
+    if ( ++v3 == v4 )
+    {
+      v3 = v4;
+      return v3 == v4;
+    }
+  }
+  return v3 == v4;
+}
+
+
+// Address: 0x27cd1f0 | Name: _ZNK3RBX3Url13hasValidQueryEv
+bool __fastcall RBX::Url::hasValidQuery(const RBX::Url *this)
+{
+  unsigned __int64 v1; // rax
+  unsigned __int64 v2; // rax
+  unsigned __int64 v3; // rax
+  unsigned __int8 *v4; // rdi
+  unsigned __int8 *v5; // rax
+  char v6; // dl
+
+  v1 = *((unsigned __int8 *)this + 72);
+  if ( (v1 & 1) == 0 )
+  {
+    if ( v1 >> 1 )
+      goto LABEL_3;
+    return 1;
+  }
+  if ( !*((_QWORD *)this + 10) )
+    return 1;
+LABEL_3:
+  v2 = *((unsigned __int8 *)this + 48);
+  if ( (v2 & 1) != 0 )
+  {
+    v3 = *((_QWORD *)this + 7);
+    v4 = (unsigned __int8 *)*((_QWORD *)this + 8);
+    if ( v3 )
+      goto LABEL_5;
+    return 0;
+  }
+  v4 = (unsigned __int8 *)this + 49;
+  v3 = v2 >> 1;
+  if ( !v3 )
+    return 0;
+LABEL_5:
+  v5 = &v4[v3];
+  while ( 1 )
+  {
+    v6 = byte_617520[*v4];
+    if ( (v6 & 0x57) == 0 )
+      break;
+    if ( (v6 & 2) != 0 )
+    {
+      if ( v5 - v4 < 3 || ((unsigned __int8)byte_617520[v4[2]] & (unsigned __int8)byte_617520[v4[1]] & 8) == 0 )
+        return v4 == v5;
+      v4 += 2;
+    }
+    if ( ++v4 == v5 )
+    {
+      v4 = v5;
+      return v4 == v5;
+    }
+  }
+  return v4 == v5;
+}
+
+
+// Address: 0x27cd290 | Name: _ZNK3RBX3Url16hasValidFragmentEv
+bool __fastcall RBX::Url::hasValidFragment(const RBX::Url *this)
+{
+  unsigned __int64 v1; // rax
+  unsigned __int64 v2; // rax
+  unsigned __int64 v3; // rax
+  unsigned __int8 *v4; // rdi
+  unsigned __int8 *v5; // rax
+  char v6; // dl
+
+  v1 = *((unsigned __int8 *)this + 96);
+  if ( (v1 & 1) == 0 )
+  {
+    if ( v1 >> 1 )
+      goto LABEL_3;
+    return 1;
+  }
+  if ( !*((_QWORD *)this + 13) )
+    return 1;
+LABEL_3:
+  v2 = *((unsigned __int8 *)this + 48);
+  if ( (v2 & 1) != 0 )
+  {
+    v3 = *((_QWORD *)this + 7);
+    v4 = (unsigned __int8 *)*((_QWORD *)this + 8);
+    if ( v3 )
+      goto LABEL_5;
+    return 0;
+  }
+  v4 = (unsigned __int8 *)this + 49;
+  v3 = v2 >> 1;
+  if ( !v3 )
+    return 0;
+LABEL_5:
+  v5 = &v4[v3];
+  while ( 1 )
+  {
+    v6 = byte_617520[*v4];
+    if ( (v6 & 0x57) == 0 )
+      break;
+    if ( (v6 & 2) != 0 )
+    {
+      if ( v5 - v4 < 3 || ((unsigned __int8)byte_617520[v4[2]] & (unsigned __int8)byte_617520[v4[1]] & 8) == 0 )
+        return v4 == v5;
+      v4 += 2;
+    }
+    if ( ++v4 == v5 )
+    {
+      v4 = v5;
+      return v4 == v5;
+    }
+  }
+  return v4 == v5;
+}
+
+
+// Address: 0x27ce0e0 | Name: _ZN3RBX14UrlQueryParamsC2Ev
+void __fastcall RBX::UrlQueryParams::UrlQueryParams(RBX::UrlQueryParams *this)
+{
+  *(_OWORD *)this = 0;
+  *((_QWORD *)this + 2) = 0;
+}
+
+
+// Address: 0x27ce580 | Name: _ZN3RBX14UrlQueryParamsD2Ev
+void __fastcall RBX::UrlQueryParams::~UrlQueryParams(RBX::UrlQueryParams *this)
+{
+  if ( (*(_BYTE *)this & 1) != 0 )
+    operator delete(*((void **)this + 2));
+}
+
+
+// Address: 0x27cfb00 | Name: _GLOBAL__sub_I_URL.cpp
+void __cdecl GLOBAL__sub_I_URL_cpp()
+{
+  xmmword_2CE5480 = 0;
+  qword_2CE5490 = 0;
+  __cxa_atexit((void (*)(void *))&std::string::~string, &xmmword_2CE5480, &dso_handle);
+}
+
+
+// Address: 0x27d0950 | Name: _ZN13CookiesEngineC2ENSt3__112basic_stringIwNS0_11char_traitsIwEENS0_9allocatorIwEEEE
+void __fastcall CookiesEngine::CookiesEngine(CookiesEngine *this, std::wstring *p_path)
+{
+  *(_OWORD *)this = 0;
+  *((_QWORD *)this + 2) = 0;
+  *((_OWORD *)this + 2) = 0;
+  *((_QWORD *)this + 3) = (char *)this + 32;
+}
+
+
+// Address: 0x27d09a0 | Name: _ZN13CookiesEngine8GetValueENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEPiPb
+__int64 __fastcall CookiesEngine::GetValue(__int64 a1)
+{
+  *(_OWORD *)a1 = 0;
+  *(_QWORD *)(a1 + 16) = 0;
+  return a1;
+}
+
+
+// Address: 0x27d0de0 | Name: _ZN3RBX10SystemUtil14getNetworkTypeEv
+RBX::SystemUtil *__fastcall RBX::SystemUtil::getNetworkType(RBX::SystemUtil *this)
+{
+  *(_OWORD *)this = 0;
+  *((_QWORD *)this + 2) = 0;
+  return this;
+}
+
+
+// Address: 0x283e5e0 | Name: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE23__append_forward_unsafeIPKcEERS5_T_SA_
+std::string *__fastcall std::string::__append_forward_unsafe<char const*>(
+        std::string *this,
+        const char *__first,
+        const char *__last)
+{
+  unsigned __int64 v6; // rcx
+  unsigned __int64 v7; // r12
+  unsigned __int64 v8; // rsi
+  __int64 v9; // rax
+  unsigned __int64 v10; // r13
+  const char *v11; // rdx
+  unsigned __int64 v12; // rcx
+  _BYTE *v13; // rax
+  _BYTE *v14; // r8
+  char *v15; // r10
+  const char *v16; // rcx
+  const char *v17; // r9
+  unsigned __int64 v18; // r8
+  __int64 v19; // rdi
+  __int64 v20; // rsi
+  unsigned __int64 v21; // r8
+  __int64 v22; // rdx
+  __int64 v23; // rsi
+  __int64 v24; // rdi
+  __int128 v25; // xmm1
+  __int128 v26; // xmm1
+  __int128 v27; // xmm1
+  __int128 v28; // xmm1
+  __int64 v29; // rsi
+  __int64 v30; // rdx
+  __int128 v31; // xmm1
+  signed __int64 v32; // r15
+  __int64 v33; // rdx
+  char *v34; // rsi
+  unsigned __int64 v35; // rdx
+  __int64 v36; // rdx
+  __int64 v37; // rax
+  __int128 v38; // xmm1
+  __int128 v39; // xmm1
+  __int128 v40; // xmm1
+  __int128 v41; // xmm1
+  __int64 v42; // rdi
+  __int128 v43; // xmm1
+  signed __int64 v44; // r15
+  __int64 v45; // rax
+  unsigned __int64 v46; // r12
+  struct _Unwind_Exception *v48; // rax
+  struct _Unwind_Exception *v49; // rbx
+  __int128 v50; // [rsp+10h] [rbp-48h] BYREF
+  void *ptr; // [rsp+20h] [rbp-38h]
+
+  v6 = *(unsigned __int8 *)this;
+  if ( (v6 & 1) != 0 )
+  {
+    v9 = *(_QWORD *)this;
+    v7 = *((_QWORD *)this + 1);
+    v8 = (*(_QWORD *)this & 0xFFFFFFFFFFFFFFFELL) - 1;
+  }
+  else
+  {
+    v7 = v6 >> 1;
+    v8 = 22;
+    LOBYTE(v9) = *(_BYTE *)this;
+  }
+  v10 = __last - __first;
+  if ( __last == __first )
+    return this;
+  if ( (*(_BYTE *)this & 1) != 0 )
+  {
+    v12 = *((_QWORD *)this + 1);
+    v11 = (const char *)*((_QWORD *)this + 2);
+    if ( v11 > __first )
+      goto LABEL_15;
+  }
+  else
+  {
+    v11 = (char *)this + 1;
+    v12 = v6 >> 1;
+    if ( (char *)this + 1 > __first )
+    {
+LABEL_15:
+      if ( v8 - v7 < v10 )
+      {
+        std::string::__grow_by(this, v8, v7 + v10 - v8, v7, v7, 0, 0);
+        LOBYTE(v9) = *(_BYTE *)this;
+      }
+      if ( (v9 & 1) != 0 )
+        v15 = (char *)*((_QWORD *)this + 2);
+      else
+        v15 = (char *)this + 1;
+      v16 = &v15[v7];
+      if ( __first == __last )
+        goto LABEL_57;
+      v17 = &__last[v7 - (_QWORD)__first];
+      if ( v10 < 0x20 || v16 < __last && &v17[(_QWORD)v15] > __first )
+        goto LABEL_54;
+      v18 = v10 & 0xFFFFFFFFFFFFFFE0LL;
+      v19 = ((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3;
+      if ( (v10 & 0xFFFFFFFFFFFFFFE0LL) - 32 >= 0x60 )
+      {
+        v36 = (__int64)&v15[v7 + 112];
+        v37 = v19 - ((((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1);
+        v20 = 0;
+        do
+        {
+          v38 = *(_OWORD *)&__first[v20 + 16];
+          *(_OWORD *)&v15[v7 + v20] = *(_OWORD *)&__first[v20];
+          *(_OWORD *)(v36 + v20 - 96) = v38;
+          v39 = *(_OWORD *)&__first[v20 + 48];
+          *(_OWORD *)(v36 + v20 - 80) = *(_OWORD *)&__first[v20 + 32];
+          *(_OWORD *)(v36 + v20 - 64) = v39;
+          v40 = *(_OWORD *)&__first[v20 + 80];
+          *(_OWORD *)(v36 + v20 - 48) = *(_OWORD *)&__first[v20 + 64];
+          *(_OWORD *)(v36 + v20 - 32) = v40;
+          v41 = *(_OWORD *)&__first[v20 + 112];
+          *(_OWORD *)(v36 + v20 - 16) = *(_OWORD *)&__first[v20 + 96];
+          *(_OWORD *)(v36 + v20) = v41;
+          v20 += 128;
+          v37 += 4;
+        }
+        while ( v37 );
+        if ( (((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+          goto LABEL_52;
+      }
+      else
+      {
+        v20 = 0;
+        if ( (((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+        {
+LABEL_52:
+          if ( v10 == v18 )
+          {
+LABEL_56:
+            v16 = &v15[(_QWORD)v17];
+LABEL_57:
+            *v16 = 0;
+            v46 = v10 + v7;
+            if ( (*(_BYTE *)this & 1) != 0 )
+              *((_QWORD *)this + 1) = v46;
+            else
+              *(_BYTE *)this = 2 * v46;
+            return this;
+          }
+          v16 += v18;
+          __first += v18;
+LABEL_54:
+          v44 = __last - __first;
+          v45 = 0;
+          do
+          {
+            v16[v45] = __first[v45];
+            ++v45;
+          }
+          while ( v44 != v45 );
+          goto LABEL_56;
+        }
+      }
+      v42 = -v19;
+      do
+      {
+        v43 = *(_OWORD *)&__first[v20 + 16];
+        *(_OWORD *)&v15[v7 + v20] = *(_OWORD *)&__first[v20];
+        *(_OWORD *)&v15[v7 + 16 + v20] = v43;
+        v20 += 32;
+        ++v42;
+      }
+      while ( v42 );
+      goto LABEL_52;
+    }
+  }
+  if ( &v11[v12] <= __first )
+    goto LABEL_15;
+  v50 = 0;
+  ptr = 0;
+  if ( v10 >= 0xFFFFFFFFFFFFFFF0LL )
+  {
+    std::__basic_string_common<true>::__throw_length_error(&v50);
+    v49 = v48;
+    if ( (v50 & 1) != 0 )
+      operator delete(ptr);
+    _Unwind_Resume(v49);
+  }
+  if ( v10 <= 0x16 )
+  {
+    LOBYTE(v50) = 2 * v10;
+    v13 = (char *)&v50 + 1;
+    if ( __first == __last )
+      goto LABEL_42;
+LABEL_13:
+    if ( v10 < 0x20 )
+    {
+      v14 = v13;
+      goto LABEL_39;
+    }
+    v21 = v10 & 0xFFFFFFFFFFFFFFE0LL;
+    v22 = ((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3;
+    if ( (v10 & 0xFFFFFFFFFFFFFFE0LL) - 32 >= 0x60 )
+    {
+      v24 = v22 - ((((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1);
+      v23 = 0;
+      do
+      {
+        v25 = *(_OWORD *)&__first[v23 + 16];
+        *(_OWORD *)&v13[v23] = *(_OWORD *)&__first[v23];
+        *(_OWORD *)&v13[v23 + 16] = v25;
+        v26 = *(_OWORD *)&__first[v23 + 48];
+        *(_OWORD *)&v13[v23 + 32] = *(_OWORD *)&__first[v23 + 32];
+        *(_OWORD *)&v13[v23 + 48] = v26;
+        v27 = *(_OWORD *)&__first[v23 + 80];
+        *(_OWORD *)&v13[v23 + 64] = *(_OWORD *)&__first[v23 + 64];
+        *(_OWORD *)&v13[v23 + 80] = v27;
+        v28 = *(_OWORD *)&__first[v23 + 112];
+        *(_OWORD *)&v13[v23 + 96] = *(_OWORD *)&__first[v23 + 96];
+        *(_OWORD *)&v13[v23 + 112] = v28;
+        v23 += 128;
+        v24 += 4;
+      }
+      while ( v24 );
+      if ( (((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+        goto LABEL_37;
+    }
+    else
+    {
+      v23 = 0;
+      if ( (((unsigned __int8)(((v10 & 0xFFFFFFFFFFFFFFE0LL) - 32) >> 5) + 1) & 3) == 0 )
+      {
+LABEL_37:
+        if ( v10 == v21 )
+        {
+LABEL_41:
+          v13 += v10;
+          goto LABEL_42;
+        }
+        __first += v21;
+        v14 = &v13[v21];
+LABEL_39:
+        v32 = __last - __first;
+        v33 = 0;
+        do
+        {
+          v14[v33] = __first[v33];
+          ++v33;
+        }
+        while ( v32 != v33 );
+        goto LABEL_41;
+      }
+    }
+    v29 = v23 + 16;
+    v30 = -v22;
+    do
+    {
+      v31 = *(_OWORD *)&__first[v29];
+      *(_OWORD *)&v13[v29 - 16] = *(_OWORD *)&__first[v29 - 16];
+      *(_OWORD *)&v13[v29] = v31;
+      v29 += 32;
+      ++v30;
+    }
+    while ( v30 );
+    goto LABEL_37;
+  }
+  v13 = operator new((v10 + 16) & 0xFFFFFFFFFFFFFFF0LL);
+  ptr = v13;
+  *(_QWORD *)&v50 = (v10 + 16) & 0xFFFFFFFFFFFFFFF0LL | 1;
+  *((_QWORD *)&v50 + 1) = __last - __first;
+  if ( __first != __last )
+    goto LABEL_13;
+LABEL_42:
+  *v13 = 0;
+  if ( (v50 & 1) != 0 )
+  {
+    v34 = (char *)ptr;
+    v35 = *((_QWORD *)&v50 + 1);
+  }
+  else
+  {
+    v35 = (unsigned __int64)(unsigned __int8)v50 >> 1;
+    v34 = (char *)&v50 + 1;
+  }
+  std::string::append(this, v34, v35);
+  if ( (v50 & 1) != 0 )
+    operator delete(ptr);
+  return this;
+}
+
+
+// Address: 0x283f820 | Name: _ZNK5boost10filesystem4path3endEv
+boost::filesystem::path *__fastcall boost::filesystem::path::end(boost::filesystem::path *this, unsigned __int8 *a2)
+{
+  unsigned __int64 v2; // rax
+  unsigned __int64 v3; // rax
+
+  *(_OWORD *)this = 0;
+  *((_QWORD *)this + 2) = 0;
+  *((_QWORD *)this + 3) = a2;
+  v2 = *a2;
+  if ( (v2 & 1) != 0 )
+    v3 = *((_QWORD *)a2 + 1);
+  else
+    v3 = v2 >> 1;
+  *((_QWORD *)this + 4) = v3;
+  return this;
+}
+
+
+// Address: 0x2841f20 | Name: _ZN5boost10filesystem4path8iteratorD2Ev
+void __fastcall boost::filesystem::path::iterator::~iterator(boost::filesystem::path::iterator *this)
+{
+  if ( (*(_BYTE *)this & 1) != 0 )
+    operator delete(*((void **)this + 2));
+}
+
+

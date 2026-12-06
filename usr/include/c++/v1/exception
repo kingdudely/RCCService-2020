@@ -1,0 +1,98 @@
+// Address: 0x25531b0 | Name: _ZSt18make_exception_ptrIN7signalr13hub_exceptionEESt13exception_ptrT_
+void __fastcall __noreturn std::make_exception_ptr<signalr::hub_exception>(__int64 a1, const web::json::value_0 *a2)
+{
+  web::json::value_0 *exception; // r12
+
+  exception = (web::json::value_0 *)__cxa_allocate_exception(0x18u);
+  std::runtime_error::runtime_error((std::runtime_error *)exception, (const std::runtime_error *)a2);
+  exception->m_value.__ptr_.__value_ = (web::json::details::_Value *)off_29BA088;
+  web::json::value::value(exception + 2, a2 + 2);
+  __cxa_throw(
+    exception,
+    (struct type_info *)&`typeinfo for'signalr::hub_exception,
+    (void (*)(void *))signalr::hub_exception::~hub_exception);
+}
+
+
+// Address: 0x2553290 | Name: _ZSt18make_exception_ptrIN7signalr17signalr_exceptionEESt13exception_ptrT_
+void __fastcall __noreturn std::make_exception_ptr<signalr::signalr_exception>(
+        __int64 a1,
+        const std::runtime_error *a2)
+{
+  std::runtime_error *exception; // rbx
+
+  exception = (std::runtime_error *)__cxa_allocate_exception(0x10u);
+  std::runtime_error::runtime_error(exception, a2);
+  *(_QWORD *)exception = off_29B99E0;
+  __cxa_throw(
+    exception,
+    (struct type_info *)&`typeinfo for'signalr::signalr_exception,
+    (void (*)(void *))&std::runtime_error::~runtime_error);
+}
+
+
+// Address: 0x25e45e0 | Name: _ZSt18make_exception_ptrIN3web10websockets6client19websocket_exceptionEESt13exception_ptrT_
+void __fastcall __noreturn std::make_exception_ptr<web::websockets::client::websocket_exception>(
+        __int64 a1,
+        __int64 a2)
+{
+  char *exception; // r12
+
+  exception = (char *)__cxa_allocate_exception(0x30u);
+  *(_QWORD *)exception = off_29C1F08;
+  *(_OWORD *)(exception + 8) = *(_OWORD *)(a2 + 8);
+  std::string::basic_string(exception + 24, a2 + 24);
+  __cxa_throw(
+    exception,
+    (struct type_info *)&`typeinfo for'web::websockets::client::websocket_exception,
+    (void (*)(void *))web::websockets::client::websocket_exception::~websocket_exception);
+}
+
+
+// Address: 0x26821e0 | Name: _ZSt18make_exception_ptrISt13runtime_errorESt13exception_ptrT_
+void __fastcall __noreturn std::make_exception_ptr<std::runtime_error>(__int64 a1, const std::runtime_error *a2)
+{
+  std::runtime_error *exception; // rbx
+
+  exception = (std::runtime_error *)__cxa_allocate_exception(0x10u);
+  std::runtime_error::runtime_error(exception, a2);
+  __cxa_throw(
+    exception,
+    (struct type_info *)&`typeinfo for'std::runtime_error,
+    (void (*)(void *))&std::runtime_error::~runtime_error);
+}
+
+
+// Address: 0x2695700 | Name: _ZSt18make_exception_ptrIN3web4http14http_exceptionEESt13exception_ptrT_
+void __fastcall __noreturn std::make_exception_ptr<web::http::http_exception>(__int64 a1, __int64 a2)
+{
+  char *exception; // r12
+
+  exception = (char *)__cxa_allocate_exception(0x30u);
+  *(_QWORD *)exception = off_29BFAC8;
+  *(_OWORD *)(exception + 8) = *(_OWORD *)(a2 + 8);
+  std::string::basic_string(exception + 24, a2 + 24);
+  __cxa_throw(
+    exception,
+    (struct type_info *)&`typeinfo for'web::http::http_exception,
+    (void (*)(void *))web::http::http_exception::~http_exception);
+}
+
+
+// Address: 0x26cd870 | Name: _ZSt18make_exception_ptrIN3web4http6oauth112experimental16oauth1_exceptionEESt13exception_ptrT_
+void __fastcall __noreturn std::make_exception_ptr<web::http::oauth1::experimental::oauth1_exception>(
+        __int64 a1,
+        __int64 a2)
+{
+  _QWORD *exception; // r12
+
+  exception = __cxa_allocate_exception(0x20u);
+  *exception = off_29C7DC8;
+  std::string::basic_string(exception + 1, a2 + 8);
+  __cxa_throw(
+    exception,
+    (struct type_info *)&`typeinfo for'web::http::oauth1::experimental::oauth1_exception,
+    (void (*)(void *))web::http::oauth1::experimental::oauth1_exception::~oauth1_exception);
+}
+
+

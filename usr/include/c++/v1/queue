@@ -1,0 +1,698 @@
+// Address: 0xe92c30 | Name: _ZNSt3__15queueIPN6RakNet6PacketENS_5dequeIS3_NS_9allocatorIS3_EEEEED2Ev
+void __fastcall std::queue<RakNet::Packet *>::~queue(std::queue<RakNet::Packet *> *this)
+{
+  std::__split_buffer<RakNet::Packet **>::pointer begin; // rbx
+  std::__split_buffer<RakNet::Packet **>::pointer end; // r15
+  RakNet::Packet ***v4; // rsi
+  std::__deque_base<RakNet::Packet *>::size_type v5; // rdi
+  std::__compressed_pair<unsigned long> *p_size; // r8
+  unsigned __int64 v7; // rax
+  std::__deque_base<RakNet::Packet *>::size_type v8; // rax
+  std::__split_buffer<RakNet::Packet **>::pointer v9; // rcx
+  std::__split_buffer<RakNet::Packet **>::pointer v10; // rax
+
+  begin = this->c.__map_.__begin_;
+  end = this->c.__map_.__end_;
+  if ( end == begin )
+  {
+    p_size = &this->c.__size_;
+  }
+  else
+  {
+    v4 = &begin[this->c.__start_ >> 9];
+    v5 = (std::__deque_base<RakNet::Packet *>::size_type)&(*v4)[this->c.__start_ & 0x1FF];
+    p_size = &this->c.__size_;
+    while ( &begin[(this->c.__size_.__value_ + this->c.__start_) >> 9][(LODWORD(this->c.__size_.__value_)
+                                                                      + LODWORD(this->c.__start_))
+                                                                     & 0x1FF] != (RakNet::Packet **)v5 )
+    {
+      v5 += 8LL;
+      if ( v5 - (_QWORD)*v4 == 4096 )
+      {
+        v5 = (std::__deque_base<RakNet::Packet *>::size_type)v4[1];
+        ++v4;
+      }
+    }
+  }
+  p_size->__value_ = 0;
+  v7 = end - begin;
+  if ( v7 >= 3 )
+  {
+    do
+    {
+      operator delete(*begin);
+      end = this->c.__map_.__end_;
+      begin = this->c.__map_.__begin_ + 1;
+      this->c.__map_.__begin_ = begin;
+      v7 = end - begin;
+    }
+    while ( v7 > 2 );
+  }
+  if ( v7 == 1 )
+  {
+    v8 = 256;
+    goto LABEL_13;
+  }
+  if ( v7 == 2 )
+  {
+    v8 = 512;
+LABEL_13:
+    this->c.__start_ = v8;
+  }
+  if ( begin != end )
+  {
+    do
+      operator delete(*begin++);
+    while ( end != begin );
+    v9 = this->c.__map_.__begin_;
+    v10 = this->c.__map_.__end_;
+    if ( v10 != v9 )
+      this->c.__map_.__end_ = (std::__split_buffer<RakNet::Packet **>::pointer)((char *)v10
+                                                                              + (~((char *)(v10 - 1) - (char *)v9)
+                                                                               & 0xFFFFFFFFFFFFFFF8LL));
+  }
+  if ( this->c.__map_.__first_ )
+    operator delete(this->c.__map_.__first_);
+}
+
+
+// Address: 0xed04d0 | Name: _ZNSt3__15queueIN3rbx14implementation27timestamped_safe_queue_itemIN3RBX7Network8PropSync6detail11PropertyKeyEEENS_5dequeIS9_NS_9allocatorIS9_EEEEED2Ev
+void __fastcall std::queue<rbx::implementation::timestamped_safe_queue_item<RBX::Network::PropSync::detail::PropertyKey>>::~queue(
+        std::queue<rbx::implementation::timestamped_safe_queue_item<RBX::Network::PropSync::detail::PropertyKey>> *this)
+{
+  std::__split_buffer<rbx::implementation::timestamped_safe_queue_item<RBX::Network::PropSync::detail::PropertyKey> *,std::allocator<rbx::implementation::timestamped_safe_queue_item<RBX::Network::PropSync::detail::PropertyKey> *> >::pointer begin; // rbx
+  std::__split_buffer<rbx::implementation::timestamped_safe_queue_item<RBX::Network::PropSync::detail::PropertyKey> *,std::allocator<rbx::implementation::timestamped_safe_queue_item<RBX::Network::PropSync::detail::PropertyKey> *> >::pointer end; // r15
+  std::__deque_base<rbx::implementation::timestamped_safe_queue_item<RBX::Network::PropSync::detail::PropertyKey>>::size_type start; // r9
+  rbx::implementation::timestamped_safe_queue_item<RBX::Network::PropSync::detail::PropertyKey> **v5; // rdi
+  unsigned __int64 v6; // rcx
+  std::__compressed_pair<unsigned long> *p_size; // r8
+  unsigned __int64 v8; // rsi
+  std::__deque_base<rbx::implementation::timestamped_safe_queue_item<RBX::Network::PropSync::detail::PropertyKey>>::size_type v9; // rax
+  std::__split_buffer<rbx::implementation::timestamped_safe_queue_item<RBX::Network::PropSync::detail::PropertyKey> *,std::allocator<rbx::implementation::timestamped_safe_queue_item<RBX::Network::PropSync::detail::PropertyKey> *> >::pointer v10; // rcx
+  std::__split_buffer<rbx::implementation::timestamped_safe_queue_item<RBX::Network::PropSync::detail::PropertyKey> *,std::allocator<rbx::implementation::timestamped_safe_queue_item<RBX::Network::PropSync::detail::PropertyKey> *> >::pointer v11; // rax
+
+  begin = this->c.__map_.__begin_;
+  end = this->c.__map_.__end_;
+  start = this->c.__start_;
+  if ( end == begin )
+  {
+    p_size = &this->c.__size_;
+  }
+  else
+  {
+    v5 = &begin[start / 0xAA];
+    v6 = (unsigned __int64)&(*v5)[start % 0xAA];
+    p_size = &this->c.__size_;
+    while ( &begin[(this->c.__size_.__value_ + start) / 0xAA][(this->c.__size_.__value_ + start) % 0xAA] != (rbx::implementation::timestamped_safe_queue_item<RBX::Network::PropSync::detail::PropertyKey> *)v6 )
+    {
+      v6 += 24LL;
+      if ( v6 - (_QWORD)*v5 == 4080 )
+      {
+        v6 = (unsigned __int64)v5[1];
+        ++v5;
+      }
+    }
+  }
+  p_size->__value_ = 0;
+  v8 = end - begin;
+  if ( v8 >= 3 )
+  {
+    do
+    {
+      operator delete(*begin);
+      end = this->c.__map_.__end_;
+      begin = this->c.__map_.__begin_ + 1;
+      this->c.__map_.__begin_ = begin;
+      v8 = end - begin;
+    }
+    while ( v8 > 2 );
+  }
+  if ( v8 == 1 )
+  {
+    v9 = 85;
+    goto LABEL_13;
+  }
+  if ( v8 == 2 )
+  {
+    v9 = 170;
+LABEL_13:
+    this->c.__start_ = v9;
+  }
+  if ( begin != end )
+  {
+    do
+      operator delete(*begin++);
+    while ( end != begin );
+    v10 = this->c.__map_.__begin_;
+    v11 = this->c.__map_.__end_;
+    if ( v11 != v10 )
+      this->c.__map_.__end_ = (std::__split_buffer<rbx::implementation::timestamped_safe_queue_item<RBX::Network::PropSync::detail::PropertyKey> *,std::allocator<rbx::implementation::timestamped_safe_queue_item<RBX::Network::PropSync::detail::PropertyKey> *> >::pointer)((char *)v11 + (~((char *)(v11 - 1) - (char *)v10) & 0xFFFFFFFFFFFFFFF8LL));
+  }
+  if ( this->c.__map_.__first_ )
+    operator delete(this->c.__map_.__first_);
+}
+
+
+// Address: 0xed0630 | Name: _ZNSt3__15queueIN3rbx14implementation27timestamped_safe_queue_itemIPKN3RBX7Network4Sync12AttributeKeyEEENS_5dequeISA_NS_9allocatorISA_EEEEED2Ev
+void __fastcall std::queue<rbx::implementation::timestamped_safe_queue_item<RBX::Network::Sync::AttributeKey const*>>::~queue(
+        std::queue<rbx::implementation::timestamped_safe_queue_item<const RBX::Network::Sync::AttributeKey *>> *this)
+{
+  std::__split_buffer<rbx::implementation::timestamped_safe_queue_item<const RBX::Network::Sync::AttributeKey *> *,std::allocator<rbx::implementation::timestamped_safe_queue_item<const RBX::Network::Sync::AttributeKey *> *> >::pointer begin; // rbx
+  std::__split_buffer<rbx::implementation::timestamped_safe_queue_item<const RBX::Network::Sync::AttributeKey *> *,std::allocator<rbx::implementation::timestamped_safe_queue_item<const RBX::Network::Sync::AttributeKey *> *> >::pointer end; // r15
+  std::__deque_base<rbx::implementation::timestamped_safe_queue_item<const RBX::Network::Sync::AttributeKey *>>::size_type start; // rcx
+  rbx::implementation::timestamped_safe_queue_item<const RBX::Network::Sync::AttributeKey *> **v5; // rdx
+  __int64 v6; // rsi
+  std::__compressed_pair<unsigned long> *p_size; // r8
+  __int64 v8; // rdi
+  unsigned __int64 v9; // rax
+  std::__deque_base<rbx::implementation::timestamped_safe_queue_item<const RBX::Network::Sync::AttributeKey *>>::size_type v10; // rax
+  std::__split_buffer<rbx::implementation::timestamped_safe_queue_item<const RBX::Network::Sync::AttributeKey *> *,std::allocator<rbx::implementation::timestamped_safe_queue_item<const RBX::Network::Sync::AttributeKey *> *> >::pointer v11; // rcx
+  std::__split_buffer<rbx::implementation::timestamped_safe_queue_item<const RBX::Network::Sync::AttributeKey *> *,std::allocator<rbx::implementation::timestamped_safe_queue_item<const RBX::Network::Sync::AttributeKey *> *> >::pointer v12; // rax
+
+  begin = this->c.__map_.__begin_;
+  end = this->c.__map_.__end_;
+  if ( end == begin )
+  {
+    p_size = &this->c.__size_;
+  }
+  else
+  {
+    start = this->c.__start_;
+    v5 = &begin[start >> 8];
+    v6 = (__int64)&(*v5)[(unsigned __int8)start];
+    p_size = &this->c.__size_;
+    v8 = (__int64)&begin[(this->c.__size_.__value_ + start) >> 8][(unsigned __int8)(LOBYTE(this->c.__size_.__value_)
+                                                                                  + start)];
+    while ( v8 != v6 )
+    {
+      v6 += 16;
+      if ( v6 - (_QWORD)*v5 == 4096 )
+      {
+        v6 = (__int64)v5[1];
+        ++v5;
+      }
+    }
+  }
+  p_size->__value_ = 0;
+  v9 = end - begin;
+  if ( v9 >= 3 )
+  {
+    do
+    {
+      operator delete(*begin);
+      end = this->c.__map_.__end_;
+      begin = this->c.__map_.__begin_ + 1;
+      this->c.__map_.__begin_ = begin;
+      v9 = end - begin;
+    }
+    while ( v9 > 2 );
+  }
+  if ( v9 == 1 )
+  {
+    v10 = 128;
+    goto LABEL_13;
+  }
+  if ( v9 == 2 )
+  {
+    v10 = 256;
+LABEL_13:
+    this->c.__start_ = v10;
+  }
+  if ( begin != end )
+  {
+    do
+      operator delete(*begin++);
+    while ( end != begin );
+    v11 = this->c.__map_.__begin_;
+    v12 = this->c.__map_.__end_;
+    if ( v12 != v11 )
+      this->c.__map_.__end_ = (std::__split_buffer<rbx::implementation::timestamped_safe_queue_item<const RBX::Network::Sync::AttributeKey *> *,std::allocator<rbx::implementation::timestamped_safe_queue_item<const RBX::Network::Sync::AttributeKey *> *> >::pointer)((char *)v12 + (~((char *)(v12 - 1) - (char *)v11) & 0xFFFFFFFFFFFFFFF8LL));
+  }
+  if ( this->c.__map_.__first_ )
+    operator delete(this->c.__map_.__first_);
+}
+
+
+// Address: 0xf77650 | Name: _ZNSt3__15queueIN3rbx14implementation27timestamped_safe_queue_itemIPN6RakNet6PacketEEENS_5dequeIS7_NS_9allocatorIS7_EEEEED2Ev
+void __fastcall std::queue<rbx::implementation::timestamped_safe_queue_item<RakNet::Packet *>>::~queue(
+        std::queue<rbx::implementation::timestamped_safe_queue_item<RakNet::Packet *>> *this)
+{
+  std::__split_buffer<rbx::implementation::timestamped_safe_queue_item<RakNet::Packet *> *,std::allocator<rbx::implementation::timestamped_safe_queue_item<RakNet::Packet *> *> >::pointer begin; // rbx
+  std::__split_buffer<rbx::implementation::timestamped_safe_queue_item<RakNet::Packet *> *,std::allocator<rbx::implementation::timestamped_safe_queue_item<RakNet::Packet *> *> >::pointer end; // r15
+  std::__deque_base<rbx::implementation::timestamped_safe_queue_item<RakNet::Packet *>>::size_type start; // rcx
+  rbx::implementation::timestamped_safe_queue_item<RakNet::Packet *> **v5; // rdx
+  __int64 v6; // rsi
+  std::__compressed_pair<unsigned long> *p_size; // r8
+  __int64 v8; // rdi
+  unsigned __int64 v9; // rax
+  std::__deque_base<rbx::implementation::timestamped_safe_queue_item<RakNet::Packet *>>::size_type v10; // rax
+  std::__split_buffer<rbx::implementation::timestamped_safe_queue_item<RakNet::Packet *> *,std::allocator<rbx::implementation::timestamped_safe_queue_item<RakNet::Packet *> *> >::pointer v11; // rcx
+  std::__split_buffer<rbx::implementation::timestamped_safe_queue_item<RakNet::Packet *> *,std::allocator<rbx::implementation::timestamped_safe_queue_item<RakNet::Packet *> *> >::pointer v12; // rax
+
+  begin = this->c.__map_.__begin_;
+  end = this->c.__map_.__end_;
+  if ( end == begin )
+  {
+    p_size = &this->c.__size_;
+  }
+  else
+  {
+    start = this->c.__start_;
+    v5 = &begin[start >> 8];
+    v6 = (__int64)&(*v5)[(unsigned __int8)start];
+    p_size = &this->c.__size_;
+    v8 = (__int64)&begin[(this->c.__size_.__value_ + start) >> 8][(unsigned __int8)(LOBYTE(this->c.__size_.__value_)
+                                                                                  + start)];
+    while ( v8 != v6 )
+    {
+      v6 += 16;
+      if ( v6 - (_QWORD)*v5 == 4096 )
+      {
+        v6 = (__int64)v5[1];
+        ++v5;
+      }
+    }
+  }
+  p_size->__value_ = 0;
+  v9 = end - begin;
+  if ( v9 >= 3 )
+  {
+    do
+    {
+      operator delete(*begin);
+      end = this->c.__map_.__end_;
+      begin = this->c.__map_.__begin_ + 1;
+      this->c.__map_.__begin_ = begin;
+      v9 = end - begin;
+    }
+    while ( v9 > 2 );
+  }
+  if ( v9 == 1 )
+  {
+    v10 = 128;
+    goto LABEL_13;
+  }
+  if ( v9 == 2 )
+  {
+    v10 = 256;
+LABEL_13:
+    this->c.__start_ = v10;
+  }
+  if ( begin != end )
+  {
+    do
+      operator delete(*begin++);
+    while ( end != begin );
+    v11 = this->c.__map_.__begin_;
+    v12 = this->c.__map_.__end_;
+    if ( v12 != v11 )
+      this->c.__map_.__end_ = (std::__split_buffer<rbx::implementation::timestamped_safe_queue_item<RakNet::Packet *> *,std::allocator<rbx::implementation::timestamped_safe_queue_item<RakNet::Packet *> *> >::pointer)((char *)v12 + (~((char *)(v12 - 1) - (char *)v11) & 0xFFFFFFFFFFFFFFF8LL));
+  }
+  if ( this->c.__map_.__first_ )
+    operator delete(this->c.__map_.__first_);
+}
+
+
+// Address: 0x102f770 | Name: _ZNSt3__15queueIN3RBX8Security7AslrPmc8HashPairENS_5dequeIS4_NS_9allocatorIS4_EEEEED2Ev
+void __fastcall std::queue<RBX::Security::AslrPmc::HashPair>::~queue(
+        std::queue<RBX::Security::AslrPmc::HashPair> *this)
+{
+  std::__split_buffer<RBX::Security::AslrPmc::HashPair *>::pointer begin; // rbx
+  std::__split_buffer<RBX::Security::AslrPmc::HashPair *>::pointer end; // r15
+  std::__deque_base<RBX::Security::AslrPmc::HashPair>::size_type start; // r9
+  RBX::Security::AslrPmc::HashPair **v5; // rdi
+  unsigned __int64 v6; // rcx
+  std::__compressed_pair<unsigned long> *p_size; // r8
+  unsigned __int64 v8; // rsi
+  std::__deque_base<RBX::Security::AslrPmc::HashPair>::size_type v9; // rax
+  std::__split_buffer<RBX::Security::AslrPmc::HashPair *>::pointer v10; // rcx
+  std::__split_buffer<RBX::Security::AslrPmc::HashPair *>::pointer v11; // rax
+
+  begin = this->c.__map_.__begin_;
+  end = this->c.__map_.__end_;
+  start = this->c.__start_;
+  if ( end == begin )
+  {
+    p_size = &this->c.__size_;
+  }
+  else
+  {
+    v5 = &begin[start / 0xAA];
+    v6 = (unsigned __int64)&(*v5)[start % 0xAA];
+    p_size = &this->c.__size_;
+    while ( &begin[(this->c.__size_.__value_ + start) / 0xAA][(this->c.__size_.__value_ + start) % 0xAA] != (RBX::Security::AslrPmc::HashPair *)v6 )
+    {
+      v6 += 24LL;
+      if ( v6 - (_QWORD)*v5 == 4080 )
+      {
+        v6 = (unsigned __int64)v5[1];
+        ++v5;
+      }
+    }
+  }
+  p_size->__value_ = 0;
+  v8 = end - begin;
+  if ( v8 >= 3 )
+  {
+    do
+    {
+      operator delete(*begin);
+      end = this->c.__map_.__end_;
+      begin = this->c.__map_.__begin_ + 1;
+      this->c.__map_.__begin_ = begin;
+      v8 = end - begin;
+    }
+    while ( v8 > 2 );
+  }
+  if ( v8 == 1 )
+  {
+    v9 = 85;
+    goto LABEL_13;
+  }
+  if ( v8 == 2 )
+  {
+    v9 = 170;
+LABEL_13:
+    this->c.__start_ = v9;
+  }
+  if ( begin != end )
+  {
+    do
+      operator delete(*begin++);
+    while ( end != begin );
+    v10 = this->c.__map_.__begin_;
+    v11 = this->c.__map_.__end_;
+    if ( v11 != v10 )
+      this->c.__map_.__end_ = (std::__split_buffer<RBX::Security::AslrPmc::HashPair *>::pointer)((char *)v11
+                                                                                               + (~((char *)(v11 - 1)
+                                                                                                  - (char *)v10)
+                                                                                                & 0xFFFFFFFFFFFFFFF8LL));
+  }
+  if ( this->c.__map_.__first_ )
+    operator delete(this->c.__map_.__first_);
+}
+
+
+// Address: 0x1213850 | Name: _ZNSt3__15queueIN3RBX14AsyncHttpQueue14AsyncRetryTaskENS_5dequeIS3_NS_9allocatorIS3_EEEEED2Ev
+void __fastcall std::queue<RBX::AsyncHttpQueue::AsyncRetryTask>::~queue(
+        std::queue<RBX::AsyncHttpQueue::AsyncRetryTask> *this)
+{
+  void **begin; // rbx
+  std::__split_buffer<RBX::AsyncHttpQueue::AsyncRetryTask *>::pointer end; // r15
+  std::__split_buffer<RBX::AsyncHttpQueue::AsyncRetryTask *>::pointer v4; // rcx
+  std::__split_buffer<RBX::AsyncHttpQueue::AsyncRetryTask *>::pointer v5; // rax
+  std::__split_buffer<RBX::AsyncHttpQueue::AsyncRetryTask *>::pointer first; // rdi
+
+  std::__deque_base<RBX::AsyncHttpQueue::AsyncRetryTask>::clear(&this->c);
+  begin = (void **)this->c.__map_.__begin_;
+  end = this->c.__map_.__end_;
+  if ( begin != (void **)end )
+  {
+    do
+      operator delete(*begin++);
+    while ( end != (std::__split_buffer<RBX::AsyncHttpQueue::AsyncRetryTask *>::pointer)begin );
+    v4 = this->c.__map_.__begin_;
+    v5 = this->c.__map_.__end_;
+    if ( v5 != v4 )
+      this->c.__map_.__end_ = (std::__split_buffer<RBX::AsyncHttpQueue::AsyncRetryTask *>::pointer)((char *)v5
+                                                                                                  + (~((char *)(v5 - 1) - (char *)v4) & 0xFFFFFFFFFFFFFFF8LL));
+  }
+  first = this->c.__map_.__first_;
+  if ( this->c.__map_.__first_ )
+    operator delete(first);
+}
+
+
+// Address: 0x128fe40 | Name: _ZNSt3__15queueINS_4pairIN3RBX13HttpErrorCodeEPNS2_11HttpRequestEEENS_5dequeIS6_NS_9allocatorIS6_EEEEED2Ev
+void __fastcall std::queue<std::pair<RBX::HttpErrorCode,RBX::HttpRequest *>>::~queue(
+        std::queue<std::pair<RBX::HttpErrorCode,RBX::HttpRequest *>> *this)
+{
+  std::__split_buffer<std::pair<RBX::HttpErrorCode,RBX::HttpRequest *> *,std::allocator<std::pair<RBX::HttpErrorCode,RBX::HttpRequest *> *> >::pointer begin; // rbx
+  std::__split_buffer<std::pair<RBX::HttpErrorCode,RBX::HttpRequest *> *,std::allocator<std::pair<RBX::HttpErrorCode,RBX::HttpRequest *> *> >::pointer end; // r15
+  std::__deque_base<std::pair<RBX::HttpErrorCode,RBX::HttpRequest *>>::size_type start; // rcx
+  std::pair<RBX::HttpErrorCode,RBX::HttpRequest *> **v5; // rdx
+  __int64 v6; // rsi
+  std::__compressed_pair<unsigned long> *p_size; // r8
+  __int64 v8; // rdi
+  unsigned __int64 v9; // rax
+  std::__deque_base<std::pair<RBX::HttpErrorCode,RBX::HttpRequest *>>::size_type v10; // rax
+  std::__split_buffer<std::pair<RBX::HttpErrorCode,RBX::HttpRequest *> *,std::allocator<std::pair<RBX::HttpErrorCode,RBX::HttpRequest *> *> >::pointer v11; // rcx
+  std::__split_buffer<std::pair<RBX::HttpErrorCode,RBX::HttpRequest *> *,std::allocator<std::pair<RBX::HttpErrorCode,RBX::HttpRequest *> *> >::pointer v12; // rax
+
+  begin = this->c.__map_.__begin_;
+  end = this->c.__map_.__end_;
+  if ( end == begin )
+  {
+    p_size = &this->c.__size_;
+  }
+  else
+  {
+    start = this->c.__start_;
+    v5 = &begin[start >> 8];
+    v6 = (__int64)&(*v5)[(unsigned __int8)start];
+    p_size = &this->c.__size_;
+    v8 = (__int64)&begin[(this->c.__size_.__value_ + start) >> 8][(unsigned __int8)(LOBYTE(this->c.__size_.__value_)
+                                                                                  + start)];
+    while ( v8 != v6 )
+    {
+      v6 += 16;
+      if ( v6 - (_QWORD)*v5 == 4096 )
+      {
+        v6 = (__int64)v5[1];
+        ++v5;
+      }
+    }
+  }
+  p_size->__value_ = 0;
+  v9 = end - begin;
+  if ( v9 >= 3 )
+  {
+    do
+    {
+      operator delete(*begin);
+      end = this->c.__map_.__end_;
+      begin = this->c.__map_.__begin_ + 1;
+      this->c.__map_.__begin_ = begin;
+      v9 = end - begin;
+    }
+    while ( v9 > 2 );
+  }
+  if ( v9 == 1 )
+  {
+    v10 = 128;
+    goto LABEL_13;
+  }
+  if ( v9 == 2 )
+  {
+    v10 = 256;
+LABEL_13:
+    this->c.__start_ = v10;
+  }
+  if ( begin != end )
+  {
+    do
+      operator delete(*begin++);
+    while ( end != begin );
+    v11 = this->c.__map_.__begin_;
+    v12 = this->c.__map_.__end_;
+    if ( v12 != v11 )
+      this->c.__map_.__end_ = (std::__split_buffer<std::pair<RBX::HttpErrorCode,RBX::HttpRequest *> *,std::allocator<std::pair<RBX::HttpErrorCode,RBX::HttpRequest *> *> >::pointer)((char *)v12 + (~((char *)(v12 - 1) - (char *)v11) & 0xFFFFFFFFFFFFFFF8LL));
+  }
+  if ( this->c.__map_.__first_ )
+    operator delete(this->c.__map_.__first_);
+}
+
+
+// Address: 0x1297910 | Name: _ZNSt3__15queueIdNS_5dequeIdNS_9allocatorIdEEEEED2Ev
+void __fastcall std::queue<double>::~queue(std::queue<double> *this)
+{
+  std::__split_buffer<double *>::pointer begin; // rbx
+  std::__split_buffer<double *>::pointer end; // r15
+  double **v4; // rsi
+  std::__deque_base<double>::size_type v5; // rdi
+  std::__compressed_pair<unsigned long> *p_size; // r8
+  unsigned __int64 v7; // rax
+  std::__deque_base<double>::size_type v8; // rax
+  std::__split_buffer<double *>::pointer v9; // rcx
+  std::__split_buffer<double *>::pointer v10; // rax
+
+  begin = this->c.__map_.__begin_;
+  end = this->c.__map_.__end_;
+  if ( end == begin )
+  {
+    p_size = &this->c.__size_;
+  }
+  else
+  {
+    v4 = &begin[this->c.__start_ >> 9];
+    v5 = (std::__deque_base<double>::size_type)&(*v4)[this->c.__start_ & 0x1FF];
+    p_size = &this->c.__size_;
+    while ( &begin[(this->c.__size_.__value_ + this->c.__start_) >> 9][(LODWORD(this->c.__size_.__value_)
+                                                                      + LODWORD(this->c.__start_))
+                                                                     & 0x1FF] != (double *)v5 )
+    {
+      v5 += 8LL;
+      if ( v5 - (_QWORD)*v4 == 4096 )
+      {
+        v5 = (std::__deque_base<double>::size_type)v4[1];
+        ++v4;
+      }
+    }
+  }
+  p_size->__value_ = 0;
+  v7 = end - begin;
+  if ( v7 >= 3 )
+  {
+    do
+    {
+      operator delete(*begin);
+      end = this->c.__map_.__end_;
+      begin = this->c.__map_.__begin_ + 1;
+      this->c.__map_.__begin_ = begin;
+      v7 = end - begin;
+    }
+    while ( v7 > 2 );
+  }
+  if ( v7 == 1 )
+  {
+    v8 = 256;
+    goto LABEL_13;
+  }
+  if ( v7 == 2 )
+  {
+    v8 = 512;
+LABEL_13:
+    this->c.__start_ = v8;
+  }
+  if ( begin != end )
+  {
+    do
+      operator delete(*begin++);
+    while ( end != begin );
+    v9 = this->c.__map_.__begin_;
+    v10 = this->c.__map_.__end_;
+    if ( v10 != v9 )
+      this->c.__map_.__end_ = (std::__split_buffer<double *>::pointer)((char *)v10
+                                                                     + (~((char *)(v10 - 1) - (char *)v9)
+                                                                      & 0xFFFFFFFFFFFFFFF8LL));
+  }
+  if ( this->c.__map_.__first_ )
+    operator delete(this->c.__map_.__first_);
+}
+
+
+// Address: 0x1297a50 | Name: _ZNSt3__15queueINS_8functionIFvvEEENS_5dequeIS3_NS_9allocatorIS3_EEEEED2Ev
+void __fastcall std::queue<std::function<void ()(void)>>::~queue(std::queue<std::function<void ()>> *this)
+{
+  void **begin; // rbx
+  std::__split_buffer<std::function<void ()> *,std::allocator<std::function<void ()> *> >::pointer end; // r15
+  std::__split_buffer<std::function<void ()> *,std::allocator<std::function<void ()> *> >::pointer v4; // rcx
+  std::__split_buffer<std::function<void ()> *,std::allocator<std::function<void ()> *> >::pointer v5; // rax
+  std::__split_buffer<std::function<void ()> *,std::allocator<std::function<void ()> *> >::pointer first; // rdi
+
+  std::__deque_base<std::function<void ()(void)>>::clear(&this->c);
+  begin = (void **)this->c.__map_.__begin_;
+  end = this->c.__map_.__end_;
+  if ( begin != (void **)end )
+  {
+    do
+      operator delete(*begin++);
+    while ( end != (std::__split_buffer<std::function<void ()> *,std::allocator<std::function<void ()> *> >::pointer)begin );
+    v4 = this->c.__map_.__begin_;
+    v5 = this->c.__map_.__end_;
+    if ( v5 != v4 )
+      this->c.__map_.__end_ = (std::__split_buffer<std::function<void ()> *,std::allocator<std::function<void ()> *> >::pointer)((char *)v5 + (~((char *)(v5 - 1) - (char *)v4) & 0xFFFFFFFFFFFFFFF8LL));
+  }
+  first = this->c.__map_.__first_;
+  if ( this->c.__map_.__first_ )
+    operator delete(first);
+}
+
+
+// Address: 0x25c3220 | Name: _ZNSt3__15queueIN11Concurrency7streams7details30basic_producer_consumer_bufferIhE8_requestENS_5dequeIS6_NS_9allocatorIS6_EEEEED2Ev
+void __fastcall std::queue<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request,std::deque<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request,std::allocator<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request>>>::~queue(
+        std::queue<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request,std::deque<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request,std::allocator<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request> > > *this)
+{
+  void **begin; // rbx
+  std::__split_buffer<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request *,std::allocator<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request *> >::pointer end; // r15
+  std::__split_buffer<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request *,std::allocator<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request *> >::pointer v4; // rcx
+  std::__split_buffer<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request *,std::allocator<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request *> >::pointer v5; // rax
+  std::__split_buffer<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request *,std::allocator<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request *> >::pointer first; // rdi
+
+  std::__deque_base<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request,std::allocator<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request>>::clear(&this->c);
+  begin = (void **)this->c.__map_.__begin_;
+  end = this->c.__map_.__end_;
+  if ( begin != (void **)end )
+  {
+    do
+      operator delete(*begin++);
+    while ( end != (std::__split_buffer<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request *,std::allocator<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request *> >::pointer)begin );
+    v4 = this->c.__map_.__begin_;
+    v5 = this->c.__map_.__end_;
+    if ( v5 != v4 )
+      this->c.__map_.__end_ = (std::__split_buffer<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request *,std::allocator<Concurrency::streams::details::basic_producer_consumer_buffer<unsigned char>::_request *> >::pointer)((char *)v5 + (~((char *)(v5 - 1) - (char *)v4) & 0xFFFFFFFFFFFFFFF8LL));
+  }
+  first = this->c.__map_.__first_;
+  if ( this->c.__map_.__first_ )
+    operator delete(first);
+}
+
+
+// Address: 0x25e6890 | Name: _ZNSt3__15queueIN4pplx21task_completion_eventIN3web10websockets6client26websocket_incoming_messageEEENS_5dequeIS7_NS_9allocatorIS7_EEEEED2Ev
+void __fastcall std::queue<pplx::task_completion_event<web::websockets::client::websocket_incoming_message>>::~queue(
+        std::queue<pplx::task_completion_event<web::websockets::client::websocket_incoming_message>> *this)
+{
+  void **begin; // rbx
+  std::__split_buffer<pplx::task_completion_event<web::websockets::client::websocket_incoming_message> *,std::allocator<pplx::task_completion_event<web::websockets::client::websocket_incoming_message> *> >::pointer end; // r15
+  std::__split_buffer<pplx::task_completion_event<web::websockets::client::websocket_incoming_message> *,std::allocator<pplx::task_completion_event<web::websockets::client::websocket_incoming_message> *> >::pointer v4; // rcx
+  std::__split_buffer<pplx::task_completion_event<web::websockets::client::websocket_incoming_message> *,std::allocator<pplx::task_completion_event<web::websockets::client::websocket_incoming_message> *> >::pointer v5; // rax
+  std::__split_buffer<pplx::task_completion_event<web::websockets::client::websocket_incoming_message> *,std::allocator<pplx::task_completion_event<web::websockets::client::websocket_incoming_message> *> >::pointer first; // rdi
+
+  std::__deque_base<pplx::task_completion_event<web::websockets::client::websocket_incoming_message>>::clear(&this->c);
+  begin = (void **)this->c.__map_.__begin_;
+  end = this->c.__map_.__end_;
+  if ( begin != (void **)end )
+  {
+    do
+      operator delete(*begin++);
+    while ( end != (std::__split_buffer<pplx::task_completion_event<web::websockets::client::websocket_incoming_message> *,std::allocator<pplx::task_completion_event<web::websockets::client::websocket_incoming_message> *> >::pointer)begin );
+    v4 = this->c.__map_.__begin_;
+    v5 = this->c.__map_.__end_;
+    if ( v5 != v4 )
+      this->c.__map_.__end_ = (std::__split_buffer<pplx::task_completion_event<web::websockets::client::websocket_incoming_message> *,std::allocator<pplx::task_completion_event<web::websockets::client::websocket_incoming_message> *> >::pointer)((char *)v5 + (~((char *)(v5 - 1) - (char *)v4) & 0xFFFFFFFFFFFFFFF8LL));
+  }
+  first = this->c.__map_.__first_;
+  if ( this->c.__map_.__first_ )
+    operator delete(first);
+}
+
+
+// Address: 0x25e6900 | Name: _ZNSt3__15queueIN3web10websockets6client26websocket_incoming_messageENS_5dequeIS4_NS_9allocatorIS4_EEEEED2Ev
+void __fastcall std::queue<web::websockets::client::websocket_incoming_message>::~queue(
+        std::queue<web::websockets::client::websocket_incoming_message> *this)
+{
+  void **begin; // rbx
+  std::__split_buffer<web::websockets::client::websocket_incoming_message *>::pointer end; // r15
+  std::__split_buffer<web::websockets::client::websocket_incoming_message *>::pointer v4; // rcx
+  std::__split_buffer<web::websockets::client::websocket_incoming_message *>::pointer v5; // rax
+  std::__split_buffer<web::websockets::client::websocket_incoming_message *>::pointer first; // rdi
+
+  std::__deque_base<web::websockets::client::websocket_incoming_message>::clear(&this->c);
+  begin = (void **)this->c.__map_.__begin_;
+  end = this->c.__map_.__end_;
+  if ( begin != (void **)end )
+  {
+    do
+      operator delete(*begin++);
+    while ( end != (std::__split_buffer<web::websockets::client::websocket_incoming_message *>::pointer)begin );
+    v4 = this->c.__map_.__begin_;
+    v5 = this->c.__map_.__end_;
+    if ( v5 != v4 )
+      this->c.__map_.__end_ = (std::__split_buffer<web::websockets::client::websocket_incoming_message *>::pointer)((char *)v5 + (~((char *)(v5 - 1) - (char *)v4) & 0xFFFFFFFFFFFFFFF8LL));
+  }
+  first = this->c.__map_.__first_;
+  if ( this->c.__map_.__first_ )
+    operator delete(first);
+}
+
+
